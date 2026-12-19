@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>GTA 6 Interactive Map — Salons, Hair, Clothes &amp; Outfits</title>
+  <meta name="description" content="Interactive GTA 6 Leonida map with all 18 salons, 146 hairstyles, 13 hair colors, 67 clothing stores, 17 shoe stores, 986 real clothing items, outfit price planner, and unlimited custom pins." />
+  <meta name="theme-color" content="#0b0d17" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="GTA 6 Map" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Floating Expand Button (visible when sidebar is collapsed on desktop or mobile) -->
+    <button id="expandSidebarBtn" class="expand-sidebar-btn" aria-label="Open Panel" title="Open Panel">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <span>Menu</span>
+    </button>
+
+    <!-- Collapsible Left Panel -->
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-header">
+        <div class="brand">
+          <div class="brand-badge">VI</div>
+          <div class="brand-text">
+            <h1>LEONIDA MAP</h1>
+            <p>Salons · Hair · Clothes · Outfits · Pins</p>
+          </div>
+        </div>
+        <button id="collapseSidebarBtn" class="icon-btn" aria-label="Collapse Panel" title="Collapse Panel">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+      </div>
+
+      <!-- Global Search -->
+      <div class="global-search-wrap">
+        <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="globalSearch" type="search" placeholder="Search salons, stores, districts..." autocomplete="off" />
+        <button id="globalSearchClear" class="clear-btn hidden" aria-label="Clear">&times;</button>
+      </div>
+      <div id="globalSearchResults" class="search-dropdown hidden"></div>
+
+      <!-- 5 Top-Level Tabs -->
+      <nav class="main-tabs five-tabs" role="tablist">
+        <button class="tab-btn active" data-tab="stores" role="tab">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9 5 4h14l2 5"/><path d="M3 9v10a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V9"/><path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/></svg>
+          <span>Stores</span>
+        </button>
+        <button class="tab-btn" data-tab="hair" role="tab">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12"/></svg>
+          <span>Hair</span>
+        </button>
+        <button class="tab-btn" data-tab="clothes" role="tab">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23Z"/></svg>
+          <span>Clothes</span>
+        </button>
+        <button class="tab-btn" data-tab="outfits" role="tab">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.4 5 5.6.8-4 3.9.9 5.5L12 14.6 7.1 17.2l.9-5.5-4-3.9 5.6-.8Z"/></svg>
+          <span>Outfits</span>
+          <span id="outfitsBadge" class="badge hidden">0</span>
+        </button>
+        <button class="tab-btn" data-tab="pins" role="tab">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <span>Pins</span>
+          <span id="pinsBadge" class="badge hidden">0</span>
+        </button>
+      </nav>
+
+      <!-- Tab Panels -->
+      <div class="sidebar-body">
+        <!-- STORES & LAYERS PANEL -->
+        <section id="panel-stores" class="tab-panel active">
+          <div class="sub-tabs" id="storesSubTabs">
+            <button class="sub-tab active" data-sub="layers">Map Layers</button>
+            <button class="sub-tab" data-sub="allStores">All Stores</button>
+            <button class="sub-tab" data-sub="favStores">Favorites <span class="sub-cnt" id="favStoresCnt">0</span></button>
+          </div>
+
+          <div id="storesLayersView">
+            <div class="panel-row-between">
+              <span class="section-label">Toggle Map Icons</span>
+              <div class="quick-actions">
+                <button id="showAllLayersBtn" class="mini-link">All</button>
+                <button id="hideAllLayersBtn" class="mini-link">None</button>
+              </div>
+            </div>
+
+            <label class="fav-only-toggle">
+              <input type="checkbox" id="favoritesOnlyToggle" />
+              <span class="toggle-track"></span>
+              <span>Favorites Only on Map</span>
+              <span id="favCountPill" class="pill">0</span>
+            </label>
+
+            <div id="layerList" class="layer-list"></div>
+          </div>
+
+          <div id="storesDirectoryView" class="hidden">
+            <div class="filter-bar">
+              <input id="storeDirSearch" type="search" placeholder="Filter salons, clothing, shoes..." autocomplete="off" />
+              <div class="chip-row" id="storeDirChips">
+                <button class="chip active" data-val="all">All</button>
+                <button class="chip" data-val="haircut">Salons (18)</button>
+                <button class="chip" data-val="clothing">Clothing (67)</button>
+                <button class="chip" data-val="footwear">Shoes (17)</button>
+              </div>
+            </div>
+            <div id="storesDirectoryList" class="card-list"></div>
+          </div>
+        </section>
+
+        <!-- HAIR PANEL -->
+        <section id="panel-hair" class="tab-panel">
+          <div class="sub-tabs" id="hairSubTabs">
+            <button class="sub-tab active" data-sub="styles">Styles <span class="sub-cnt">146</span></button>
+            <button class="sub-tab" data-sub="colors">Colors <span class="sub-cnt">13</span></button>
+            <button class="sub-tab" data-sub="saved">Favorites <span class="sub-cnt" id="savedHairCount">0</span></button>
+          </div>
+
+          <div id="hairFilterBar" class="filter-bar">
+            <input id="hairSearch" type="search" placeholder="Search hairstyles or colors..." autocomplete="off" />
+            <div class="chip-row" id="hairCharChips">
+              <button class="chip active" data-val="all">All</button>
+              <button class="chip" data-val="jason">Jason</button>
+              <button class="chip" data-val="lucia">Lucia</button>
+            </div>
+            <div class="chip-row" id="hairTypeChips">
+              <button class="chip active" data-val="all">All Types</button>
+              <button class="chip" data-val="standard">Standard</button>
+              <button class="chip" data-val="signature">Signature</button>
+              <button class="chip" data-val="creative">Creative</button>
+              <button class="chip" data-val="braids">Braids</button>
+            </div>
+          </div>
+
+          <div id="hairList" class="card-list"></div>
+        </section>
+
+        <!-- CLOTHES PANEL -->
+        <section id="panel-clothes" class="tab-panel">
+          <div class="sub-tabs" id="clothesSubTabs">
+            <button class="sub-tab active" data-sub="all">All Clothes <span class="sub-cnt">986</span></button>
+            <button class="sub-tab" data-sub="favs">Favorites <span class="sub-cnt" id="favClothesCount">0</span></button>
+          </div>
+          <div class="filter-bar">
+            <input id="clothSearch" type="search" placeholder="Search shirts, pants, shoes, hats..." autocomplete="off" />
+            <div class="chip-row" id="clothCharChips">
+              <button class="chip active" data-val="All">All</button>
+              <button class="chip" data-val="Jason">Jason</button>
+              <button class="chip" data-val="Lucia">Lucia</button>
+            </div>
+            <div class="chip-row scrollable" id="clothCatChips">
+              <button class="chip active" data-val="All">All</button>
+              <button class="chip" data-val="Tops">Shirts / Tops</button>
+              <button class="chip" data-val="Bottoms">Pants / Bottoms</button>
+              <button class="chip" data-val="Shoes">Shoes</button>
+              <button class="chip" data-val="Hats">Hats</button>
+              <button class="chip" data-val="Eyewear">Eyewear</button>
+              <button class="chip" data-val="Swimwear">Swimwear</button>
+              <button class="chip" data-val="Accessories">Accessories</button>
+              <button class="chip" data-val="Dresses">Dresses</button>
+              <button class="chip" data-val="Outfits">Outfits</button>
+            </div>
+            <select id="clothStoreFilter" class="store-select" aria-label="Filter by store">
+              <option value="All">All 32 Store Brands</option>
+            </select>
+          </div>
+          <div id="catalogStatus" class="list-meta"></div>
+          <div id="clothingGrid" class="clothing-grid"></div>
+          <button id="loadMoreClothBtn" class="btn-secondary full-width hidden">Load More Items</button>
+        </section>
+
+        <!-- OUTFITS (SAVED FITS PLANNER) PANEL -->
+        <section id="panel-outfits" class="tab-panel">
+          <div class="create-fit-bar">
+            <input id="newFitName" type="text" placeholder="New outfit name (e.g. Vice Beach)" maxlength="48" />
+            <select id="newFitChar" aria-label="Character">
+              <option value="Both">Both</option>
+              <option value="Jason">Jason</option>
+              <option value="Lucia">Lucia</option>
+            </select>
+            <button id="createFitBtn" class="btn-primary">+ Outfit</button>
+          </div>
+          <p class="hint-text" style="margin-bottom:10px;">Pick clothes from any store or the Clothes tab, edit any piece's <strong>$ price</strong>, or add custom items to budget your full fit.</p>
+          <div id="savedFitsList" class="fits-list"></div>
+        </section>
+
+        <!-- CUSTOM PINS PANEL -->
+        <section id="panel-pins" class="tab-panel">
+          <div class="pins-top-actions">
+            <button id="sidebarDropPinBtn" class="btn-primary full-width">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 5v14M5 12h14"/></svg>
+              Drop New Pin on Map
+            </button>
+            <p class="hint-text">Tip: You can also <strong>right-click</strong> anywhere on the map to pin exact coordinates.</p>
+          </div>
+
+          <input id="pinSearch" type="search" class="pin-search" placeholder="Search your saved pins..." autocomplete="off" />
+          <div id="customPinsList" class="card-list"></div>
+
+          <div class="divider"></div>
+          <div class="backup-row">
+            <button id="exportJsonBtn" class="btn-secondary">Export JSON</button>
+            <label class="btn-secondary file-label">
+              Import JSON
+              <input id="importJsonInput" type="file" accept="application/json" hidden />
+            </label>
+          </div>
+        </section>
+      </div>
+
+      <!-- In-Panel Store / Location Detail View (slides over left panel with Back button) -->
+      <div id="detailDrawer" class="detail-drawer hidden" aria-label="Location Details">
+        <div class="drawer-back-bar">
+          <button id="closeDrawerBtn" class="drawer-back-btn" aria-label="Back to Tabs">← Back</button>
+        </div>
+        <div id="drawerContent" class="drawer-content"></div>
+      </div>
+    </aside>
+
+    <!-- Map Area -->
+    <main class="map-stage">
+      <div id="map"></div>
+
+      <!-- Top-Right Map HUD -->
+      <div class="map-hud-top">
+        <div class="hud-pill theme-switch" role="group" aria-label="Map theme">
+          <button id="dayThemeBtn" class="hud-seg active" title="Day Map">☀ Day</button>
+          <button id="nightThemeBtn" class="hud-seg" title="Night Map">☾ Night</button>
+        </div>
+        <button id="dropPinHudBtn" class="hud-btn" title="Click map to drop a custom pin">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <span>Drop Pin</span>
+        </button>
+        <button id="resetViewBtn" class="hud-btn" title="Reset Map View">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+        </button>
+      </div>
+
+      <!-- Active Filter / Highlight Banner -->
+      <div id="highlightBanner" class="highlight-banner hidden">
+        <span id="highlightBannerText"></span>
+        <button id="clearHighlightBtn" class="mini-btn">Clear</button>
+      </div>
+
+      <!-- Drop Pin Mode Banner -->
+      <div id="dropPinBanner" class="drop-pin-banner hidden">
+        <span>Click anywhere on Leonida to place your custom pin</span>
+        <button id="cancelDropPinBtn" class="mini-btn">Cancel</button>
+      </div>
+
+      <!-- Bottom-Left Live Coordinates HUD -->
+      <div class="coords-hud" id="coordsHud" title="Click to copy cursor coordinates">
+        <span class="coords-label">COORDS</span>
+        <span id="coordsValue">X: -1200.0 &nbsp; Y: 600.0</span>
+      </div>
+    </main>
+
+    <!-- Custom Pin Modal -->
+    <div id="pinModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+      <div class="modal-card">
+        <div class="modal-header">
+          <h2 id="pinModalTitle">Add Custom Pin</h2>
+          <button id="closePinModalBtn" class="icon-btn">&times;</button>
+        </div>
+        <form id="pinForm">
+          <input type="hidden" id="pinEditId" />
+          <div class="coords-preview-row">
+            <span>Coordinates:</span>
+            <strong id="pinModalCoords">X: 0, Y: 0</strong>
+          </div>
+          <label class="field">
+            <span>Location Name</span>
+            <input id="pinNameInput" type="text" required placeholder="e.g. Secret Rooftop Stash" maxlength="60" />
+          </label>
+          <div class="field-row">
+            <label class="field">
+              <span>Icon</span>
+              <select id="pinIconInput">
+                <option value="star">★ Star</option>
+                <option value="pin">📍 Pin</option>
+                <option value="home">🏠 Safehouse</option>
+                <option value="car">🚗 Car Spot</option>
+                <option value="money">💵 Money</option>
+                <option value="heart">♥ Favorite</option>
+                <option value="camera">📷 Photo Spot</option>
+                <option value="skull">💀 Danger</option>
+              </select>
+            </label>
+            <label class="field">
+              <span>Color</span>
+              <div class="color-swatches" id="pinColorSwatches">
+                <button type="button" class="cswatch active" data-color="#ff4f8b" style="background:#ff4f8b"></button>
+                <button type="button" class="cswatch" data-color="#00e5ff" style="background:#00e5ff"></button>
+                <button type="button" class="cswatch" data-color="#ffd166" style="background:#ffd166"></button>
+                <button type="button" class="cswatch" data-color="#4ade80" style="background:#4ade80"></button>
+                <button type="button" class="cswatch" data-color="#a855f7" style="background:#a855f7"></button>
+                <button type="button" class="cswatch" data-color="#fb923c" style="background:#fb923c"></button>
+              </div>
+            </label>
+          </div>
+          <label class="field">
+            <span>Notes</span>
+            <textarea id="pinNotesInput" rows="3" placeholder="Optional notes, reminders, route tips..."></textarea>
+          </label>
+          <div class="modal-actions">
+            <button type="button" id="cancelPinModalBtn" class="btn-secondary">Cancel</button>
+            <button type="submit" class="btn-primary">Save Pin</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Outfit Picker Modal (when clicking + Add to Outfit) -->
+    <div id="fitPickerModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+      <div class="modal-card small">
+        <div class="modal-header">
+          <h2>Add to Outfit</h2>
+          <button id="closeFitPickerBtn" class="icon-btn">&times;</button>
+        </div>
+        <div id="fitPickerItemPreview" class="picker-item-preview"></div>
+        <div id="fitPickerList" class="picker-fits-list"></div>
+        <div class="picker-new-row">
+          <input id="quickFitName" type="text" placeholder="Or create a new outfit..." maxlength="48" />
+          <button id="quickCreateFitBtn" class="btn-primary">Create &amp; Add</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast -->
+    <div id="toast" class="toast hidden"></div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="app.js"></script>
+</body>
+</html>
