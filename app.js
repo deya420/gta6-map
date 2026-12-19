@@ -12,6 +12,7 @@
     { id: 'clothing-thrift', label: 'Thrift Stores', color: '#a855f7', icon: 'tag', defaultOn: true },
     { id: 'footwear', label: 'Shoe Stores', color: '#f97316', icon: 'shoe', defaultOn: true },
     { id: 'style-magazine', label: 'Style Magazines', color: '#ec4899', icon: 'book', defaultOn: false },
+    { id: 'clothing-unlock', label: 'Clothing Unlocks', color: '#fbbf24', icon: 'star', defaultOn: false },
     { id: 'tattoo', label: 'Tattoo Parlors', color: '#ef4444', icon: 'ink', defaultOn: false },
     { id: 'custom-pins', label: 'My Custom Pins', color: '#ffd166', icon: 'pin', defaultOn: true },
   ];
@@ -307,7 +308,8 @@
 
     let extraHtml = '';
     if (m.category === 'haircut') extraHtml = buildSalonDrawerSection(m);
-    else if (m.category.startsWith('clothing') || m.category === 'footwear') extraHtml = buildClothingStoreDrawerSection(m);
+    else if ((m.category.startsWith('clothing') && m.category !== 'clothing-unlock') || m.category === 'footwear') extraHtml = buildClothingStoreDrawerSection(m);
+    if (m.category === 'style-magazine' || m.category === 'clothing-unlock' || UNLOCKS_BY_MARKER.has(m.id)) extraHtml += buildUnlockMarkerDrawerSection(m);
 
     $('drawerContent').innerHTML =
       '<div class="drawer-hero">' +
@@ -340,7 +342,8 @@
     };
 
     if (m.category === 'haircut') wireSalonDrawerEvents(m);
-    if (m.category.startsWith('clothing') || m.category === 'footwear') wireStoreDrawerEvents(m);
+    if ((m.category.startsWith('clothing') && m.category !== 'clothing-unlock') || m.category === 'footwear') wireStoreDrawerEvents(m);
+    wireUnlockMarkerDrawer(m);
   }
 
   function buildSalonDrawerSection(salon) {
@@ -351,7 +354,9 @@
       '<div class="sub-tabs" id="drawerSalonTabs">' +
         '<button class="sub-tab active" data-dsub="styles">Hairstyles (' + styles.length + ')</button>' +
         '<button class="sub-tab" data-dsub="colors">Hair Colors (' + colors.length + ')</button>' +
+        '<button class="sub-tab" data-dsub="magazines">📖 Magazines (' + MAG_STYLES.length + ')</button>' +
       '</div>' +
+      '<button class="mag-section-link" data-salon-mag-link="1"><span>📖 Style Magazines (Unlockable Styles) — ' + MAG_STYLES.length + ' looks unlocked by scanning magazines</span><span>›</span></button>' +
       '<div id="drawerSalonFilter" class="filter-bar">' +
         '<input id="drawerHairSearch" type="search" placeholder="Filter styles at ' + esc(salon.name) + '..." />' +
         '<div class="chip-row" id="drawerHairChar">' +
@@ -369,9 +374,22 @@
     let charF = 'all';
     let q = '';
 
+    const magLink = $('detailDrawer').querySelector('[data-salon-mag-link]');
+    if (magLink) magLink.onclick = () => { dsub = 'magazines'; syncSalonTabs(); renderList(); };
+    const syncSalonTabs = () => {
+      $('drawerSalonTabs').querySelectorAll('.sub-tab').forEach(b => b.classList.toggle('active', b.dataset.dsub === dsub));
+      $('drawerHairChar').classList.toggle('hidden', dsub === 'colors');
+      $('drawerHairSearch').placeholder = dsub === 'magazines' ? 'Search magazine styles or locations...' : 'Filter styles at ' + salon.name + '...';
+      if (magLink) magLink.classList.toggle('hidden', dsub === 'magazines');
+    };
+
     const renderList = () => {
       const box = $('drawerSalonList');
-      if (dsub === 'styles') {
+      if (dsub === 'magazines') {
+        box.innerHTML = MAG_INTRO + magFilterChipsHtml('drawerMagChips') + renderMagazineListHtml(charF, q, true);
+        wireMagFilterChips(box, renderList);
+        wireJumpButtons(box);
+      } else if (dsub === 'styles') {
         const list = HAIR_STYLES.filter(s => {
           const sold = s.salons.length === 0 || s.salons.includes(salon.name);
           if (!sold) return false;
@@ -426,8 +444,7 @@
     $('drawerSalonTabs').querySelectorAll('.sub-tab').forEach(btn => {
       btn.onclick = () => {
         dsub = btn.dataset.dsub;
-        $('drawerSalonTabs').querySelectorAll('.sub-tab').forEach(b => b.classList.toggle('active', b === btn));
-        $('drawerHairChar').classList.toggle('hidden', dsub === 'colors');
+        syncSalonTabs();
         renderList();
       };
     });
@@ -469,17 +486,41 @@
     if (!stock.length) return;
     let catF = 'All';
     let q = '';
+    const storeUnlocks = UNLOCKS_BY_MARKER.get(store.id) || [];
+    const isS305 = !!(STOCK305 && store.id === STOCK305.markerId);
+    if (storeUnlocks.length || isS305) {
+      const chipBox = $('drawerClothCats');
+      const b = document.createElement('button');
+      b.className = 'chip chip-unlock';
+      b.dataset.val = '__unlocks__';
+      b.textContent = '🔒 Unlockables';
+      chipBox.appendChild(b);
+    }
 
     const renderStock = () => {
+      const grid = $('drawerClothGrid');
+      if (catF === '__unlocks__') {
+        const excl = isS305 ? stock.filter(isStock305Exclusive).filter(it => !q || it.name.toLowerCase().includes(q)) : [];
+        const wu = storeUnlocks.filter(u => !q || u.name.toLowerCase().includes(q) || u.how.toLowerCase().includes(q));
+        grid.innerHTML =
+          (wu.length ? '<div class="unlock-list-full">' + wu.map(renderClothUnlockCard).join('') + '</div>' : '') +
+          (isS305 ? '<div class="unlock-group-title">⭐ Stock 305 exclusives — 🔒 Unlock Required (Ultimate Edition) (' + excl.length + ')</div>' +
+            '<div class="unlock-list-full"><div class="unlock-intro cloth">' + esc(STOCK305.how) + ' Items also sold at other stores are not marked.</div></div>' +
+            excl.map(it => renderStock305UnlockCard(it, true)).join('') : '') +
+          (!wu.length && !excl.length ? '<div class="empty-state" style="grid-column:1/-1">No unlockables match.</div>' : '');
+        wireClothCardButtons(grid, renderStock);
+        wireJumpButtons(grid);
+        return;
+      }
       const filtered = stock.filter(it => {
         if (catF !== 'All' && it.category !== catF) return false;
         if (q && !it.name.toLowerCase().includes(q)) return false;
         return true;
       });
-      const grid = $('drawerClothGrid');
       grid.innerHTML = filtered.slice(0, 60).map(it => renderClothCardHtml(it, true)).join('')
         || '<div class="empty-state" style="grid-column:1/-1">No items match.</div>';
       wireClothCardButtons(grid, renderStock);
+      wireJumpButtons(grid);
     };
 
     $('drawerClothSearch').oninput = e => { q = e.target.value.trim().toLowerCase(); renderStock(); };
@@ -595,7 +636,7 @@
     const favSet = new Set(state.favMarkers);
     const q = ($('storeDirSearch')?.value || '').trim().toLowerCase();
     const list = MARKERS.filter(m => {
-      if (m.category === 'style-magazine' || m.category === 'tattoo') return false;
+      if (m.category === 'style-magazine' || m.category === 'tattoo' || m.category === 'clothing-unlock') return false;
       if (activeStoreSub === 'favStores' && !favSet.has(m.id)) return false;
       if (storeDirFilter === 'haircut' && m.category !== 'haircut') return false;
       if (storeDirFilter === 'clothing' && !m.category.startsWith('clothing')) return false;
@@ -638,10 +679,14 @@
   function renderHairPanel() {
     const q = ($('hairSearch').value || '').trim().toLowerCase();
     const box = $('hairList');
-    $('hairCharChips').classList.toggle('hidden', activeHairSub === 'colors');
+    $('hairCharChips').classList.toggle('hidden', activeHairSub === 'colors' || activeHairSub === 'magazines');
     $('hairTypeChips').classList.toggle('hidden', activeHairSub !== 'styles');
 
-    if (activeHairSub === 'styles' || activeHairSub === 'saved') {
+    if (activeHairSub === 'magazines') {
+      box.innerHTML = MAG_INTRO + magFilterChipsHtml('hairMagChips') + renderMagazineListHtml(hairCharFilter, q, false);
+      wireMagFilterChips(box, renderHairPanel);
+      wireJumpButtons(box);
+    } else if (activeHairSub === 'styles' || activeHairSub === 'saved') {
       const styles = HAIR_STYLES.filter(s => {
         if (activeHairSub === 'saved' && !state.savedHair.includes(s.id)) return false;
         if (hairCharFilter !== 'all' && s.character !== hairCharFilter) return false;
@@ -730,15 +775,17 @@
         '<div class="cloth-img-wrap">' +
           '<img src="' + esc(it.thumb) + '" alt="' + esc(it.name) + '" loading="lazy" data-lightbox="' + esc(it.img || it.thumb) + '" data-lb-title="' + esc(it.name) + '" data-lb-kind="cloth" title="Click to zoom in" />' +
           '<span class="cloth-cat-badge">' + esc(it.category) + '</span>' +
+          (isStock305Exclusive(it) ? '<span class="cloth-unlock-badge" title="Only sold at Stock 305 (Ultimate Edition)">🔒 ⭐ Ultimate</span>' : '') +
           '<button class="cloth-fav-corner ' + (isFav ? 'active' : '') + '" data-fav-cloth="' + esc(it.id) + '" title="Favorite item">' + (isFav ? '♥' : '♡') + '</button>' +
         '</div>' +
         '<div class="cloth-body">' +
           '<div class="cloth-name">' + esc(it.name) + '</div>' +
           '<div class="cloth-meta"><span class="price-tag">' + fmtPrice(it.minPrice, it.maxPrice) + '</span><span>' + (it.colors > 1 ? it.colors + ' colors' : it.character) + '</span></div>' +
           (!compactStoreMode ? '<div style="font-size:10.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis">' + esc(storeNames.slice(0, 2).join(', ')) + '</div>' : '') +
+          (isStock305Exclusive(it) ? '<div class="cloth-unlock-note">🔒 Unlock Required · ⭐ Only at Stock 305 (Ultimate Edition)</div>' : '') +
           '<div class="cloth-actions">' +
             '<button class="sm-btn primary" data-add-fit="' + esc(it.id) + '">+ Outfit</button>' +
-            (!compactStoreMode ? '<button class="sm-btn" data-find-cloth="' + esc(it.id) + '">Map</button>' : '') +
+            (!compactStoreMode ? '<button class="sm-btn' + (isStock305Exclusive(it) ? ' unlock-jump" data-jump-marker="clothing-001' : '" data-find-cloth="' + esc(it.id)) + '">' + (isStock305Exclusive(it) ? '📍 Find on Map' : 'Map') + '</button>' : '') +
           '</div>' +
         '</div>' +
       '</div>'
@@ -770,6 +817,7 @@
   }
 
   function renderClothingCatalog() {
+    if (clothCatFilter === '__unlocks__') { renderUnlockablesCatalog(); return; }
     const q = ($('clothSearch').value || '').trim().toLowerCase();
     const filtered = CLOTHING_ITEMS.filter(it => {
       if (activeClothesSub === 'favs' && !state.favClothes.includes(it.id)) return false;
@@ -786,6 +834,7 @@
       || '<div class="empty-state" style="grid-column:1/-1">' + (activeClothesSub === 'favs' ? 'No favorited clothes yet — tap ♡ on any clothing item!' : 'No clothing items match.') + '</div>';
     $('loadMoreClothBtn').classList.toggle('hidden', filtered.length <= clothPageLimit);
     wireClothCardButtons(grid);
+    wireJumpButtons(grid);
   }
 
   // ===== OUTFITS (SAVED FITS + PRICE PLANNER) =====
@@ -1254,17 +1303,324 @@
   }, true);
   document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
 
+  // ===== STYLE MAGAZINES & CLOTHING UNLOCKS =====
+  let MAG_STYLES = [];
+  let CLOTH_UNLOCKS = [];
+  let STOCK305 = null;
+  let magMenuFilter = 'all';
+  let unlockTypeFilter = 'all';
+  const MAG_BY_MARKER = new Map();
+  const STYLE_BY_MARKER = new Map();
+  const UNLOCKS_BY_MARKER = new Map();
+
+  function indexUnlocks() {
+    MAG_BY_MARKER.clear(); STYLE_BY_MARKER.clear(); UNLOCKS_BY_MARKER.clear();
+    MAG_STYLES.forEach(s => { MAG_BY_MARKER.set(s.markerId, s); STYLE_BY_MARKER.set(s.markerId, s); });
+    CLOTH_UNLOCKS.forEach(u => (u.locations || []).forEach(l => {
+      if (!UNLOCKS_BY_MARKER.has(l.markerId)) UNLOCKS_BY_MARKER.set(l.markerId, []);
+      UNLOCKS_BY_MARKER.get(l.markerId).push(u);
+    }));
+    if (STOCK305 && !UNLOCKS_BY_MARKER.has(STOCK305.markerId)) UNLOCKS_BY_MARKER.set(STOCK305.markerId, []);
+  }
+
+  function isStock305Exclusive(it) {
+    return !!it && Array.isArray(it.stores) && it.stores.length === 1 && it.stores[0] === 'stock-305';
+  }
+
+  function ensureLayerOn(cat) {
+    if (cat && !activeLayers.has(cat)) {
+      activeLayers.add(cat);
+      renderLayerList();
+      return true;
+    }
+    return false;
+  }
+
+  // Jump straight to a pin: turn its layer on if hidden, fly there, open its detail card.
+  function jumpToUnlockMarker(id) {
+    const m = MARKER_MAP.get(id);
+    if (!m) return;
+    const turnedOn = ensureLayerOn(m.category);
+    highlightedMarkerIds = new Set([id]);
+    renderAllMarkers();
+    openMarkerDetail(id);
+    flyToMarker(m.x, m.y, 5);
+    const meta = layerMeta(m.category);
+    showToast(turnedOn ? 'Turned on ' + meta.label + ' · ' + m.name : m.name);
+  }
+
+  function wireJumpButtons(root) {
+    (root || document).querySelectorAll('[data-jump-marker]').forEach(btn => {
+      btn.onclick = e => { e.stopPropagation(); jumpToUnlockMarker(btn.dataset.jumpMarker); };
+    });
+  }
+
+  function magPhotoHtml(m, title) {
+    if (!m || !m.image) return '<span class="unlock-nophoto" title="No location photo">📍</span>';
+    return '<span class="mag-photo" data-lightbox="' + esc(m.imageFull || m.image) + '" data-lb-title="' + esc(title || m.name) + '" title="Click to enlarge">' +
+      '<img src="' + esc(m.image) + '" alt="' + esc(title || m.name) + '" loading="lazy" onerror="this.parentNode.hidden=true"></span>';
+  }
+
+  function magKindLabel(s) {
+    return s.menu === 'Makeup' ? 'Make-up' : s.menu;
+  }
+
+  function renderMagStyleCard(s, compact) {
+    const m = MARKER_MAP.get(s.markerId);
+    const desc = m ? (m.description || '') : '';
+    return (
+      '<div class="item-card mag-card" data-mag-style="' + s.id + '">' +
+        '<div class="item-card-top">' +
+          '<div class="item-info">' +
+            '<div class="item-title">' + esc(s.name) + '</div>' +
+            '<div class="item-sub">' +
+              '<span class="tag mag">📖 Magazine Unlock</span>' +
+              '<span class="tag ' + s.character + '">' + s.character + '</span>' +
+              '<span class="tag">' + esc(magKindLabel(s)) + '</span>' +
+              '<span class="price-tag">$' + s.price + ' at salon</span>' +
+            '</div>' +
+          '</div>' +
+        '</div>' +
+        '<div class="mag-loc">' +
+          magPhotoHtml(m, m ? m.name : s.name) +
+          '<div class="mag-loc-info">' +
+            '<div class="mag-loc-title"><span class="pin-ico">📍</span> ' + esc(m ? m.name : 'Style Magazine') + (s.county ? ' · ' + esc(s.county) + ' County' : '') + '</div>' +
+            (s.guideWhere ? '<div class="mag-dirs"><b>Where:</b> ' + esc(s.guideWhere.charAt(0).toUpperCase() + s.guideWhere.slice(1)) + '</div>' : '') +
+            (desc && !compact ? '<div class="mag-dirs"><b>In game:</b> ' + esc(desc) + '</div>' : '') +
+          '</div>' +
+        '</div>' +
+        '<div class="item-actions wrap">' +
+          '<button class="sm-btn map-jump" data-jump-marker="' + esc(s.markerId) + '">📍 Find on Map</button>' +
+        '</div>' +
+      '</div>'
+    );
+  }
+
+  const MAG_INTRO = '<div class="unlock-intro"><strong>📖 Style Magazines (Unlockable Styles)</strong><br>' +
+    'Scan a Style Magazine out in the world with the WAiNK phone app to unlock its look (you can\'t pick the magazine up). ' +
+    'It then appears in the salon\'s <b>Magazine Styles</b> tab, where you buy it. ' +
+    'There are 28 styling magazines: 13 for Jason (hair &amp; facial hair) and 15 for Lucia (hair &amp; make-up). ' +
+    'The other 17 Style Magazine pins are tattoo magazines.</div>';
+
+  function magFilterChipsHtml(id) {
+    const opts = [['all', 'All 28'], ['jason', 'Jason'], ['lucia', 'Lucia'], ['Hair', 'Hair'], ['Facial Hair', 'Facial Hair'], ['Makeup', 'Make-up']];
+    return '<div class="chip-row scrollable" id="' + id + '">' + opts.map(([v, l]) =>
+      '<button class="chip ' + (magMenuFilter === v ? 'active' : '') + '" data-magf="' + v + '">' + l + '</button>').join('') + '</div>';
+  }
+
+  function filteredMagStyles(charF, q) {
+    return MAG_STYLES.filter(s => {
+      if (charF && charF !== 'all' && s.character !== charF) return false;
+      if (magMenuFilter === 'jason' || magMenuFilter === 'lucia') { if (s.character !== magMenuFilter) return false; }
+      else if (magMenuFilter !== 'all' && s.menu !== magMenuFilter) return false;
+      if (q) {
+        const m = MARKER_MAP.get(s.markerId);
+        const hay = (s.name + ' ' + (s.guideName || '') + ' ' + s.guideWhere + ' ' + s.county + ' ' + (m ? m.name + ' ' + (m.description || '') : '')).toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
+      return true;
+    });
+  }
+
+  function renderMagazineListHtml(charF, q, compact) {
+    const list = filteredMagStyles(charF, q);
+    return list.length ? list.map(s => renderMagStyleCard(s, compact)).join('') : '<div class="empty-state">No Style Magazine looks match.</div>';
+  }
+
+  function wireMagFilterChips(container, rerender) {
+    if (!container) return;
+    container.querySelectorAll('[data-magf]').forEach(btn => {
+      btn.onclick = () => { magMenuFilter = btn.dataset.magf; rerender(); };
+    });
+  }
+
+  // ----- Clothing unlocks -----
+  const UNLOCK_TYPE_LABEL = {
+    pickup: '📍 World Pickup', collectible: '🎯 Collectible / Side Activity', mission: '🎯 Mission Unlock',
+    'easter-egg': '🥚 Easter Egg Reward', ultimate: '⭐ Ultimate Edition', edition: '⭐ Edition / Pre-order'
+  };
+
+  function unlockBadgesHtml(u) {
+    const lock = '<span class="tag lock">🔒 Unlock Required</span>';
+    const t = UNLOCK_TYPE_LABEL[u.type] || '';
+    const cls = (u.type === 'ultimate' || u.type === 'edition') ? 'ult' : 'mag';
+    return lock + (t ? '<span class="tag ' + cls + '">' + t + '</span>' : '');
+  }
+
+  function renderUnlockLocationHtml(l) {
+    const m = MARKER_MAP.get(l.markerId);
+    if (!m) return '';
+    const name = l.label || m.name;
+    return (
+      '<div class="unlock-loc">' +
+        magPhotoHtml(m, name) +
+        '<div class="unlock-loc-info">' +
+          '<div class="unlock-loc-name">📍 ' + esc(name) + '</div>' +
+          (m.description && !l.label ? '<div class="unlock-loc-desc">' + esc(m.description) + '</div>' : (l.label && m.description ? '<div class="unlock-loc-desc">' + esc(m.description) + '</div>' : '')) +
+          '<button class="sm-btn unlock-jump" data-jump-marker="' + esc(m.id) + '">📍 Find on Map</button>' +
+        '</div>' +
+      '</div>'
+    );
+  }
+
+  function renderClothUnlockCard(u) {
+    return (
+      '<div class="item-card unlock-card" data-cloth-unlock="' + esc(u.id) + '">' +
+        '<div class="item-card-top"><div class="item-info">' +
+          '<div class="item-title">' + esc(u.name) + '</div>' +
+          '<div class="item-sub">' + unlockBadgesHtml(u) +
+            (u.character && u.character !== 'Both' ? '<span class="tag ' + u.character.toLowerCase() + '">' + esc(u.character) + '</span>' : (u.character === 'Both' ? '<span class="tag both">Both</span>' : '')) +
+            '<span class="tag">' + esc(u.category) + '</span>' +
+          '</div>' +
+        '</div></div>' +
+        '<div class="unlock-how"><b>How to unlock:</b> ' + esc(u.how) + (u.note ? ' ' + esc(u.note) : '') + '</div>' +
+        ((u.locations || []).length ? '<div class="unlock-locs">' + u.locations.map(renderUnlockLocationHtml).join('') + '</div>' : '') +
+      '</div>'
+    );
+  }
+
+  function renderStock305UnlockCard(it, compactStoreMode) {
+    const isFav = state.favClothes.includes(it.id);
+    const s305 = MARKER_MAP.get(STOCK305 ? STOCK305.markerId : 'clothing-001');
+    return (
+      '<div class="cloth-card cloth-unlock-card">' +
+        '<div class="cloth-img-wrap">' +
+          '<img src="' + esc(it.thumb) + '" alt="' + esc(it.name) + '" loading="lazy" data-lightbox="' + esc(it.img || it.thumb) + '" data-lb-title="' + esc(it.name) + '" data-lb-kind="cloth" title="Click to zoom in" />' +
+          '<span class="cloth-cat-badge">' + esc(it.category) + '</span>' +
+          '<span class="cloth-unlock-badge">⭐ Ultimate Edition</span>' +
+          '<button class="cloth-fav-corner ' + (isFav ? 'active' : '') + '" data-fav-cloth="' + esc(it.id) + '" title="Favorite item">' + (isFav ? '♥' : '♡') + '</button>' +
+        '</div>' +
+        '<div class="cloth-body">' +
+          '<div class="cloth-name">' + esc(it.name) + '</div>' +
+          '<div class="cloth-meta"><span class="price-tag">' + fmtPrice(it.minPrice, it.maxPrice) + '</span><span>' + (it.colors > 1 ? it.colors + ' colors' : it.character) + '</span></div>' +
+          '<div class="cloth-unlock-note">🔒 Unlock Required · ⭐ Only at Stock 305 (Ultimate Edition store, Stockyard)</div>' +
+          (s305 && s305.image && !compactStoreMode ? '<span class="mag-photo" style="width:100%;height:70px;flex-basis:auto;margin-top:4px" data-lightbox="' + esc(s305.imageFull || s305.image) + '" data-lb-title="Stock 305, Stockyard" title="Click to enlarge"><img src="' + esc(s305.image) + '" alt="Stock 305 storefront" loading="lazy" onerror="this.parentNode.hidden=true"></span>' : '') +
+          '<div class="cloth-actions">' +
+            '<button class="sm-btn primary" data-add-fit="' + esc(it.id) + '">+ Outfit</button>' +
+            '<button class="sm-btn unlock-jump" data-jump-marker="clothing-001">📍 Find on Map</button>' +
+          '</div>' +
+        '</div>' +
+      '</div>'
+    );
+  }
+
+  function stock305Exclusives() {
+    return CLOTHING_ITEMS.filter(isStock305Exclusive);
+  }
+
+  function renderUnlockablesCatalog() {
+    const q = ($('clothSearch').value || '').trim().toLowerCase();
+    const charOk = ch => clothCharFilter === 'All' || !ch || ch === 'Both' || ch === clothCharFilter;
+    const world = CLOTH_UNLOCKS.filter(u => {
+      if (unlockTypeFilter !== 'all' && unlockTypeFilter !== u.type) return false;
+      if (!charOk(u.character)) return false;
+      if (clothCatFilter !== 'All' && clothCatFilter !== '__unlocks__' && u.category !== clothCatFilter) return false;
+      if (q && !(u.name.toLowerCase().includes(q) || u.how.toLowerCase().includes(q))) return false;
+      return true;
+    });
+    const stock = (unlockTypeFilter === 'all' || unlockTypeFilter === 'ultimate') ? stock305Exclusives().filter(it => {
+      if (!charOk(it.character)) return false;
+      if (clothCatFilter !== 'All' && clothCatFilter !== '__unlocks__' && it.category !== clothCatFilter) return false;
+      if (q && !it.name.toLowerCase().includes(q) && !'stock 305'.includes(q)) return false;
+      return true;
+    }) : [];
+
+    const total = CLOTH_UNLOCKS.length + stock305Exclusives().length;
+    $('catalogStatus').textContent = 'Showing ' + (world.length + stock.length) + ' of ' + total + ' unlockable clothing items';
+    const chips = [['all', 'All unlocks'], ['ultimate', '⭐ Ultimate Edition'], ['mission', '🎯 Mission'], ['collectible', '🎯 Collectible'], ['pickup', '📍 World Pickup'], ['easter-egg', '🥚 Easter Egg'], ['edition', '⭐ Edition / Pre-order']];
+    const grid = $('clothingGrid');
+    grid.innerHTML =
+      '<div class="unlock-list-full">' +
+        '<div class="unlock-intro cloth"><strong>🔒 Unlockable clothing</strong><br>Clothes you can\'t just buy at a normal store: Stock 305 exclusives (Ultimate Edition), world pickups, mission &amp; side-activity rewards, easter eggs and edition bonuses. Each one says how to unlock it and where, with a location photo and <b>Find on Map</b> when it has a map spot.</div>' +
+        '<div class="chip-row scrollable" id="unlockTypeChips">' + chips.map(([v, l]) => '<button class="chip ' + (unlockTypeFilter === v ? 'active' : '') + '" data-unlockf="' + v + '">' + l + '</button>').join('') + '</div>' +
+      '</div>' +
+      (world.length ? '<div class="unlock-group-title">🎯 World, mission &amp; edition unlocks (' + world.length + ')</div><div class="unlock-list-full">' + world.map(renderClothUnlockCard).join('') + '</div>' : '') +
+      (stock.length ? '<div class="unlock-group-title">⭐ Stock 305 exclusives — Ultimate Edition (' + stock.length + ')</div>' + stock.map(it => renderStock305UnlockCard(it, false)).join('') : '') +
+      (!world.length && !stock.length ? '<div class="empty-state" style="grid-column:1/-1">No unlockable clothing matches.</div>' : '');
+    $('loadMoreClothBtn').classList.add('hidden');
+    wireClothCardButtons(grid);
+    wireJumpButtons(grid);
+    grid.querySelectorAll('[data-unlockf]').forEach(btn => {
+      btn.onclick = () => { unlockTypeFilter = btn.dataset.unlockf; renderUnlockablesCatalog(); };
+    });
+  }
+
+  // Detail card extras for Style Magazines and clothing-unlock locations
+  function buildUnlockMarkerDrawerSection(m) {
+    let html = '';
+    const s = STYLE_BY_MARKER.get(m.id);
+    if (m.category === 'style-magazine') {
+      if (s) {
+        html += '<div class="drawer-unlock-box"><div class="item-sub" style="margin-bottom:4px"><span class="tag mag">📖 Magazine Unlock</span><span class="tag ' + s.character + '">' + s.character + '</span><span class="tag">' + esc(magKindLabel(s)) + '</span></div>' +
+          '<div><b>Unlocks:</b> ' + esc(s.name) + ' (' + s.character.charAt(0).toUpperCase() + s.character.slice(1) + ' ' + esc(s.kind) + ')' + (s.guideName ? ' · also listed as “' + esc(s.guideName) + '”' : '') + '</div>' +
+          '<div><b>How:</b> Scan this magazine with the WAiNK phone app, then buy the look at any salon under <b>Magazine Styles</b> for $' + s.price + '.</div>' +
+          (s.guideWhere ? '<div><b>Where:</b> ' + esc(s.guideWhere.charAt(0).toUpperCase() + s.guideWhere.slice(1)) + (s.county ? ' (' + esc(s.county) + ' County)' : '') + '</div>' : '') +
+          '<div class="item-actions wrap" style="margin-top:6px"><button class="sm-btn map-jump" data-open-mag-list="1">📖 All Style Magazine styles</button></div></div>';
+      } else if (/^Tattoo Magazine/i.test(m.name)) {
+        html += '<div class="drawer-unlock-box"><span class="tag mag">📖 Tattoo Magazine</span> <div style="margin-top:4px">Scan it with WAiNK to unlock this tattoo design at tattoo parlors.</div></div>';
+      }
+    }
+    const us = UNLOCKS_BY_MARKER.get(m.id) || [];
+    if (us.length || (STOCK305 && m.id === STOCK305.markerId)) {
+      html += '<div class="divider"></div><div class="panel-row-between"><span class="section-label">🔒 Unlocks clothing</span></div><div class="card-list related-unlocks">';
+      if (STOCK305 && m.id === STOCK305.markerId) {
+        html += '<div class="item-card unlock-card"><div class="item-title">⭐ ' + stock305Exclusives().length + ' Stock 305 exclusive items</div><div class="unlock-how">' + esc(STOCK305.how) + '</div>' +
+          '<div class="item-actions"><button class="sm-btn unlock-jump" data-open-unlocks="ultimate">🔒 See Stock 305 exclusives</button></div></div>';
+      }
+      html += us.map(renderClothUnlockCard).join('') + '</div>';
+    }
+    return html;
+  }
+
+  function wireUnlockMarkerDrawer(m) {
+    const dc = $('drawerContent');
+    wireJumpButtons(dc);
+    dc.querySelectorAll('[data-open-mag-list]').forEach(b => {
+      b.onclick = () => { closeDetailDrawer(); switchTab('hair'); setHairSub('magazines'); };
+    });
+    dc.querySelectorAll('[data-open-unlocks]').forEach(b => {
+      b.onclick = () => { closeDetailDrawer(); switchTab('clothes'); setClothesUnlockFilter(b.dataset.openUnlocks || 'all'); };
+    });
+    const hero = dc.querySelector('.drawer-hero img');
+    if (hero && (m.category === 'style-magazine' || m.category === 'clothing-unlock')) {
+      hero.setAttribute('data-lightbox', m.imageFull || m.image);
+      hero.setAttribute('data-lb-title', m.name);
+      hero.title = 'Click to enlarge';
+    }
+  }
+
+  function setHairSub(sub) {
+    activeHairSub = sub;
+    $('hairSubTabs').querySelectorAll('.sub-tab').forEach(b => b.classList.toggle('active', b.dataset.sub === sub));
+    renderHairPanel();
+  }
+
+  function setClothesUnlockFilter(type) {
+    clothCatFilter = '__unlocks__';
+    unlockTypeFilter = type || 'all';
+    clothPageLimit = 40;
+    $('clothCatChips').querySelectorAll('.chip').forEach(b => b.classList.toggle('active', b.dataset.val === '__unlocks__'));
+    renderClothingCatalog();
+  }
+
   async function boot() {
     initMap();
     wireEvents();
 
     if (window.innerWidth <= 820) setSidebarCollapsed(true);
 
-    const [markers, hair, clothing] = await Promise.all([
+    const [markers, hair, clothing, unlocks] = await Promise.all([
       fetch('data/markers.json').then(r => r.json()),
       fetch('data/hair.json').then(r => r.json()),
       fetch('data/clothing.json').then(r => r.json()),
+      fetch('data/unlocks.json').then(r => r.json()).catch(() => null),
     ]);
+    if (unlocks) {
+      MAG_STYLES = unlocks.magazineStyles || [];
+      CLOTH_UNLOCKS = unlocks.clothingUnlocks || [];
+      STOCK305 = unlocks.stock305 || null;
+      (unlocks.extraMarkers || []).forEach(x => { if (!markers.some(m => m.id === x.id)) markers.push(x); });
+    }
 
     MARKERS = markers;
     MARKERS.forEach(m => MARKER_MAP.set(m.id, m));
@@ -1272,6 +1628,7 @@
     HAIR_COLORS = hair.colors;
     CLOTHING_ITEMS = clothing.items;
     CLOTHING_STORES = clothing.stores;
+    indexUnlocks();
 
     const sel = $('clothStoreFilter');
     Object.entries(CLOTHING_STORES)

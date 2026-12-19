@@ -1,0 +1,1097 @@
+{
+ "sources": {
+  "magazineStyles": "Magazine names & pins: GTABase style-magazine markers (bundled). Menu, salon price, county and directions: GTA Playbook \"GTA 6 Hairstyles\" (citing PowerPyx).",
+  "clothingUnlocks": "GTABase clothing-pickups / easter-egg / WAiNK Peewees markers (photos bundled locally); Fullclear GTA 6 clothing guide; GTA6Custom outfits page; Viced.gg Stock 305 stock list."
+ },
+ "stock305": {
+  "markerId": "clothing-001",
+  "how": "Sold only at Stock 305 in Stockyard, a streetwear store that is only open with the Ultimate Edition."
+ },
+ "magazineStyles": [
+  {
+   "id": "magstyle-01",
+   "name": "Square Goatee",
+   "character": "jason",
+   "menu": "Facial Hair",
+   "kind": "facial hair",
+   "price": 45,
+   "county": "Mariana",
+   "guideWhere": "the trailer east of The Rusty Anchor in Key Lento, on the bed",
+   "markerId": "magazine-034"
+  },
+  {
+   "id": "magstyle-02",
+   "name": "Red Braided Cornrows Top Knot",
+   "character": "jason",
+   "menu": "Hair",
+   "kind": "hairstyle",
+   "price": 175,
+   "county": "Mariana",
+   "guideWhere": "WAiNK scan on the roof of the round building in Key Lento, by the sun loungers",
+   "markerId": "magazine-036"
+  },
+  {
+   "id": "magstyle-03",
+   "name": "Cowboy Horseshoe Mustache",
+   "character": "jason",
+   "menu": "Facial Hair",
+   "kind": "facial hair",
+   "price": 55,
+   "county": "Mariana",
+   "guideWhere": "brown and green house in north Watson Bay, white chair in the back bedroom",
+   "markerId": "magazine-059"
+  },
+  {
+   "id": "magstyle-04",
+   "name": "Mutton Chops",
+   "character": "jason",
+   "menu": "Facial Hair",
+   "kind": "facial hair",
+   "price": 60,
+   "county": "Mariana",
+   "guideWhere": "Plaza Island Motel, Watson Bay, on the table just inside",
+   "markerId": "style-magazine-001"
+  },
+  {
+   "id": "magstyle-05",
+   "name": "Green-Red Triangle Buzz Cut",
+   "guideName": "Green & Red Shards Buzz Cut",
+   "character": "jason",
+   "menu": "Hair",
+   "kind": "hairstyle",
+   "price": 245,
+   "county": "Vice-Dale",
+   "guideWhere": "Mrs. B’s on El Joven Blvd, Southside, up the metal stairs at the end of the alley",
+   "markerId": "style-magazine-017"
+  },
+  {
+   "id": "magstyle-06",
+   "name": "Rainbow Leopard Buzz Cut",
+   "character": "jason",
+   "menu": "Hair",
+   "kind": "hairstyle",
+   "price": 215,
+   "county": "Vice-Dale",
+   "guideWhere": "outdoor chess tables in the park on Delphino Cir, Bayside",
+   "markerId": "style-magazine-009"
+  },
+  {
+   "id": "magstyle-07",
+   "name": "Hipster Mustache",
+   "character": "jason",
+   "menu": "Facial Hair",
+   "kind": "facial hair",
+   "price": 45,
+   "county": "Vice-Dale",
+   "guideWhere": "Eternity Apartments: lift to the terrace, white sofa outside",
+   "markerId": "style-magazine-016"
+  },
+  {
+   "id": "magstyle-08",
+   "name": "Light Blonde Wavy Spikes",
+   "character": "jason",
+   "menu": "Hair",
+   "kind": "hairstyle",
+   "price": 110,
+   "county": "Vice-Dale",
+   "guideWhere": "back garden of a mansion on Catalan Key, on a sun lounger",
+   "markerId": "magazine-080"
+  },
+  {
+   "id": "magstyle-09",
+   "name": "Lumberjack",
+   "character": "jason",
+   "menu": "Facial Hair",
+   "kind": "facial hair",
+   "price": 90,
+   "county": "Vice-Dale",
+   "guideWhere": "white trailer on NW 22nd Pl, Balsero, on the couch",
+   "markerId": "style-magazine-005"
+  },
+  {
+   "id": "magstyle-10",
+   "name": "Rose Buzz Cut",
+   "character": "jason",
+   "menu": "Hair",
+   "kind": "hairstyle",
+   "price": 85,
+   "county": "Vice-Dale",
+   "guideWhere": "small green building on NW 26th St, Balsero, on the coffee table",
+   "markerId": "style-magazine-006"
+  },
+  {
+   "id": "magstyle-11",
+   "name": "Van Dyke",
+   "character": "jason",
+   "menu": "Facial Hair",
+   "kind": "facial hair",
+   "price": 50,
+   "county": "Vice-Dale",
+   "guideWhere": "Decor Plaza, Decor District: ledge by the fountains at the top of the spiral staircase",
+   "markerId": "magazine-089"
+  },
+  {
+   "id": "magstyle-12",
+   "name": "Blonde-Brown Side Part Curtains",
+   "character": "jason",
+   "menu": "Hair",
+   "kind": "hairstyle",
+   "price": 65,
+   "county": "Vice-Dale",
+   "guideWhere": "Emerald Hotel, Ocean Beach: lift to the roof, floor at the far end of the pool",
+   "markerId": "style-magazine-019"
+  },
+  {
+   "id": "magstyle-13",
+   "name": "Platinum Undercut Mullet",
+   "character": "jason",
+   "menu": "Hair",
+   "kind": "hairstyle",
+   "price": 105,
+   "county": "Kelly",
+   "guideWhere": "house on stilts on Ignatius Rd, west Port Gellhorn, by the sun loungers",
+   "markerId": "style-magazine-014"
+  },
+  {
+   "id": "magstyle-14",
+   "name": "Pop Star",
+   "character": "lucia",
+   "menu": "Makeup",
+   "kind": "make-up",
+   "price": 80,
+   "county": "Mariana",
+   "guideWhere": "building east of the Abismo Key State Park car park, by a chair behind it",
+   "markerId": "style-magazine-007"
+  },
+  {
+   "id": "magstyle-15",
+   "name": "Sunset Blush",
+   "character": "lucia",
+   "menu": "Makeup",
+   "kind": "make-up",
+   "price": 60,
+   "county": "Mariana",
+   "guideWhere": "aqua blue house on Sunset Dr, north of the Christmas House in Key Lento, on the bed",
+   "markerId": "magazine-049"
+  },
+  {
+   "id": "magstyle-16",
+   "name": "High Bun & MyMy Clip",
+   "character": "lucia",
+   "menu": "Hair",
+   "kind": "hairstyle",
+   "price": 78,
+   "county": "Mariana",
+   "guideWhere": "modern house in Capri: top floor, pouffe by the window",
+   "markerId": "magazine-053"
+  },
+  {
+   "id": "magstyle-17",
+   "name": "Gothic Garnet",
+   "character": "lucia",
+   "menu": "Makeup",
+   "kind": "make-up",
+   "price": 160,
+   "county": "Vice-Dale",
+   "guideWhere": "garage behind the Sequoia Theatre in Hamlet, red door on the right",
+   "markerId": "magazine-082"
+  },
+  {
+   "id": "magstyle-18",
+   "name": "Ear Web Buzz Cut",
+   "character": "lucia",
+   "menu": "Hair",
+   "kind": "hairstyle",
+   "price": 55,
+   "county": "Vice-Dale",
+   "guideWhere": "white house next to the backyard wrestling ring in Hamlet, coffee table",
+   "markerId": "magazine-074"
+  },
+  {
+   "id": "magstyle-19",
+   "name": "80s Pop Shimmer",
+   "character": "lucia",
+   "menu": "Makeup",
+   "kind": "make-up",
+   "price": 90,
+   "county": "Vice-Dale",
+   "guideWhere": "Worn Out Warehouse on NW 17th St, desk in the office",
+   "markerId": "style-magazine-020"
+  },
+  {
+   "id": "magstyle-20",
+   "name": "Rose High Twin Buns",
+   "character": "lucia",
+   "menu": "Hair",
+   "kind": "hairstyle",
+   "price": 143,
+   "county": "Vice-Dale",
+   "guideWhere": "yellow apartments on Mirimar Dr, La Perle: apartment 5, dark grey door, on the bed",
+   "markerId": "style-magazine-013"
+  },
+  {
+   "id": "magstyle-21",
+   "name": "Floral Bun & Wavy Framing",
+   "character": "lucia",
+   "menu": "Hair",
+   "kind": "hairstyle",
+   "price": 95,
+   "county": "Vice-Dale",
+   "guideWhere": "In House, south Decor District: storeroom through the back garage door",
+   "markerId": "magazine-085"
+  },
+  {
+   "id": "magstyle-22",
+   "name": "Tiger Eyes",
+   "character": "lucia",
+   "menu": "Makeup",
+   "kind": "make-up",
+   "price": 85,
+   "county": "Vice-Dale",
+   "guideWhere": "Lot 6 building on NE 15th St, Stockyard: climb to the roof, office table",
+   "markerId": "magazine-060"
+  },
+  {
+   "id": "magstyle-23",
+   "name": "Pixie Cut",
+   "character": "lucia",
+   "menu": "Hair",
+   "kind": "hairstyle",
+   "price": 62,
+   "county": "Vice-Dale",
+   "guideWhere": "Albany Hotel, Washington Beach: side door, lift, stairs, two ladders, by the hexagonal pool",
+   "markerId": "style-magazine-004"
+  },
+  {
+   "id": "magstyle-24",
+   "name": "Orange Purple Neon Cat Eye",
+   "guideName": "Orange-Purple Neon Cat Eye",
+   "character": "lucia",
+   "menu": "Makeup",
+   "kind": "make-up",
+   "price": 105,
+   "county": "Vice-Dale",
+   "guideWhere": "Luxx Artemis Heights, Ocean Beach: east lift to the penthouse, chest of drawers by the oven",
+   "markerId": "style-magazine-002"
+  },
+  {
+   "id": "magstyle-25",
+   "name": "Spiky Bun & Framing",
+   "character": "lucia",
+   "menu": "Hair",
+   "kind": "hairstyle",
+   "price": 77,
+   "county": "Vice-Dale",
+   "guideWhere": "Annabelle Hotel, vendor entrance on Thompson Ave: roof pool, brown wooden table",
+   "markerId": "style-magazine-012"
+  },
+  {
+   "id": "magstyle-26",
+   "name": "Diamond Adorned Pink Cat Eye",
+   "character": "lucia",
+   "menu": "Makeup",
+   "kind": "make-up",
+   "price": 155,
+   "county": "Leonard",
+   "guideWhere": "yellow bungalow on Grace Ave, Bellville (two horses outside): dining table",
+   "markerId": "magazine-071"
+  },
+  {
+   "id": "magstyle-27",
+   "name": "Blue Smoky",
+   "guideName": "Smoky Blue",
+   "character": "lucia",
+   "menu": "Makeup",
+   "kind": "make-up",
+   "price": 130,
+   "county": "Kelly",
+   "guideWhere": "Easy Inn on I-404, Port Gellhorn, on the floor by a pool lounger",
+   "markerId": "style-magazine-003"
+  },
+  {
+   "id": "magstyle-28",
+   "name": "Lilac-Brown 90s Beachy Waves",
+   "character": "lucia",
+   "menu": "Hair",
+   "kind": "hairstyle",
+   "price": 156,
+   "county": "Kelly",
+   "guideWhere": "Starlet Motel, Port Gellhorn, on the floor by the empty pool",
+   "markerId": "magazine-083"
+  }
+ ],
+ "extraMarkers": [
+  {
+   "id": "clothing-pickups-048",
+   "name": "Circles of Hell Shirt",
+   "category": "clothing-unlock",
+   "x": -4828.0,
+   "y": 5091.0,
+   "description": "Reward for the challenge at this mountain campsite: eat something on the carved wooden throne, then survive. The Hellspawn Comshot 12 leans against the throne.",
+   "image": null,
+   "imageFull": null
+  },
+  {
+   "id": "clothing-077",
+   "name": "Donnie's Aviators",
+   "category": "clothing-unlock",
+   "x": -2677.5,
+   "y": -6056.2,
+   "description": "Inside the trailer.",
+   "image": "images/unlocks/clothing-077-thumb.webp",
+   "imageFull": "images/unlocks/clothing-077.webp"
+  },
+  {
+   "id": "clothing-079",
+   "name": "Snakeskin Bucket Hat",
+   "category": "clothing-unlock",
+   "x": -4379.0,
+   "y": -4266.0,
+   "description": "On a table in the hut with hanging python skins.",
+   "image": "images/unlocks/clothing-079-thumb.webp",
+   "imageFull": "images/unlocks/clothing-079.webp"
+  },
+  {
+   "id": "clothing-pickups-002",
+   "name": "Yard Sale Clothing",
+   "category": "clothing-unlock",
+   "x": -2250.0,
+   "y": -5565.0,
+   "description": "Alligator Howling t-shirt, retro 90s colorway lowtops, and a pair of Ozzy Osbourne glasses. Go as Jason, alone. It is not missable: members found it in Chapter 4 and after the story.",
+   "image": "images/unlocks/clothing-pickups-002-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-002.webp"
+  },
+  {
+   "id": "clothing-pickups-003",
+   "name": "Donnie's Hat (Pig Pen)",
+   "category": "clothing-unlock",
+   "x": -5131.0,
+   "y": -1800.0,
+   "description": "Find Donnie's hat in the Pig Pen. It is not available during the mission to get rid of Donnie's car: it spawns after you complete it.",
+   "image": "images/unlocks/clothing-pickups-003-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-003.webp"
+  },
+  {
+   "id": "clothing-pickups-004",
+   "name": "Raul's Sunglasses",
+   "category": "clothing-unlock",
+   "x": -325.0,
+   "y": 1677.0,
+   "description": "Available later in the story, in the office desk of this warehouse.",
+   "image": "images/unlocks/clothing-pickups-004-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-004.webp"
+  },
+  {
+   "id": "clothing-pickups-006",
+   "name": "Half-Respirator",
+   "category": "clothing-unlock",
+   "x": -7197.0,
+   "y": 620.0,
+   "description": "On the table.",
+   "image": "images/unlocks/clothing-pickups-006-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-006.webp"
+  },
+  {
+   "id": "clothing-pickups-009",
+   "name": "Surgical Mask",
+   "category": "clothing-unlock",
+   "x": -6671.0,
+   "y": 606.0,
+   "description": "On the bench.",
+   "image": "images/unlocks/clothing-pickups-009-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-009.webp"
+  },
+  {
+   "id": "clothing-pickups-013",
+   "name": "Dino Golf Cap",
+   "category": "clothing-unlock",
+   "x": -4479.0,
+   "y": 3898.0,
+   "description": "A green Dino Golf baseball cap, on the triceratops's horn.",
+   "image": "images/unlocks/clothing-pickups-013-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-013.webp"
+  },
+  {
+   "id": "clothing-pickups-014",
+   "name": "Rusty Anchor Merchandise",
+   "category": "clothing-unlock",
+   "x": -2261.0,
+   "y": -5258.0,
+   "description": "Available after Cal's side mission \"Ring the Bell!\": come back to buy two T-shirts and a cap.",
+   "image": "images/unlocks/clothing-pickups-014-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-014.webp"
+  },
+  {
+   "id": "clothing-pickups-017",
+   "name": "Arthur Morgan's Hat",
+   "category": "clothing-unlock",
+   "x": -295.0,
+   "y": 3738.0,
+   "description": "On the second floor of the green general store at hole 1 of Frontier Adventure Golf. It is the same hat sold at the yard sale in Port Gellhorn: if you already bought it, it won't be here.",
+   "image": "images/unlocks/clothing-pickups-017-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-017.webp"
+  },
+  {
+   "id": "clothing-pickups-018",
+   "name": "Final Chapter Helmet",
+   "category": "clothing-unlock",
+   "x": -2030.0,
+   "y": 3932.0,
+   "description": "On a table right behind the bike.",
+   "image": "images/unlocks/clothing-pickups-018-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-018.webp"
+  },
+  {
+   "id": "clothing-pickups-029",
+   "name": "Big Bucks Cap",
+   "category": "clothing-unlock",
+   "x": -2608.0,
+   "y": 6887.0,
+   "description": "Hanging on the tree next to the dead brother's body.",
+   "image": "images/unlocks/clothing-pickups-029-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-029.webp"
+  },
+  {
+   "id": "clothing-pickups-033",
+   "name": "Arthur Morgan's Hat (yard sale)",
+   "category": "clothing-unlock",
+   "x": -6508.0,
+   "y": 2948.0,
+   "description": "Genuine Cowboy Hat sold at the yard sale in front of this house. The yard sale is not always there: if you don't see it, walk away and come back later. Once you buy something, the sale disappears.",
+   "image": "images/unlocks/clothing-pickups-033-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-033.webp"
+  },
+  {
+   "id": "clothing-pickups-035",
+   "name": "Hollow Earth Cap",
+   "category": "clothing-unlock",
+   "x": 1678.0,
+   "y": 1842.0,
+   "description": "Free after speaking to the Hollow Earther.",
+   "image": "images/unlocks/clothing-pickups-035-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-035.webp"
+  },
+  {
+   "id": "clothing-pickups-041",
+   "name": "Cone Castle Cap",
+   "category": "clothing-unlock",
+   "x": -4103.0,
+   "y": -2474.0,
+   "description": "Hanging from a parasol outside Cone Castle.",
+   "image": "images/unlocks/clothing-pickups-041-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-041.webp"
+  },
+  {
+   "id": "clothing-pickups-042",
+   "name": "Tuff Baseball Cap",
+   "category": "clothing-unlock",
+   "x": -2589.0,
+   "y": -3130.0,
+   "description": "On a metal platform at the corner of the skate ramp, joined to the house's roof.",
+   "image": "images/unlocks/clothing-pickups-042-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-042.webp"
+  },
+  {
+   "id": "clothing-pickups-043",
+   "name": "Luchador Mask",
+   "category": "clothing-unlock",
+   "x": -2828.0,
+   "y": -3349.0,
+   "description": "On a table in the trailer at the backyard wrestling ring. Knock on the door twice and beat the wrestler first.",
+   "image": "images/unlocks/clothing-pickups-043-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-043.webp"
+  },
+  {
+   "id": "clothing-pickups-044",
+   "name": "US Flag Aviators",
+   "category": "clothing-unlock",
+   "x": -5523.0,
+   "y": -5987.0,
+   "description": "On a table in the remote bar floating out at sea.",
+   "image": "images/unlocks/clothing-pickups-044-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-044.webp"
+  },
+  {
+   "id": "clothing-pickups-045",
+   "name": "Verdant Shades",
+   "category": "clothing-unlock",
+   "x": -6129.0,
+   "y": 388.0,
+   "description": "On the overhead beam of the bridge, by the bungee ropes in the middle. Climb the ladders on the north side, past the level with the parachute.",
+   "image": "images/unlocks/clothing-pickups-045-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-045.webp"
+  },
+  {
+   "id": "clothing-pickups-052",
+   "name": "Captain's Hat",
+   "category": "clothing-unlock",
+   "x": -6517.0,
+   "y": -4425.0,
+   "description": "Inside the upper wheelhouse (bridge) of the shipwreck, the part sticking out of the water.",
+   "image": "images/unlocks/clothing-pickups-052-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-052.webp"
+  },
+  {
+   "id": "clothing-pickups-054",
+   "name": "Cone Castle T-Shirt",
+   "category": "clothing-unlock",
+   "x": -4112.5,
+   "y": -2470.0,
+   "description": "In the back of the Cone Castle truck.",
+   "image": "images/unlocks/clothing-pickups-054-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-054.webp"
+  },
+  {
+   "id": "clothing-pickups-055",
+   "name": "Lézard Bucket Hat",
+   "category": "clothing-unlock",
+   "x": -1327.0,
+   "y": 711.0,
+   "description": "Inside the Parlor Apartments.",
+   "image": "images/unlocks/clothing-pickups-055-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-055.webp"
+  },
+  {
+   "id": "clothing-pickups-056",
+   "name": "Vice Vinyl Shirts and Hats",
+   "category": "clothing-unlock",
+   "x": -390.0,
+   "y": 1673.0,
+   "description": "Pick up Vice Vinyl company shirts and hats.",
+   "image": "images/unlocks/clothing-pickups-056-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-056.webp"
+  },
+  {
+   "id": "clothing-pickups-060",
+   "name": "Surgical Mask",
+   "category": "clothing-unlock",
+   "x": -1070.0,
+   "y": 961.0,
+   "description": "In the pharmaceuticals backroom of the Vice City Hospital, 1st floor, just past the café section.",
+   "image": "images/unlocks/clothing-pickups-060-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-060.webp"
+  },
+  {
+   "id": "clothing-pickups-067",
+   "name": "Yellow Glasses (yacht)",
+   "category": "clothing-unlock",
+   "x": 365.0,
+   "y": 1723.0,
+   "description": "Talk to everyone on the yacht to get some free glasses for Lucia.",
+   "image": "images/unlocks/clothing-pickups-067-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-067.webp"
+  },
+  {
+   "id": "clothing-pickups-070",
+   "name": "Cherry Popper Ice Cream Shirt",
+   "category": "clothing-unlock",
+   "x": -4065.0,
+   "y": -2527.0,
+   "description": "In the back of the Cherry Popper ice cream truck.",
+   "image": "images/unlocks/clothing-pickups-070-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-070.webp"
+  },
+  {
+   "id": "vice-city-portal-014",
+   "name": "Reactor 2 Portal (Retro Vice City easter egg)",
+   "category": "clothing-unlock",
+   "x": -1585.0,
+   "y": -3592.0,
+   "description": "Tortoise Head power station, east of Hamlet. After the \"U-235 REACTOR2 19-06\" text, come here as Jason between 19:00 and 06:00 (helipad, or over the fence at the back), look for the sparks and pull the lever left of the big door. The portal leads to the classic Malibu Club; Tommy Vercetti's shirt and the Malibu Zombie Bobber are the rewards.",
+   "image": "images/unlocks/vice-city-portal-014-thumb.webp",
+   "imageFull": "images/unlocks/vice-city-portal-014.webp"
+  },
+  {
+   "id": "food-and-drink-027",
+   "name": "Peewees - Belville (reward counter)",
+   "category": "clothing-unlock",
+   "x": -1381.9,
+   "y": 2872.3,
+   "description": "Fast-food chain that is south Leonida's first choice for fried chicken, with dine-in and drive-thru options.; Security: Low; Take value: $1,000 - $3,000",
+   "image": "images/unlocks/food-and-drink-027-thumb.webp",
+   "imageFull": "images/unlocks/food-and-drink-027.webp"
+  },
+  {
+   "id": "waink-curiosity-062",
+   "name": "Peewees Billboard: Vice-Dale",
+   "category": "clothing-unlock",
+   "x": -2870.0,
+   "y": 977.0,
+   "description": "Open the Peewees post on Snapmatic first to start the quest, or the billboard can't be scanned. Balsero, north-west of RON Stop'N'Snack: south of the highway, by the ramp. Scan the west side of the billboard.",
+   "image": "images/unlocks/waink-curiosity-062-thumb.webp",
+   "imageFull": "images/unlocks/waink-curiosity-062.webp"
+  },
+  {
+   "id": "waink-curiosity-063",
+   "name": "Peewees Billboard: Mariana County",
+   "category": "clothing-unlock",
+   "x": -4680.0,
+   "y": -1617.0,
+   "description": "Open the Peewees post on Snapmatic first to start the quest, or the billboard can't be scanned. Between the highway lanes east of Richardson Hunting Supplies, on the Grassrivers / North Mariana County border. Scan the west side of the billboard.",
+   "image": "images/unlocks/waink-curiosity-063-thumb.webp",
+   "imageFull": "images/unlocks/waink-curiosity-063.webp"
+  },
+  {
+   "id": "waink-curiosity-064",
+   "name": "Peewees Billboard: Lummox County",
+   "category": "clothing-unlock",
+   "x": -5009.0,
+   "y": 6557.0,
+   "description": "Open the Peewees post on Snapmatic first to start the quest, or the billboard can't be scanned. South-east of Grayson, on the west side of the highway. Scan the north side of the billboard.",
+   "image": "images/unlocks/waink-curiosity-064-thumb.webp",
+   "imageFull": "images/unlocks/waink-curiosity-064.webp"
+  },
+  {
+   "id": "waink-curiosity-065",
+   "name": "Peewees Billboard: Leonard County",
+   "category": "clothing-unlock",
+   "x": -1567.0,
+   "y": 5482.0,
+   "description": "Open the Peewees post on Snapmatic first to start the quest, or the billboard can't be scanned. East shore of Lake Leonida, by the north-west corner of Mount Hailes Country Club, on the east side of the highway. Scan the north side of the billboard.",
+   "image": "images/unlocks/waink-curiosity-065-thumb.webp",
+   "imageFull": "images/unlocks/waink-curiosity-065.webp"
+  }
+ ],
+ "clothingUnlocks": [
+  {
+   "id": "cu-arthur-hat",
+   "name": "Genuine Cowboy Hat (Arthur Morgan's hat)",
+   "character": "Both",
+   "category": "Hats",
+   "type": "collectible",
+   "how": "Buy it at the yard sale in front of a house in south Port Gellhorn (from Chapter 2, reportedly $35). The yard sale is not always there: if you don't see it, leave and come back later. It can also be found on the second floor of the green general store at hole 1 of Frontier Adventure Golf; if you already bought it, it won't be there.",
+   "locations": [
+    {
+     "markerId": "clothing-pickups-033",
+     "label": "Yard sale, south Port Gellhorn"
+    },
+    {
+     "markerId": "clothing-pickups-017",
+     "label": "Frontier Adventure Golf, hole 1"
+    }
+   ]
+  },
+  {
+   "id": "cu-tommy-shirt",
+   "name": "Teal Palms Hawaiian Shirt (Tommy Vercetti's shirt)",
+   "character": "Jason",
+   "category": "Tops",
+   "type": "easter-egg",
+   "how": "Reward from the Retro Vice City easter egg (the portal to classic Vice City). At the Tortoise Head power station east of Hamlet, go as Jason between 19:00 and 06:00, look for the sparks and pull the lever left of the big door; the portal leads to the classic Malibu Club, where the shirt is the reward.",
+   "locations": [
+    {
+     "markerId": "vice-city-portal-014",
+     "label": "Reactor 2 portal, east of Hamlet"
+    }
+   ]
+  },
+  {
+   "id": "cu-luchador",
+   "name": "Luchador Mask",
+   "character": "Jason",
+   "category": "Accessories",
+   "type": "collectible",
+   "how": "On a table in the trailer at the backyard wrestling ring. Knock on the door twice and beat the wrestler first.",
+   "locations": [
+    {
+     "markerId": "clothing-pickups-043"
+    }
+   ],
+   "note": "Reportedly for Jason."
+  },
+  {
+   "id": "cu-peewees",
+   "name": "Mr Enigma x Peewees Cap and T-Shirt",
+   "character": "Both",
+   "category": "Hats",
+   "type": "collectible",
+   "how": "Scan all 4 Peewees billboards with WAiNK (open the Peewees post on Snapmatic first to start the quest, or the billboards can't be scanned), then talk to the manager at Peewees in Belville. Free.",
+   "locations": [
+    {
+     "markerId": "food-and-drink-027",
+     "label": "Peewees - Belville (collect reward)"
+    },
+    {
+     "markerId": "waink-curiosity-062",
+     "label": "Peewees Billboard: Vice-Dale"
+    },
+    {
+     "markerId": "waink-curiosity-063",
+     "label": "Peewees Billboard: Mariana County"
+    },
+    {
+     "markerId": "waink-curiosity-064",
+     "label": "Peewees Billboard: Lummox County"
+    },
+    {
+     "markerId": "waink-curiosity-065",
+     "label": "Peewees Billboard: Leonard County"
+    }
+   ]
+  },
+  {
+   "id": "cu-yard-sale",
+   "name": "Yard Sale Clothing (Alligator Howling T-shirt, retro 90s lowtops, Ozzy Osbourne glasses)",
+   "character": "Jason",
+   "category": "Tops",
+   "type": "collectible",
+   "how": "Alligator Howling t-shirt, retro 90s colorway lowtops, and a pair of Ozzy Osbourne glasses. Go as Jason, alone. It is not missable: members found it in Chapter 4 and after the story.",
+   "locations": [
+    {
+     "markerId": "clothing-pickups-002"
+    }
+   ]
+  },
+  {
+   "id": "cu-donnie-hat",
+   "name": "Donnie's Hat (Pig Pen)",
+   "character": "Both",
+   "category": "Hats",
+   "type": "mission",
+   "how": "Find Donnie's hat in the Pig Pen. It is not available during the mission to get rid of Donnie's car: it spawns after you complete it.",
+   "locations": [
+    {
+     "markerId": "clothing-pickups-003"
+    }
+   ]
+  },
+  {
+   "id": "cu-donnie-avi",
+   "name": "Donnie's Aviators",
+   "character": "Both",
+   "category": "Eyewear",
+   "type": "pickup",
+   "how": "Inside the trailer.",
+   "locations": [
+    {
+     "markerId": "clothing-077"
+    }
+   ]
+  },
+  {
+   "id": "cu-raul",
+   "name": "Raul's Sunglasses",
+   "character": "Both",
+   "category": "Eyewear",
+   "type": "mission",
+   "how": "Available later in the story, in the office desk of this warehouse.",
+   "locations": [
+    {
+     "markerId": "clothing-pickups-004"
+    }
+   ]
+  },
+  {
+   "id": "cu-rusty",
+   "name": "Rusty Anchor Merchandise (two T-shirts and a cap)",
+   "character": "Both",
+   "category": "Tops",
+   "type": "mission",
+   "how": "Available after Cal's side mission \"Ring the Bell!\": come back to buy two T-shirts and a cap.",
+   "locations": [
+    {
+     "markerId": "clothing-pickups-014"
+    }
+   ]
+  },
+  {
+   "id": "cu-snake",
+   "name": "Snakeskin Bucket Hat",
+   "character": "Both",
+   "category": "Hats",
+   "type": "pickup",
+   "how": "On a table in the hut with hanging python skins.",
+   "locations": [
+    {
+     "markerId": "clothing-079"
+    }
+   ]
+  },
+  {
+   "id": "cu-dino",
+   "name": "Dino Golf Cap",
+   "character": "Both",
+   "category": "Hats",
+   "type": "pickup",
+   "how": "A green Dino Golf baseball cap, on the triceratops's horn.",
+   "locations": [
+    {
+     "markerId": "clothing-pickups-013"
+    }
+   ]
+  },
+  {
+   "id": "cu-final",
+   "name": "Final Chapter Helmet",
+   "character": "Both",
+   "category": "Hats",
+   "type": "pickup",
+   "how": "On a table right behind the bike.",
+   "locations": [
+    {
+     "markerId": "clothing-pickups-018"
+    }
+   ]
+  },
+  {
+   "id": "cu-bigbucks",
+   "name": "Big Bucks Cap",
+   "character": "Both",
+   "category": "Hats",
+   "type": "pickup",
+   "how": "Hanging on the tree next to the dead brother's body.",
+   "locations": [
+    {
+     "markerId": "clothing-pickups-029"
+    }
+   ]
+  },
+  {
+   "id": "cu-hollow",
+   "name": "Hollow Earth Cap",
+   "character": "Both",
+   "category": "Hats",
+   "type": "collectible",
+   "how": "Free after speaking to the Hollow Earther.",
+   "locations": [
+    {
+     "markerId": "clothing-pickups-035"
+    }
+   ]
+  },
+  {
+   "id": "cu-cone-cap",
+   "name": "Cone Castle Cap",
+   "character": "Both",
+   "category": "Hats",
+   "type": "pickup",
+   "how": "Hanging from a parasol outside Cone Castle.",
+   "locations": [
+    {
+     "markerId": "clothing-pickups-041"
+    }
+   ]
+  },
+  {
+   "id": "cu-cone-shirt",
+   "name": "Cone Castle T-Shirt",
+   "character": "Both",
+   "category": "Tops",
+   "type": "pickup",
+   "how": "In the back of the Cone Castle truck.",
+   "locations": [
+    {
+     "markerId": "clothing-pickups-054"
+    }
+   ]
+  },
+  {
+   "id": "cu-tuff",
+   "name": "Tuff Baseball Cap",
+   "character": "Both",
+   "category": "Hats",
+   "type": "pickup",
+   "how": "On a metal platform at the corner of the skate ramp, joined to the house's roof.",
+   "locations": [
+    {
+     "markerId": "clothing-pickups-042"
+    }
+   ]
+  },
+  {
+   "id": "cu-usflag",
+   "name": "US Flag Aviators",
+   "character": "Both",
+   "category": "Eyewear",
+   "type": "pickup",
+   "how": "On a table in the remote bar floating out at sea.",
+   "locations": [
+    {
+     "markerId": "clothing-pickups-044"
+    }
+   ]
+  },
+  {
+   "id": "cu-verdant",
+   "name": "Verdant Shades",
+   "character": "Both",
+   "category": "Eyewear",
+   "type": "pickup",
+   "how": "On the overhead beam of the bridge, by the bungee ropes in the middle. Climb the ladders on the north side, past the level with the parachute.",
+   "locations": [
+    {
+     "markerId": "clothing-pickups-045"
+    }
+   ]
+  },
+  {
+   "id": "cu-captain",
+   "name": "Captain's Hat",
+   "character": "Both",
+   "category": "Hats",
+   "type": "pickup",
+   "how": "Inside the upper wheelhouse (bridge) of the shipwreck, the part sticking out of the water.",
+   "locations": [
+    {
+     "markerId": "clothing-pickups-052"
+    }
+   ]
+  },
+  {
+   "id": "cu-lezard",
+   "name": "Lézard Bucket Hat",
+   "character": "Both",
+   "category": "Hats",
+   "type": "pickup",
+   "how": "Inside the Parlor Apartments.",
+   "locations": [
+    {
+     "markerId": "clothing-pickups-055"
+    }
+   ]
+  },
+  {
+   "id": "cu-vinyl",
+   "name": "Vice Vinyl Shirts and Hats",
+   "character": "Both",
+   "category": "Tops",
+   "type": "pickup",
+   "how": "Pick up Vice Vinyl company shirts and hats.",
+   "locations": [
+    {
+     "markerId": "clothing-pickups-056"
+    }
+   ]
+  },
+  {
+   "id": "cu-yellow",
+   "name": "Yellow Glasses (yacht)",
+   "character": "Lucia",
+   "category": "Eyewear",
+   "type": "collectible",
+   "how": "Talk to everyone on the yacht to get some free glasses for Lucia.",
+   "locations": [
+    {
+     "markerId": "clothing-pickups-067"
+    }
+   ]
+  },
+  {
+   "id": "cu-cherry",
+   "name": "Cherry Popper Ice Cream Shirt",
+   "character": "Both",
+   "category": "Tops",
+   "type": "pickup",
+   "how": "In the back of the Cherry Popper ice cream truck.",
+   "locations": [
+    {
+     "markerId": "clothing-pickups-070"
+    }
+   ]
+  },
+  {
+   "id": "cu-circles",
+   "name": "Circles of Hell Shirt",
+   "character": "Both",
+   "category": "Tops",
+   "type": "collectible",
+   "how": "Reward for the challenge at this mountain campsite: eat something on the carved wooden throne, then survive. The Hellspawn Comshot 12 leans against the throne. (No location photo is available for this spot yet.)",
+   "locations": [
+    {
+     "markerId": "clothing-pickups-048",
+     "label": "Mountain campsite"
+    }
+   ]
+  },
+  {
+   "id": "cu-halfresp",
+   "name": "Half-Respirator",
+   "character": "Both",
+   "category": "Accessories",
+   "type": "pickup",
+   "how": "On the table.",
+   "locations": [
+    {
+     "markerId": "clothing-pickups-006"
+    }
+   ]
+  },
+  {
+   "id": "cu-surgical",
+   "name": "Surgical Mask",
+   "character": "Both",
+   "category": "Accessories",
+   "type": "pickup",
+   "how": "Found in two places: on the bench, and in the pharmaceuticals backroom of the Vice City Hospital, 1st floor, just past the café section.",
+   "locations": [
+    {
+     "markerId": "clothing-pickups-009",
+     "label": "On the bench"
+    },
+    {
+     "markerId": "clothing-pickups-060",
+     "label": "Vice City Hospital backroom"
+    }
+   ]
+  },
+  {
+   "id": "cu-bunny",
+   "name": "Bunny Pajamas",
+   "character": "Lucia",
+   "category": "Outfits",
+   "type": "mission",
+   "how": "In the mission \"Retest Freddie's Defenses\", choose to stay in the bunker when the hurricane warning comes on. Missable. No fixed map spot.",
+   "locations": []
+  },
+  {
+   "id": "cu-donttrip",
+   "name": "Don't Trip Leather Jacket",
+   "character": "Lucia",
+   "category": "Tops",
+   "type": "mission",
+   "how": "Story reward around the end of Chapter 1. No fixed map spot.",
+   "locations": []
+  },
+  {
+   "id": "cu-gold",
+   "name": "Gold Sequin Dress",
+   "character": "Lucia",
+   "category": "Dresses",
+   "type": "mission",
+   "how": "Pick it from the yacht wardrobe in the Chapter 1 mission \"Day Release\". Reportedly free. No fixed map spot.",
+   "locations": []
+  },
+  {
+   "id": "cu-goodtime",
+   "name": "Goodtime Gear (Macca the Alligator caps and shirts)",
+   "character": "Both",
+   "category": "Tops",
+   "type": "ultimate",
+   "how": "Ultimate Edition bonus. Reportedly sold at The Wonder Whale in Key Lento (from Chapter 1, per one guide).",
+   "locations": [
+    {
+     "markerId": "clothing-044",
+     "label": "The Wonder Whale, Key Lento"
+    }
+   ]
+  },
+  {
+   "id": "cu-vcstyle",
+   "name": "Vice City Style outfits",
+   "character": "Both",
+   "category": "Outfits",
+   "type": "ultimate",
+   "how": "Ultimate Edition bonus outfits. They show up once you reach the story point that unlocks them (one guide says Ultimate Edition Vice City Style outfits arrive from Chapter 4). No store location confirmed.",
+   "locations": []
+  },
+  {
+   "id": "cu-vintage",
+   "name": "Vintage Vice City Pack (Pastel Linen Suit for Jason, red Sequin Mini Dress with stilettos for Lucia)",
+   "character": "Both",
+   "category": "Outfits",
+   "type": "edition",
+   "how": "Pre-order / Vintage Vice City Pack. They arrive after you claim the pack's '55 Stanier; guides tie it to Chapter 3. No store location.",
+   "locations": []
+  }
+ ]
+}
