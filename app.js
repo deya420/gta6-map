@@ -129,12 +129,15 @@
       crs,
       minZoom: 0,
       maxZoom: 7,
-      zoomControl: true,
+      zoomControl: false,
       attributionControl: true,
       maxBounds: bounds.pad(0.25),
       maxBoundsViscosity: 0.85,
       preferCanvas: false,
     });
+
+    // Zoom +/- in their own section on the right side (bottom-right, above the attribution bar)
+    L.control.zoom({ position: 'bottomright' }).addTo(map);
 
     map.attributionControl.setPrefix('');
     map.attributionControl.addAttribution(
@@ -163,7 +166,10 @@
       if (dropPinMode) {
         openPinModal({ x: Number(e.latlng.lng.toFixed(1)), y: Number(e.latlng.lat.toFixed(1)) });
         setDropPinMode(false);
+        return;
       }
+      // Tap/click on the map closes the left panel in one go (even from a store detail view)
+      if (!$('sidebar').classList.contains('collapsed')) setSidebarCollapsed(true);
     });
 
     map.on('contextmenu', e => {
