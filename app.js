@@ -5,11 +5,11 @@
 
   const LAYERS = [
     { id: 'haircut', label: 'Salons & Barbers', color: '#ff4f8b', icon: 'scissors', defaultOn: true },
-    { id: 'clothing', label: 'Casual & Street', color: '#00d2ff', icon: 'shirt', defaultOn: true },
-    { id: 'clothing-sportswear', label: 'Sportswear', color: '#22c55e', icon: 'jersey', defaultOn: true },
-    { id: 'clothing-formal', label: 'Formal & Luxury', color: '#eab308', icon: 'tie', defaultOn: true },
-    { id: 'clothing-souvenir', label: 'Swimwear & Souvenir', color: '#14b8a6', icon: 'sun', defaultOn: false },
-    { id: 'clothing-thrift', label: 'Thrift Stores', color: '#a855f7', icon: 'tag', defaultOn: true },
+    { id: 'clothing', label: 'Casual & Street', color: '#00d2ff', icon: 'shirt_street', defaultOn: true },
+    { id: 'clothing-sportswear', label: 'Sportswear', color: '#22c55e', icon: 'shirt_sport', defaultOn: true },
+    { id: 'clothing-formal', label: 'Formal & Luxury', color: '#eab308', icon: 'shirt_formal', defaultOn: true },
+    { id: 'clothing-souvenir', label: 'Swimwear & Souvenir', color: '#14b8a6', icon: 'shirt_swim', defaultOn: false },
+    { id: 'clothing-thrift', label: 'Thrift Stores', color: '#a855f7', icon: 'shirt_thrift', defaultOn: true },
     { id: 'footwear', label: 'Shoe Stores', color: '#f97316', icon: 'shoe', defaultOn: true },
     { id: 'style-magazine', label: 'Style Magazines', color: '#ec4899', icon: 'book', defaultOn: false },
     { id: 'clothing-unlock', label: 'Clothing Unlocks', color: '#fbbf24', icon: 'star', defaultOn: false },
@@ -24,7 +24,12 @@
     tie: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M9 3h6l-1.5 4L16 17l-4 4-4-4 2.5-10L9 3Z"/></svg>',
     sun: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l1.41 1.41M19.07 4.93l1.41 1.41"/></svg>',
     tag: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2H2v10l9.29 9.29a1 1 0 0 0 1.41 0l7.59-7.59a1 1 0 0 0 0-1.41L12 2Z"/><circle cx="7" cy="7" r="1.5" fill="currentColor"/></svg>',
-    shoe: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16h18v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2Z"/><path d="M4 16 6 8l4 3 3-2 4 3.5c1.5 1 3 1.5 4 3.5"/></svg>',
+    shirt_street: '<svg viewBox="0 0 24 24" width="16" height="16"><path fill="#fff" stroke="#09090d" stroke-width="2.2" stroke-linejoin="round" paint-order="stroke fill" d="M8.6 2.6h6.8l6.1 2.9-1.9 4.6-2.1-.9V21H6.5V9.2l-2.1.9L2.5 5.5z"/><path fill="none" stroke="var(--pin-bg, #333)" stroke-width="1.3" stroke-linecap="round" d="M9.4 3.1c.3 1.7 1.3 2.6 2.6 2.6s2.3-.9 2.6-2.6"/><path stroke="var(--pin-bg, #333)" stroke-width="2.1" stroke-linecap="round" d="M8.2 17.6 15.6 9.4"/><rect x="13.6" y="15.2" width="2.4" height="2.4" rx=".4" fill="var(--pin-bg, #333)"/></svg>',
+    shirt_sport: '<svg viewBox="0 0 24 24" width="16" height="16"><path fill="#fff" stroke="#09090d" stroke-width="2.2" stroke-linejoin="round" paint-order="stroke fill" d="M8.2 2.5h2.6c.2 1.6.6 2.6 1.2 2.6s1-1 1.2-2.6h2.6l.9 4.2c-.6.6-.9 1.6-.9 2.9l.7 11.9H7.5l.7-11.9c0-1.3-.3-2.3-.9-2.9z"/><path fill="var(--pin-bg, #333)" d="M10.8 2.5h2.4c-.2 1.6-.6 2.6-1.2 2.6s-1-1-1.2-2.6z"/><path fill="var(--pin-bg, #333)" d="M7.75 12.2h8.5l.12 2.3H7.63z"/><path fill="var(--pin-bg, #333)" d="M7.55 15.6h8.9l.06 1.1H7.49z"/></svg>',
+    shirt_formal: '<svg viewBox="0 0 24 24" width="16" height="16"><path fill="#fff" stroke="#09090d" stroke-width="2.2" stroke-linejoin="round" paint-order="stroke fill" d="M8.5 2.6 12 4.4l3.5-1.8 5.4 2.6-1.6 4.7-1.8-.8V21H6.5V9.1l-1.8.8L3.1 5.2z"/><path fill="var(--pin-bg, #333)" d="M8.3 2.5 12 4.6l-1.4 3.3-2.9-3.6zM15.7 2.5 12 4.6l1.4 3.3 2.9-3.6z"/><path fill="var(--pin-bg, #333)" d="M11.1 6.6h1.8l.5 1.6-.6.9.9 6.2L12 17l-1.7-1.7.9-6.2-.6-.9z"/></svg>',
+    shirt_swim: '<svg viewBox="0 0 24 24" width="16" height="16"><path fill="#fff" stroke="#09090d" stroke-width="2.2" stroke-linejoin="round" paint-order="stroke fill" d="M8.4 2.6 12 5.6l3.6-3 5.3 2.7-1.7 4.7-1.7-.8V21H6.5V9.2l-1.7.8L3.1 5.3z"/><path fill="var(--pin-bg, #333)" d="M8.2 2.5 12 5.7 9.3 8.4 6.9 4.2zM15.8 2.5 12 5.7l2.7 2.7 2.4-4.2z"/><path stroke="var(--pin-bg, #333)" stroke-width="1.1" stroke-linecap="round" d="M12 6.2v14.3"/><path fill="var(--pin-bg, #333)" d="M15.3 13.2c-.9-1.2-2-1.4-2.9-.8.8.1 1.6.5 2.1 1.2zm.2-.2c1.2-.5 2.2-.1 2.7.9-.8-.4-1.6-.4-2.4 0zm-.3-.4c-.2-1.3.4-2.2 1.5-2.5-.5.7-.6 1.5-.3 2.4zm-.2.3c-1-.8-1.2-1.9-.6-2.8.1.9.5 1.6 1.2 2.1z"/><path stroke="var(--pin-bg, #333)" stroke-width="1" stroke-linecap="round" d="M15.1 13.4c-.2 1.6-.1 3 .4 4.3"/></svg>',
+    shirt_thrift: '<svg viewBox="0 0 24 24" width="16" height="16"><path fill="#fff" stroke="#09090d" stroke-width="2.2" stroke-linejoin="round" paint-order="stroke fill" d="M8.6 2.6h6.8l5.9 2.8-1.8 4.6-2-.9V21H6.5V9.1l-2 .9-1.8-4.6z"/><path fill="var(--pin-bg, #333)" d="M9.1 2.6h5.8c-.2 1.9-1.3 3-2.9 3s-2.7-1.1-2.9-3z"/><path fill="#fff" d="M10.3 2.6h3.4c-.1 1-.7 1.6-1.7 1.6s-1.6-.6-1.7-1.6z"/><path fill="var(--pin-bg, #333)" d="m3.55 7.55 2.35-1.05.75 1.9-2.35 1.05zM20.45 7.55 18.1 6.5l-.75 1.9 2.35 1.05z"/><rect x="13" y="12.2" width="3.4" height="3.4" rx=".7" fill="none" stroke="var(--pin-bg, #333)" stroke-width="1" stroke-dasharray="1.1 .8"/></svg>',
+    shoe: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16h18v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2Z" stroke="#09090d" stroke-width="4.2" paint-order="stroke"/><path d="M4 16 6 8l4 3 3-2 4 3.5c1.5 1 3 1.5 4 3.5" stroke="#09090d" stroke-width="4.2" paint-order="stroke"/><path d="M3 16h18v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2Z"/><path d="M4 16 6 8l4 3 3-2 4 3.5c1.5 1 3 1.5 4 3.5"/></svg>',
     book: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>',
     ink: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01L12 2Z"/></svg>',
     pin: '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>',
@@ -36,6 +41,8 @@
     camera: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3Z"/><circle cx="12" cy="13" r="3"/></svg>',
     skull: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="11" r="7"/><circle cx="9.5" cy="10.5" r="1" fill="currentColor"/><circle cx="14.5" cy="10.5" r="1" fill="currentColor"/><path d="M9 18v3M12 18v3M15 18v3"/></svg>',
   };
+
+  const HANGER_BADGE = '<span class="pin-hanger" title="Dressing Room"><svg viewBox="0 0 24 24"><path d="M12 8.2V6.9a2 2 0 1 0-2-2" fill="none" stroke="#000" stroke-width="2.8" stroke-linecap="round"/><path d="M12 8.2 3.2 15.4c-.9.7-.4 2.1.8 2.1h16c1.2 0 1.7-1.4.8-2.1z" fill="none" stroke="#000" stroke-width="2.8" stroke-linejoin="round"/></svg></span>';
 
   let MARKERS = [];
   let HAIR_STYLES = [];
@@ -182,7 +189,7 @@
     state.theme = theme;
     if (!skipSave) saveState();
     const dir = theme === 'night' ? 'night' : 'day';
-    const maxNative = 5;
+    const maxNative = 7; // zoom 6 & 7 tiles are bundled locally (GTABase/gtadb), so max zoom is native resolution
     $('map').classList.toggle('night-mode', theme === 'night');
     $('dayThemeBtn').classList.toggle('active', theme === 'day');
     $('nightThemeBtn').classList.toggle('active', theme === 'night');
@@ -212,7 +219,7 @@
       className: '',
       iconSize: [32, 32],
       iconAnchor: [16, 16],
-      html: '<div class="gta-pin-wrap"><div class="' + cls + '" style="background:' + bg + '">' + svg + star + '</div><span class="pin-dot"></span></div>'
+      html: '<div class="gta-pin-wrap"><div class="' + cls + '" style="background:' + bg + ';--pin-bg:' + bg + '">' + svg + star + (arguments[5] ? HANGER_BADGE : '') + '</div><span class="pin-dot"></span></div>'
     });
   }
 
@@ -230,13 +237,14 @@
       const meta = layerMeta(m.category);
       const typeLabel = m.category === 'haircut' ? (m.salonType || 'Salon') : meta.label;
       const lm = L.marker([m.y, m.x], {
-        icon: makeMarkerIcon(m.category, isFav, isHighlighted),
+        icon: makeMarkerIcon(m.category, isFav, isHighlighted, null, null, m.hasDressingRoom === true),
         zIndexOffset: isHighlighted ? 900 : (isFav ? 500 : (m.category === 'haircut' ? 300 : 100))
       });
       lm.bindTooltip(
         '<div style="font-weight:700">' + esc(m.name) + '</div><div style="font-size:10.5px;color:#98a2bf">' + esc(typeLabel) + (m.district ? ' · ' + esc(m.district) : '') + '</div>',
         { direction: 'top', offset: [0, -16], className: 'gta-tip' }
       );
+      if (m.hasDressingRoom === true) lm.setTooltipContent('<div style="font-weight:700">' + esc(m.name) + '</div><div style="font-size:10.5px;color:#98a2bf">' + esc(typeLabel) + (m.district ? ' · ' + esc(m.district) : '') + '</div><div style="font-size:10.5px;color:#ffd166">🧥 Dressing Room</div>');
       lm.on('click', () => openMarkerDetail(m.id));
       lm.addTo(map);
       LEAFLET_MARKERS.set(m.id, lm);
@@ -320,12 +328,14 @@
           (m.ultimate ? '<span class="tag gold">Ultimate Edition</span>' : '') +
           (m.makeup ? '<span class="tag lucia">Makeup</span>' : '') +
           (m.nails ? '<span class="tag both">Nails</span>' : '') +
+          (m.hasDressingRoom === true ? '<span class="tag dressing">🧥 Dressing Room</span>' : '') +
         '</div>' +
       '</div>' +
       '<div class="drawer-body">' +
         '<div class="drawer-title">' + esc(m.name) + '</div>' +
         '<div class="drawer-subtitle"><span>' + esc(m.district || 'Leonida') + (m.county ? ' · ' + esc(m.county) + ' County' : '') + '</span></div>' +
         (m.description ? '<p class="drawer-desc">' + esc(m.description) + '</p>' : '') +
+        (m.hasDressingRoom === true ? '<div class="dressing-note">🧥 <b>Dressing Room</b> — this store has a dressing / changing room where you can change outfits.</div>' : '') +
         '<div class="drawer-actions">' +
           '<button id="drawerFavBtn" class="fav-toggle-btn ' + (isFav ? 'active' : '') + '">' + (isFav ? '★ Favorited' : '☆ Favorite Place') + '</button>' +
           '<button id="drawerCoordsBtn" class="coords-chip" title="Copy coordinates">X: ' + m.x + ', Y: ' + m.y + '</button>' +
@@ -614,7 +624,7 @@
       const on = activeLayers.has(l.id);
       return (
         '<div class="layer-item ' + (on ? '' : 'off') + '" data-layer="' + l.id + '">' +
-          '<div class="layer-dot" style="background:' + l.color + '">' + SVG_ICONS[l.icon] + '</div>' +
+          '<div class="layer-dot" style="background:' + l.color + ';--pin-bg:' + l.color + '">' + SVG_ICONS[l.icon] + '</div>' +
           '<span class="layer-name">' + l.label + '</span>' +
           '<span class="layer-cnt">' + (counts[l.id] || 0) + '</span>' +
         '</div>'
@@ -653,7 +663,7 @@
       return (
         '<div class="item-card" style="cursor:pointer" data-open-marker="' + m.id + '">' +
           '<div class="item-card-top">' +
-            (m.image ? '<img class="hair-thumb" src="' + esc(m.image) + '" alt="' + esc(m.name) + '" loading="lazy" onerror="this.hidden=true">' : '<div class="layer-dot" style="background:' + meta.color + '">' + SVG_ICONS[meta.icon] + '</div>') +
+            (m.image ? '<img class="hair-thumb" src="' + esc(m.image) + '" alt="' + esc(m.name) + '" loading="lazy" onerror="this.hidden=true">' : '<div class="layer-dot" style="background:' + meta.color + ';--pin-bg:' + meta.color + '">' + SVG_ICONS[meta.icon] + '</div>') +
             '<div class="item-info">' +
               '<div class="item-title">' + esc(m.name) + '</div>' +
               '<div class="item-sub"><span class="tag" style="background:' + meta.color + '28;color:' + meta.color + '">' + esc(m.salonType || meta.label) + '</span><span>' + esc(m.district || 'Leonida') + '</span></div>' +
