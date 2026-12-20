@@ -809,17 +809,10 @@ html, body {
 /* ===== PIN SIZE BY ZOOM ===== */
 .gta-pin-wrap { position: relative; width: 32px; height: 32px; }
 .gta-pin { transition: width .18s ease, height .18s ease, transform .16s ease, box-shadow .16s ease, border-width .18s ease; }
-.pin-dot {
-  position: absolute; left: 50%; top: 50%; width: 6px; height: 6px; margin: -3px 0 0 -3px;
-  border-radius: 50%; background: #fff; border: 1.5px solid #0b0d17;
-  box-shadow: 0 0 0 1px rgba(255,255,255,0.6); opacity: 0; pointer-events: none; transition: opacity .18s;
-  z-index: 3;
-}
 #map.pins-mid .gta-pin { width: 24px; height: 24px; margin: 4px; border-width: 1.5px; }
 #map.pins-mid .gta-pin svg { width: 13px; height: 13px; }
 #map.pins-close .gta-pin { width: 16px; height: 16px; margin: 8px; border-width: 1.5px; box-shadow: 0 1px 4px rgba(0,0,0,0.6); }
 #map.pins-close .gta-pin svg { width: 9px; height: 9px; }
-#map.pins-close .pin-dot { opacity: 1; }
 #map.pins-mid .gta-pin .fav-star, #map.pins-close .gta-pin .fav-star { width: 11px; height: 11px; font-size: 7px; top: -4px; right: -4px; }
 #map.pins-close .gta-pin .fav-star { width: 9px; height: 9px; font-size: 6px; top: -4px; right: -4px; }
 .leaflet-marker-icon { /* keep hit area */ }
@@ -1259,7 +1252,6 @@ html, body {
 
 /* Map pins: greyed out + big green check */
 .gta-pin.tracked { filter: grayscale(1) brightness(0.72); border-color: rgba(160, 166, 180, 0.85) !important; box-shadow: 0 2px 6px rgba(0,0,0,0.6) !important; }
-.gta-pin-wrap.is-tracked .pin-dot { filter: grayscale(1); }
 .tracked-check {
   position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
   width: 36px; height: 36px; pointer-events: none; z-index: 6;
@@ -1381,3 +1373,111 @@ html, body {
 .eggcard-link-title { font-weight: 700; font-size: 12.5px; }
 .eggcard-link-note { font-size: 11px; color: var(--muted); line-height: 1.35; margin-top: 2px; }
 .eggcard-link .map-jump { flex: 0 0 auto; white-space: nowrap; }
+
+
+/* ===== FAR ZOOM: smaller pins so County / Town names stay visible ===== */
+#map.pins-far .gta-pin { width: 19px; height: 19px; margin: 6.5px; border-width: 1.5px; box-shadow: 0 1px 3px rgba(0,0,0,0.6); }
+#map.pins-far .gta-pin svg { width: 12px; height: 12px; }
+#map.pins-farther .gta-pin { width: 15px; height: 15px; margin: 8.5px; border-width: 1.2px; box-shadow: 0 1px 3px rgba(0,0,0,0.55); }
+#map.pins-farther .gta-pin svg { width: 9.5px; height: 9.5px; }
+#map.pins-far .gta-pin .fav-star, #map.pins-farther .gta-pin .fav-star { width: 8px; height: 8px; font-size: 5px; top: -3px; right: -3px; }
+#map.pins-far .pin-hanger, #map.pins-farther .pin-hanger { width: 8px; height: 8px; top: -2px; left: -2px; border-width: 1px; }
+#map.pins-far .pin-hanger svg, #map.pins-farther .pin-hanger svg { width: 6px !important; height: 6px !important; }
+#map.pins-far .tracked-check { width: 22px; height: 22px; }
+#map.pins-farther .tracked-check { width: 18px; height: 18px; }
+@media (max-width: 820px) {
+  #map.pins-farther .gta-pin { width: 14px; height: 14px; margin: 9px; }
+  #map.pins-farther .gta-pin svg { width: 9px; height: 9px; }
+}
+
+/* ===== READABLE PLACE LABELS (Inter / Montserrat, bold, strong dark halo) ===== */
+.place-label {
+  font-family: 'Inter', 'Montserrat', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: #ffffff;
+  -webkit-text-stroke: 3px #05060c;
+  paint-order: stroke fill;
+  text-shadow:
+    0 0 2px #000, 0 0 4px rgba(0,0,0,0.95),
+    0 1px 0 #000, 0 -1px 0 #000, 1px 0 0 #000, -1px 0 0 #000,
+    0 2px 6px rgba(0,0,0,0.9);
+}
+.place-label.kind-county { font-size: 17px; font-weight: 900; letter-spacing: 0.16em; color: #ffd75e; -webkit-text-stroke-width: 3.5px; }
+.place-label.kind-region { font-size: 13.5px; letter-spacing: 0.12em; color: #9ff3ff; font-style: italic; }
+.place-label.kind-city { font-size: 15px; font-weight: 900; letter-spacing: 0.1em; color: #ffffff; }
+.place-label.kind-town { font-size: 12px; letter-spacing: 0.06em; color: #ffffff; -webkit-text-stroke-width: 2.6px; }
+.place-label.kind-district { font-size: 11px; letter-spacing: 0.05em; color: #f1f5f9; -webkit-text-stroke-width: 2.4px; }
+.place-label.kind-water { font-size: 11px; letter-spacing: 0.1em; color: #d6f1ff; font-style: italic; -webkit-text-stroke-width: 2.2px; }
+.place-label.tier-minor { font-size: 10.5px; }
+
+/* Tiers: z0-1 counties + cities + regions (+ main towns from z1); z2-3 towns & districts; z4 minor labels faint; z5+ hidden */
+#map[data-zoom="0"] .place-label.kind-town,
+#map[data-zoom="0"] .place-label.kind-district,
+#map[data-zoom="0"] .place-label.kind-water,
+#map[data-zoom="0"] .place-label.tier-minor { opacity: 0; visibility: hidden; }
+#map[data-zoom="1"] .place-label.kind-district,
+#map[data-zoom="1"] .place-label.kind-water,
+#map[data-zoom="1"] .place-label.tier-minor { opacity: 0; visibility: hidden; }
+#map[data-zoom="1"] .place-label.kind-town { opacity: 0.95; visibility: visible; }
+#map[data-zoom="1"] .place-label.kind-town.tier-minor { opacity: 0; visibility: hidden; }
+#map[data-zoom="2"] .place-label.kind-county,
+#map[data-zoom="2"] .place-label.kind-region { opacity: 0.95; }
+#map[data-zoom="2"] .place-label.kind-district { opacity: 0.95; visibility: visible; }
+#map[data-zoom="2"] .place-label.kind-water { opacity: 0; visibility: hidden; }
+#map[data-zoom="2"] .place-label.tier-minor { opacity: 0; visibility: hidden; }
+#map[data-zoom="3"] .place-label.kind-county,
+#map[data-zoom="3"] .place-label.kind-region { opacity: 0.4; }
+#map[data-zoom="3"] .place-label.kind-city,
+#map[data-zoom="3"] .place-label.kind-town,
+#map[data-zoom="3"] .place-label.kind-district { opacity: 0.95; visibility: visible; }
+#map[data-zoom="3"] .place-label.kind-water,
+#map[data-zoom="3"] .place-label.tier-minor { opacity: 0.8; visibility: visible; }
+#map[data-zoom="4"] .place-label.kind-county,
+#map[data-zoom="4"] .place-label.kind-region,
+#map[data-zoom="4"] .place-label.kind-city { opacity: 0; visibility: hidden; }
+#map[data-zoom="4"] .place-label.kind-town,
+#map[data-zoom="4"] .place-label.kind-district,
+#map[data-zoom="4"] .place-label.kind-water,
+#map[data-zoom="4"] .place-label.tier-minor { opacity: 0.35; visibility: visible; }
+#map[data-zoom="5"] .place-label,
+#map[data-zoom="6"] .place-label,
+#map[data-zoom="7"] .place-label { opacity: 0; visibility: hidden; }
+
+@media (max-width: 820px) {
+  .place-label.kind-county { font-size: 13px; letter-spacing: 0.12em; -webkit-text-stroke-width: 3px; }
+  .place-label.kind-region { font-size: 11.5px; }
+  .place-label.kind-city { font-size: 12.5px; }
+  .place-label.kind-town { font-size: 10.5px; }
+  .place-label.kind-district { font-size: 10px; }
+  .place-label.kind-water, .place-label.tier-minor { font-size: 9.5px; }
+}
+
+
+/* ===== GOOGLE MAPS-STYLE TEARDROP / NEEDLE PINS (tip anchored on the exact coordinate) ===== */
+.gta-pin-wrap { position: relative; width: 36px; height: 46px; transform-origin: 50% 100%; transition: transform .18s ease; }
+.pin-needle { position: absolute; left: 0; top: 0; width: 36px; height: 46px; overflow: visible; pointer-events: none;
+  filter: drop-shadow(0 2px 3px rgba(0,0,0,0.55)); }
+.gta-pin { position: absolute !important; left: 50% !important; top: 2px !important; margin: 0 !important;
+  width: 27px !important; height: 27px !important; transform: translateX(-50%);
+  background: transparent !important; border: none !important; box-shadow: none !important; }
+.gta-pin svg { width: 19px !important; height: 19px !important; }
+.gta-pin:hover, .gta-pin.hovered { transform: translateX(-50%) scale(1.16); box-shadow: none !important; }
+.gta-pin.pulse { transform: translateX(-50%) scale(1.14); }
+.gta-pin .fav-star { top: -4px; right: -5px; z-index: 5; }
+.pin-hanger { top: -4px; left: -5px; }
+.tracked-check { left: 50%; top: 15.5px; width: 34px; height: 34px; }
+.gta-pin-wrap.is-tracked .pin-needle { filter: grayscale(1) brightness(0.72) drop-shadow(0 2px 3px rgba(0,0,0,0.55)); }
+.gta-pin.tracked { filter: grayscale(1) brightness(0.8); border: none !important; box-shadow: none !important; }
+
+#map.pins-mid .gta-pin-wrap { transform: scale(0.88); }
+#map.pins-close .gta-pin-wrap { transform: scale(0.94); }
+#map.pins-far .gta-pin-wrap { transform: scale(0.66); }
+#map.pins-farther .gta-pin-wrap { transform: scale(0.54); }
+@media (max-width: 820px) {
+  #map.pins-farther .gta-pin-wrap { transform: scale(0.5); }
+}
+#map.pins-far .tracked-check, #map.pins-farther .tracked-check { width: 30px; height: 30px; }
+.pin-needle { z-index: 0 !important; }
+.gta-pin { z-index: 2 !important; }
+.gta-pin > svg { position: relative; z-index: 2; }

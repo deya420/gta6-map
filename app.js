@@ -21,8 +21,9 @@
     { id: 'style-magazine', label: 'Style Magazines', color: '#ec4899', icon: 'book', defaultOn: false },
     { id: 'clothing-unlock', label: 'Clothing Unlocks', color: '#fbbf24', icon: 'star', defaultOn: false },
     { id: 'tattoo', label: 'Tattoo Parlors', color: '#ef4444', icon: 'ink', defaultOn: false },
-    { id: 'easter-egg', label: 'Easter Eggs', color: '#a3e635', icon: 'easter_egg', defaultOn: false },
+    { id: 'easter-egg', label: 'Easter Eggs', color: '#a3e635', icon: 'easter_egg', defaultOn: true },
     { id: 'strangers-freaks', label: 'Strangers & Freaks', color: '#8b5cf6', icon: 'sf_question', defaultOn: true },
+    { id: 'random-event', label: 'NPC Interactions & Random Events', color: '#0d9488', icon: 'random_event', defaultOn: true },
     // Collectibles (all off by default so the map stays clean)
     { id: 'coll-card', label: "Collectible Cards", color: '#4f46e5', icon: 'coll_card', defaultOn: false, collectible: true },
     { id: 'coll-meteorite', label: "Meteorites", color: '#ea580c', icon: 'coll_meteorite', defaultOn: false, collectible: true },
@@ -51,6 +52,7 @@
 
   const SVG_ICONS = {
     easter_egg: '<svg viewBox="0 0 24 24" width="16" height="16"><defs><clipPath id="eggClip"><path d="M12 2.2c-4.1 0-7.1 6-7.1 11.3 0 4.7 3.1 8.3 7.1 8.3s7.1-3.6 7.1-8.3C19.1 8.2 16.1 2.2 12 2.2z"/></clipPath></defs><path fill="#ffd6ec" d="M12 2.2c-4.1 0-7.1 6-7.1 11.3 0 4.7 3.1 8.3 7.1 8.3s7.1-3.6 7.1-8.3C19.1 8.2 16.1 2.2 12 2.2z"/><g clip-path="url(#eggClip)"><path d="M3 9.2l2.2-1.8 2.3 1.8 2.2-1.8 2.3 1.8 2.2-1.8 2.3 1.8 2.2-1.8 2.3 1.8" fill="none" stroke="#ff3fa4" stroke-width="1.7" stroke-linejoin="round"/><rect x="3" y="11.6" width="18" height="2.6" fill="#22d3ee"/><path d="M3 17.4c1.5-1.6 3-1.6 4.5 0s3 1.6 4.5 0 3-1.6 4.5 0 3 1.6 4.5 0" fill="none" stroke="#facc15" stroke-width="1.8"/><circle cx="8.2" cy="5.9" r="1" fill="#a855f7"/><circle cx="12" cy="4.7" r="1" fill="#22c55e"/><circle cx="15.8" cy="5.9" r="1" fill="#a855f7"/></g><path fill="none" stroke="#09090d" stroke-width="2.2" stroke-linejoin="round" d="M12 2.2c-4.1 0-7.1 6-7.1 11.3 0 4.7 3.1 8.3 7.1 8.3s7.1-3.6 7.1-8.3C19.1 8.2 16.1 2.2 12 2.2z"/></svg>',
+    random_event: '<svg viewBox="0 0 24 24" width="16" height="16"><path d="M10.1 3.4h3.8l-.6 10.4h-2.6z" fill="#fff" stroke="#09090d" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill"/><rect x="10.2" y="16.6" width="3.6" height="3.6" rx="0.8" fill="#fff" stroke="#09090d" stroke-width="3" stroke-linejoin="round" paint-order="stroke fill"/></svg>',
     sf_question: '<svg viewBox="0 0 24 24" width="16" height="16"><path d="M7.4 8.6c0-3 2-4.9 4.7-4.9 2.8 0 4.7 1.8 4.7 4.3 0 2-1 3.1-2.6 4.2-1.1.8-1.6 1.4-1.6 2.7v.5h-2.9v-.7c0-2 .7-3.1 2.2-4.2 1-.7 1.5-1.2 1.5-2.2 0-1.1-.8-1.8-1.8-1.8-1.1 0-1.9.8-1.9 2.1z" fill="#ffe14d" stroke="#09090d" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke fill"/><circle cx="11.1" cy="19.3" r="1.9" fill="#ffe14d" stroke="#09090d" stroke-width="3" paint-order="stroke fill"/></svg>',
     scissors: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12"/></svg>',
     shirt: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23Z"/></svg>',
@@ -242,6 +244,8 @@
     const applyPinScale = () => {
       const z = map.getZoom();
       const el = $('map');
+      el.classList.toggle('pins-far', z <= 2);
+      el.classList.toggle('pins-farther', z <= 1);
       el.classList.toggle('pins-mid', z >= 3 && z < 5);
       el.classList.toggle('pins-close', z >= 5);
       el.dataset.zoom = String(z);
@@ -411,6 +415,7 @@
   const TRACKER_GROUPS = [
     { id: 'easter-egg', label: 'Easter Eggs', icon: '🥚' },
     { id: 'strangers-freaks', label: 'Strangers & Freaks', icon: '❓' },
+    { id: 'random-event', label: 'NPC Interactions & Random Events', icon: '❗' },
     { id: 'clothing', label: 'Clothing Pickups / Unlocks', icon: '👕' },
     { id: 'gang-hideout', label: 'Gang Hideouts', icon: '🥷' },
     { id: 'style-magazine', label: 'Style Magazines', icon: '📖' },
@@ -426,6 +431,7 @@
       let group = 'other';
       if (m.category === 'easter-egg') group = 'easter-egg';
       else if (m.category === 'strangers-freaks') group = 'strangers-freaks';
+      else if (m.category === 'random-event') group = 'random-event';
       else if (m.category === 'gang-hideout') group = 'gang-hideout';
       else if (m.category === 'style-magazine') group = 'style-magazine';
       else if (m.collectible) group = 'collectibles';
@@ -564,9 +570,9 @@
     const star = isFav ? '<span class="fav-star">★</span>' : '';
     return L.divIcon({
       className: '',
-      iconSize: [32, 32],
-      iconAnchor: [16, 16],
-      html: '<div class="gta-pin-wrap' + (arguments[6] ? ' is-tracked' : '') + '"><div class="' + cls + (arguments[6] ? ' tracked' : '') + '" style="background:' + bg + ';--pin-bg:' + bg + '">' + svg + star + (arguments[5] ? HANGER_BADGE : '') + '</div>' + (arguments[6] ? TRACKED_CHECK : '') + '<span class="pin-dot"></span></div>'
+      iconSize: [36, 46],
+      iconAnchor: [18, 46], // sharp needle tip sits exactly on the (x, y) coordinate
+      html: '<div class="gta-pin-wrap' + (arguments[6] ? ' is-tracked' : '') + '"><svg class="pin-needle" viewBox="0 0 36 46" aria-hidden="true"><path d="M18 45.2C16.2 40.5 2.2 28.6 2.2 17.6a15.8 15.8 0 1 1 31.6 0c0 11-14 22.9-15.8 27.6z" fill="' + bg + '" stroke="#0a0b12" stroke-width="1.6" stroke-linejoin="round"/><path d="M18 43.4C16.4 38.9 3.6 27.9 3.6 17.6a14.4 14.4 0 1 1 28.8 0c0 10.3-12.8 21.3-14.4 25.8z" fill="none" stroke="rgba(255,255,255,0.92)" stroke-width="1.3" stroke-linejoin="round"/></svg><div class="' + cls + (arguments[6] ? ' tracked' : '') + '" style="background:' + bg + ';--pin-bg:' + bg + '">' + svg + star + (arguments[5] ? HANGER_BADGE : '') + '</div>' + (arguments[6] ? TRACKED_CHECK : '') + '</div>'
     });
   }
 
@@ -592,7 +598,7 @@
       });
       lm.bindTooltip(
         '<div style="font-weight:700">' + esc(m.name) + '</div><div style="font-size:10.5px;color:#98a2bf">' + esc(typeLabel) + (m.district ? ' · ' + esc(m.district) : '') + '</div>',
-        { direction: 'top', offset: [0, -16], className: 'gta-tip' }
+        { direction: 'top', offset: [0, -44], className: 'gta-tip' }
       );
       if (m.hasDressingRoom === true) lm.setTooltipContent('<div style="font-weight:700">' + esc(m.name) + '</div><div style="font-size:10.5px;color:#98a2bf">' + esc(typeLabel) + (m.district ? ' · ' + esc(m.district) : '') + '</div><div style="font-size:10.5px;color:#ffd166">🧥 Dressing Room</div>');
       lm.on('click', () => openMarkerDetail(m.id));
@@ -614,7 +620,7 @@
       });
       lm.bindTooltip(
         '<div style="font-weight:700">' + esc(p.name) + '</div><div style="font-size:10.5px;color:#ffd166">Custom Pin · X: ' + p.x + ', Y: ' + p.y + '</div>',
-        { direction: 'top', offset: [0, -16], className: 'gta-tip' }
+        { direction: 'top', offset: [0, -44], className: 'gta-tip' }
       );
       lm.on('click', () => openCustomPinDetail(p.id));
       lm.addTo(map);
@@ -677,7 +683,7 @@
     else if (m.category === 'story-location') extraHtml = buildStoryDrawerSection(m);
     else if (m.category === 'safehouse') extraHtml = buildSafehouseDrawerSection(m);
     else if (m.category === 'gang-hideout') extraHtml = buildGangHideoutDrawerSection(m);
-    else if (m.category === 'easter-egg' || m.category === 'strangers-freaks') extraHtml = buildSecretsDrawerSection(m);
+    else if (m.category === 'easter-egg' || m.category === 'strangers-freaks' || m.category === 'random-event') extraHtml = buildSecretsDrawerSection(m);
     else if (m.collectible) extraHtml = buildCollectibleDrawerSection(m);
     if (m.category === 'style-magazine' || m.category === 'clothing-unlock' || UNLOCKS_BY_MARKER.has(m.id)) extraHtml += buildUnlockMarkerDrawerSection(m);
     if (m.eggLinks || m.cardLinks || m.extraPhotos) extraHtml += buildEggCardLinksSection(m);
@@ -782,25 +788,30 @@
 
   function buildSecretsDrawerSection(m) {
     const isEgg = m.category === 'easter-egg';
+    const isRnd = m.category === 'random-event';
     const stats = [];
     const add = (label, val, cls) => { if (val) stats.push('<div class="rob-stat"><span>' + label + '</span><b' + (cls ? ' class="' + cls + '"' : '') + '>' + esc(val) + '</b></div>'); };
     add('Character', m.character);
-    add(isEgg ? 'Available' : 'Chapter / Unlock', m.unlockChapter);
+    add(isRnd ? 'Availability' : (isEgg ? 'Available' : 'Chapter / Unlock'), m.unlockChapter);
     add('Time of Day / Weather', m.timeOfDay);
     const steps = (m.triggerSteps || []);
     return (
       '<div class="divider"></div>' +
-      '<div class="intel-card secrets-card ' + (isEgg ? 'egg-card' : 'sf-card') + '">' +
-        '<div class="intel-head"><span>' + (isEgg ? '🥚 Easter Egg Intel' : '❓ Strangers &amp; Freaks Intel') + '</span>' +
-        (m.intelType ? '<span class="tag" style="background:' + (isEgg ? 'rgba(163,230,53,0.2);color:#d9f99d;border:1px solid rgba(190,242,100,0.45)' : 'rgba(139,92,246,0.25);color:#ddd6fe;border:1px solid rgba(167,139,250,0.5)') + '">' + esc(isEgg ? m.intelType : (m.mission || 'Side Mission')) + '</span>' : '') + '</div>' +
+      '<div class="intel-card secrets-card ' + (isEgg ? 'egg-card' : (isRnd ? 'rnd-card' : 'sf-card')) + '">' +
+        '<div class="intel-head"><span>' + (isEgg ? '🥚 Easter Egg Intel' : (isRnd ? '❗ Random Event Intel' : '❓ Strangers &amp; Freaks Intel')) + '</span>' +
+        (m.intelType ? '<span class="tag" style="background:' + (isEgg ? 'rgba(163,230,53,0.2);color:#d9f99d;border:1px solid rgba(190,242,100,0.45)' : (isRnd ? 'rgba(13,148,136,0.28);color:#99f6e4;border:1px solid rgba(45,212,191,0.5)' : 'rgba(139,92,246,0.25);color:#ddd6fe;border:1px solid rgba(167,139,250,0.5)')) + '">' + esc((isEgg || isRnd) ? m.intelType : (m.mission || 'Side Mission')) + '</span>' : '') + '</div>' +
         (stats.length ? '<div class="rob-grid">' + stats.join('') + '</div>' : '') +
         (m.characterNote ? '<p class="intel-note secrets-note">' + esc(m.characterNote) + '</p>' : '') +
         (m.trigger
-          ? '<div class="intel-subhead">' + (isEgg ? '🔎 How to Find / Trigger' : '▶️ How to Start / Trigger') + '</div><p class="intel-note secrets-trigger">' + esc(m.trigger) + '</p>'
+          ? '<div class="intel-subhead">' + (isEgg ? '🔎 How to Find / Trigger' : (isRnd ? '🔎 What Happens / How to Trigger' : '▶️ How to Start / Trigger')) + '</div><p class="intel-note secrets-trigger">' + esc(m.trigger) + '</p>'
           : '') +
         (m.reward
           ? '<div class="intel-subhead">🎁 ' + (isEgg ? 'What It Gives' : 'Reward') + '</div><p class="intel-note secrets-reward">' + esc(m.reward) + '</p>'
           : '') +
+        ((m.morePhotos || []).length ? '<div class="intel-subhead">📷 More Photos</div><div class="eggcard-photos">' + m.morePhotos.map(p =>
+          '<figure class="eggcard-photo"><span data-lightbox="' + esc(p.full) + '" data-lb-title="' + esc(p.caption || m.name) + '" title="Click to enlarge">' +
+          '<img src="' + esc(p.thumb || p.full) + '" alt="' + esc(p.caption || m.name) + '" loading="lazy" onerror="this.hidden=true"></span>' +
+          '<figcaption>' + esc(p.caption || '') + '</figcaption></figure>').join('') + '</div>' : '') +
         (!m.character && !m.timeOfDay ? '<p class="intel-note secrets-muted">Character &amp; time-of-day requirements: none documented.</p>' : '') +
       '</div>'
     );
@@ -1285,6 +1296,7 @@
       if (storeDirFilter === 'gang-hideout' && m.category !== 'gang-hideout') return false;
       if (storeDirFilter === 'easter-egg' && m.category !== 'easter-egg') return false;
       if (storeDirFilter === 'strangers-freaks' && m.category !== 'strangers-freaks') return false;
+      if (storeDirFilter === 'random-event' && m.category !== 'random-event') return false;
       if ((storeDirFilter === 'collectibles' || storeDirFilter.startsWith('coll-')) && !m.collectible) return false;
       if (q) {
         const hay = (m.name + ' ' + (m.district || '') + ' ' + (m.county || '') + ' ' + (m.robberyType || '') + ' ' + (m.storyType || '') + ' ' + (m.stockTier || '') + ' ' + (m.storyChapter || '') + ' ' + (m.unlockChapter || '') + ' ' + (m.storyNote || '') + ' ' + (m.exclusiveWeapons || []).join(' ') + ' ' + (m.description || '') + ' ' + (m.character || '') + ' ' + (m.timeOfDay || '') + ' ' + (m.trigger || '') + ' ' + (m.reward || '') + ' ' + (m.mission || '') + ' ' + (m.intelType || '') + ' ' + (m.characterNote || '') + ' ' + (m.collectible ? 'collectible ' + (m.collLabel || '') + ' ' + (m.cardSet || '') : '')).toLowerCase();
@@ -2327,13 +2339,13 @@
     if (!places || !places.length) return;
     if (!map.getPane('placeLabelsPane')) {
       const pane = map.createPane('placeLabelsPane');
-      pane.style.zIndex = '420';
+      pane.style.zIndex = '650'; // above the marker pane (600) so pins never cover County / Town names
       pane.style.pointerEvents = 'none';
     }
     places.forEach(p => {
       const icon = L.divIcon({
         className: 'place-label-wrap',
-        html: '<span class="place-label kind-' + esc(p.kind) + '">' + esc(p.name) + '</span>',
+        html: '<span class="place-label kind-' + esc(p.kind) + (p.tier ? ' tier-' + esc(p.tier) : '') + '"' + ((p.dx || p.dy) ? ' style="margin-left:' + ((p.dx || 0) / 32) + 'px;margin-top:' + (-(p.dy || 0) / 32) + 'px"' : '') + '>' + esc(p.name) + '</span>',
         iconSize: [0, 0],
         iconAnchor: [0, 0]
       });
