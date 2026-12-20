@@ -15,7 +15,7 @@
   <link rel="icon" type="image/png" sizes="64x64" href="icons/favicon-64.png?v=3" />
   <link rel="manifest" href="manifest.json" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
-  <link rel="stylesheet" href="styles.css?v=4" />
+  <link rel="stylesheet" href="styles.css?v=6" />
 </head>
 <body>
   <div id="app">
@@ -32,7 +32,7 @@
           <img class="brand-badge" src="icons/icon-192.png?v=3" alt="GTA VI logo" width="38" height="38" />
           <div class="brand-text">
             <h1>LEONIDA MAP</h1>
-            <p>Salons · Hair · Clothes · Outfits · Pins</p>
+            <p>Salons · Clothes · Guns · Story · Robberies</p>
           </div>
         </div>
         <button id="collapseSidebarBtn" class="icon-btn" aria-label="Collapse Panel" title="Collapse Panel">
@@ -43,13 +43,13 @@
       <!-- Global Search -->
       <div class="global-search-wrap">
         <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input id="globalSearch" type="search" placeholder="Search salons, stores, districts..." autocomplete="off" />
+        <input id="globalSearch" type="search" placeholder="Search stores, guns, story spots, bars..." autocomplete="off" />
         <button id="globalSearchClear" class="clear-btn hidden" aria-label="Clear">&times;</button>
       </div>
       <div id="globalSearchResults" class="search-dropdown hidden"></div>
 
       <!-- 5 Top-Level Tabs -->
-      <nav class="main-tabs five-tabs" role="tablist">
+      <nav class="main-tabs five-tabs six-tabs" role="tablist">
         <button class="tab-btn active" data-tab="stores" role="tab">
           <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9 5 4h14l2 5"/><path d="M3 9v10a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1V9"/><path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/></svg>
           <span>Stores</span>
@@ -71,6 +71,11 @@
           <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
           <span>Pins</span>
           <span id="pinsBadge" class="badge hidden">0</span>
+        </button>
+        <button class="tab-btn" data-tab="tracker" role="tab">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>
+          <span>Tracker</span>
+          <span id="trackerBadge" class="badge trk-tab-badge hidden">0</span>
         </button>
       </nav>
 
@@ -105,13 +110,24 @@
 
           <div id="storesDirectoryView" class="hidden">
             <div class="filter-bar">
-              <input id="storeDirSearch" type="search" placeholder="Filter salons, clothing, shoes..." autocomplete="off" />
+              <input id="storeDirSearch" type="search" placeholder="Filter places, guns, story, robberies..." autocomplete="off" />
               <div class="chip-row" id="storeDirChips">
                 <button class="chip active" data-val="all">All</button>
+                <button class="chip" data-val="safehouse">Safehouses (5)</button>
+                <button class="chip" data-val="story-location">Story (16)</button>
+                <button class="chip" data-val="gun-store">Guns (24)</button>
+                <button class="chip" data-val="bar-club">Bars &amp; Clubs (128)</button>
+                <button class="chip" data-val="gas-station">Gas (57)</button>
+                <button class="chip" data-val="robbery">Robberies (159)</button>
+                <button class="chip" data-val="gang-hideout">Gang Hideouts (40)</button>
+                <button class="chip" data-val="easter-egg">🥚 Easter Eggs (247)</button>
+                <button class="chip" data-val="strangers-freaks">❓ Strangers &amp; Freaks (45)</button>
+                <button class="chip chip-coll" data-val="collectibles">🃏 Collectibles (3182)</button>
                 <button class="chip" data-val="haircut">Salons (18)</button>
                 <button class="chip" data-val="clothing">Clothing (67)</button>
                 <button class="chip" data-val="footwear">Shoes (17)</button>
               </div>
+              <div class="chip-row coll-sub-chips hidden" id="collSubChips"></div>
             </div>
             <div id="storesDirectoryList" class="card-list"></div>
           </div>
@@ -217,6 +233,30 @@
             </label>
           </div>
         </section>
+
+        <section id="panel-tracker" class="tab-panel">
+          <div id="trackerSummary" class="trk-summary"></div>
+          <label class="trk-hide-row"><input type="checkbox" id="hideCompletedToggle" /> <span>Hide Completed Pins on the map</span></label>
+          <div class="chip-row" id="trackerStatusChips">
+            <button class="chip active" data-trk-status="all">All</button>
+            <button class="chip" data-trk-status="remaining">Remaining</button>
+            <button class="chip" data-trk-status="done">Done</button>
+            <select id="trackerGroupSelect" class="trk-select" aria-label="Tracker category">
+              <option value="all">All categories</option>
+              <option value="easter-egg">🥚 Easter Eggs</option>
+              <option value="strangers-freaks">❓ Strangers &amp; Freaks</option>
+              <option value="clothing">👕 Clothing Pickups / Unlocks</option>
+              <option value="gang-hideout">🥷 Gang Hideouts</option>
+              <option value="style-magazine">📖 Style Magazines</option>
+              <option value="collectibles">🃏 Collectibles</option>
+              <option value="other">📍 Other Locations</option>
+            </select>
+          </div>
+          <input id="trackerSearch" type="search" class="pin-search" placeholder="Search tracker: eggs, missions, cards, meteorites..." autocomplete="off" />
+          <div id="trackerCollBreakdown" class="trk-coll-breakdown hidden"></div>
+          <div id="trackerCount" class="trk-count"></div>
+          <div id="trackerList" class="card-list"></div>
+        </section>
       </div>
 
       <!-- In-Panel Store / Location Detail View (slides over left panel with Back button) -->
@@ -268,7 +308,7 @@
 
     <!-- Custom Pin Modal -->
     <div id="pinModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
-      <div class="modal-card">
+      <div class="modal-card pin-modal-card">
         <div class="modal-header">
           <h2 id="pinModalTitle">Add Custom Pin</h2>
           <button id="closePinModalBtn" class="icon-btn">&times;</button>
@@ -283,31 +323,21 @@
             <span>Location Name</span>
             <input id="pinNameInput" type="text" required placeholder="e.g. Secret Rooftop Stash" maxlength="60" />
           </label>
-          <div class="field-row">
-            <label class="field">
-              <span>Icon</span>
-              <select id="pinIconInput">
-                <option value="star">★ Star</option>
-                <option value="pin">📍 Pin</option>
-                <option value="home">🏠 Safehouse</option>
-                <option value="car">🚗 Car Spot</option>
-                <option value="money">💵 Money</option>
-                <option value="heart">♥ Favorite</option>
-                <option value="camera">📷 Photo Spot</option>
-                <option value="skull">💀 Danger</option>
-              </select>
-            </label>
-            <label class="field">
-              <span>Color</span>
-              <div class="color-swatches" id="pinColorSwatches">
-                <button type="button" class="cswatch active" data-color="#ff4f8b" style="background:#ff4f8b"></button>
-                <button type="button" class="cswatch" data-color="#00e5ff" style="background:#00e5ff"></button>
-                <button type="button" class="cswatch" data-color="#ffd166" style="background:#ffd166"></button>
-                <button type="button" class="cswatch" data-color="#4ade80" style="background:#4ade80"></button>
-                <button type="button" class="cswatch" data-color="#a855f7" style="background:#a855f7"></button>
-                <button type="button" class="cswatch" data-color="#fb923c" style="background:#fb923c"></button>
-              </div>
-            </label>
+          <div class="field pin-icon-field">
+            <span>Pin Logo <em id="pinIconLabel" class="pin-icon-label">Star · Main Pin</em></span>
+            <input type="hidden" id="pinIconInput" value="star" />
+            <div class="pin-icon-grid" id="pinIconGrid" role="radiogroup" aria-label="Pin logo"></div>
+          </div>
+          <div class="field pin-color-field">
+            <span>Color</span>
+            <div class="color-swatches" id="pinColorSwatches">
+              <button type="button" class="cswatch active" data-color="#ff4f8b" style="background:#ff4f8b"></button>
+              <button type="button" class="cswatch" data-color="#00e5ff" style="background:#00e5ff"></button>
+              <button type="button" class="cswatch" data-color="#ffd166" style="background:#ffd166"></button>
+              <button type="button" class="cswatch" data-color="#4ade80" style="background:#4ade80"></button>
+              <button type="button" class="cswatch" data-color="#a855f7" style="background:#a855f7"></button>
+              <button type="button" class="cswatch" data-color="#fb923c" style="background:#fb923c"></button>
+            </div>
           </div>
           <label class="field">
             <span>Notes</span>
@@ -342,6 +372,6 @@
   </div>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-  <script src="app.js?v=4"></script>
+  <script src="app.js?v=6"></script>
 </body>
 </html>

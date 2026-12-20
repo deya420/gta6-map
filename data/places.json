@@ -1,0 +1,272 @@
+[
+  {
+    "name": "Lummox County",
+    "x": -3280,
+    "y": 7354,
+    "kind": "county"
+  },
+  {
+    "name": "Kelly County",
+    "x": -5196,
+    "y": 3691,
+    "kind": "county"
+  },
+  {
+    "name": "Leonard County",
+    "x": -1059,
+    "y": 4401,
+    "kind": "county"
+  },
+  {
+    "name": "Vice-Dale County",
+    "x": -67,
+    "y": 5,
+    "kind": "county"
+  },
+  {
+    "name": "Mariana County",
+    "x": -4993,
+    "y": -3635,
+    "kind": "county"
+  },
+  {
+    "name": "Mount Kalaga National Park",
+    "x": -3864,
+    "y": 6144,
+    "kind": "region"
+  },
+  {
+    "name": "Grassrivers",
+    "x": -3840,
+    "y": -4104,
+    "kind": "region"
+  },
+  {
+    "name": "Leonida Keys",
+    "x": -4304,
+    "y": -6504,
+    "kind": "region"
+  },
+  {
+    "name": "Vice City",
+    "x": 344,
+    "y": 808,
+    "kind": "city"
+  },
+  {
+    "name": "Vice Beach",
+    "x": 1468,
+    "y": 836,
+    "kind": "town"
+  },
+  {
+    "name": "Port Gellhorn",
+    "x": -7240,
+    "y": 4224,
+    "kind": "city"
+  },
+  {
+    "name": "Ambrosia",
+    "x": -3064,
+    "y": 4536,
+    "kind": "city"
+  },
+  {
+    "name": "Millport",
+    "x": -544,
+    "y": 6680,
+    "kind": "town"
+  },
+  {
+    "name": "Belville",
+    "x": -1396,
+    "y": 2864,
+    "kind": "town"
+  },
+  {
+    "name": "Waning Sands",
+    "x": 0,
+    "y": 3788,
+    "kind": "town"
+  },
+  {
+    "name": "Capri",
+    "x": -7104,
+    "y": 168,
+    "kind": "town"
+  },
+  {
+    "name": "Watson Bay",
+    "x": -5560,
+    "y": -3552,
+    "kind": "town"
+  },
+  {
+    "name": "Hamlet",
+    "x": -2384,
+    "y": -3392,
+    "kind": "town"
+  },
+  {
+    "name": "Key Lento",
+    "x": -2168,
+    "y": -6048,
+    "kind": "town"
+  },
+  {
+    "name": "Goose Key",
+    "x": -7040,
+    "y": -7264,
+    "kind": "town"
+  },
+  {
+    "name": "VC International Airport",
+    "x": -2800,
+    "y": -624,
+    "kind": "town"
+  },
+  {
+    "name": "Port Vice City",
+    "x": 757,
+    "y": -627,
+    "kind": "town"
+  },
+  {
+    "name": "Mount Kalaga",
+    "x": -3430,
+    "y": 6471,
+    "kind": "town"
+  },
+  {
+    "name": "Lake Leonida",
+    "x": -1975,
+    "y": 4792,
+    "kind": "town"
+  },
+  {
+    "name": "Emerald Springs",
+    "x": -4076,
+    "y": 2590,
+    "kind": "town"
+  },
+  {
+    "name": "Southwind",
+    "x": -6366,
+    "y": -6469,
+    "kind": "town"
+  },
+  {
+    "name": "Downtown",
+    "x": -706,
+    "y": 417,
+    "kind": "district"
+  },
+  {
+    "name": "Little Cuba",
+    "x": -1205,
+    "y": 180,
+    "kind": "district"
+  },
+  {
+    "name": "Crosstown",
+    "x": -655,
+    "y": 1092,
+    "kind": "district"
+  },
+  {
+    "name": "La Perle",
+    "x": -883,
+    "y": 1494,
+    "kind": "district"
+  },
+  {
+    "name": "Stockyard",
+    "x": -250,
+    "y": 1725,
+    "kind": "district"
+  },
+  {
+    "name": "Tequesta",
+    "x": -998,
+    "y": -1314,
+    "kind": "district"
+  },
+  {
+    "name": "Bayside",
+    "x": -355,
+    "y": 1262,
+    "kind": "district"
+  },
+  {
+    "name": "Rockridge",
+    "x": -1175,
+    "y": 878,
+    "kind": "district"
+  },
+  {
+    "name": "Salton",
+    "x": -1319,
+    "y": -584,
+    "kind": "district"
+  },
+  {
+    "name": "Southside",
+    "x": -1837,
+    "y": -2185,
+    "kind": "district"
+  },
+  {
+    "name": "Balsero",
+    "x": -2190,
+    "y": 446,
+    "kind": "district"
+  },
+  {
+    "name": "Peacock Bay",
+    "x": -1177,
+    "y": -1976,
+    "kind": "district"
+  },
+  {
+    "name": "Decor District",
+    "x": -231,
+    "y": 2136,
+    "kind": "district"
+  },
+  {
+    "name": "Ocean Beach",
+    "x": 2180,
+    "y": 570,
+    "kind": "district"
+  },
+  {
+    "name": "Washington Beach",
+    "x": 2079,
+    "y": 2298,
+    "kind": "district"
+  },
+  {
+    "name": "Bonanza",
+    "x": -3942,
+    "y": 8530,
+    "kind": "town"
+  },
+  {
+    "name": "Grayson",
+    "x": -5671,
+    "y": 6886,
+    "kind": "town"
+  },
+  {
+    "name": "North Beaches",
+    "x": 920,
+    "y": 4400,
+    "kind": "town"
+  },
+  {
+    "name": "Starfish Island",
+    "x": 955,
+    "y": 425,
+    "kind": "district"
+  }
+]

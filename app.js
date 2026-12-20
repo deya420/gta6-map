@@ -11,13 +11,47 @@
     { id: 'clothing-souvenir', label: 'Swimwear & Souvenir', color: '#14b8a6', icon: 'shirt_swim', defaultOn: false },
     { id: 'clothing-thrift', label: 'Thrift Stores', color: '#a855f7', icon: 'shirt_thrift', defaultOn: true },
     { id: 'footwear', label: 'Shoe Stores', color: '#f97316', icon: 'shoe', defaultOn: true },
+    { id: 'gun-store', label: 'Gun Stores', color: '#dc2626', icon: 'gun', defaultOn: true },
+    { id: 'safehouse', label: 'Safehouses', color: '#10b981', icon: 'safehouse_icon', defaultOn: true },
+    { id: 'story-location', label: 'Story Locations', color: '#f59e0b', icon: 'story', defaultOn: true },
+    { id: 'bar-club', label: 'Bars & Clubs', color: '#d946ef', icon: 'cocktail', defaultOn: false },
+    { id: 'gas-station', label: 'Gas Stations', color: '#0ea5e9', icon: 'gas_pump', defaultOn: false },
+    { id: 'gang-hideout', label: 'Gang Hideouts', color: '#b91c1c', icon: 'gang_skull', defaultOn: true },
+    { id: 'robbery', label: 'Robbery Spots', color: '#e11d48', icon: 'robbery', defaultOn: false },
     { id: 'style-magazine', label: 'Style Magazines', color: '#ec4899', icon: 'book', defaultOn: false },
     { id: 'clothing-unlock', label: 'Clothing Unlocks', color: '#fbbf24', icon: 'star', defaultOn: false },
     { id: 'tattoo', label: 'Tattoo Parlors', color: '#ef4444', icon: 'ink', defaultOn: false },
+    { id: 'easter-egg', label: 'Easter Eggs', color: '#a3e635', icon: 'easter_egg', defaultOn: false },
+    { id: 'strangers-freaks', label: 'Strangers & Freaks', color: '#8b5cf6', icon: 'sf_question', defaultOn: true },
+    // Collectibles (all off by default so the map stays clean)
+    { id: 'coll-card', label: "Collectible Cards", color: '#4f46e5', icon: 'coll_card', defaultOn: false, collectible: true },
+    { id: 'coll-meteorite', label: "Meteorites", color: '#ea580c', icon: 'coll_meteorite', defaultOn: false, collectible: true },
+    { id: 'coll-hidden-package', label: "Hidden Packages", color: '#b45309', icon: 'coll_package', defaultOn: false, collectible: true },
+    { id: 'coll-cocaine-flamingo', label: "Cocaine Flamingos", color: '#ec4899', icon: 'coll_flamingo', defaultOn: false, collectible: true },
+    { id: 'coll-treasure', label: "Kenton's Treasures", color: '#a16207', icon: 'coll_treasure', defaultOn: false, collectible: true },
+    { id: 'coll-doubloon', label: "Doubloons", color: '#ca8a04', icon: 'coll_doubloon', defaultOn: false, collectible: true },
+    { id: 'coll-shipwreck', label: "Kenton's Dive Sites", color: '#0e7490', icon: 'coll_shipwreck', defaultOn: false, collectible: true },
+    { id: 'coll-underwater', label: "Underwater Discoveries", color: '#0284c7', icon: 'coll_underwater', defaultOn: false, collectible: true },
+    { id: 'coll-ahol-street-art', label: "Ahol Street Art", color: '#0891b2', icon: 'coll_spray', defaultOn: false, collectible: true },
+    { id: 'coll-mural', label: "1010 Murals", color: '#c2410c', icon: 'coll_mural', defaultOn: false, collectible: true },
+    { id: 'coll-luxury-watch', label: "Luxury Watches", color: '#d4a017', icon: 'coll_watch', defaultOn: false, collectible: true },
+    { id: 'coll-magazine', label: "Magazines, Books & Comics", color: '#e11d48', icon: 'coll_magazine', defaultOn: false, collectible: true },
+    { id: 'coll-message-bottle', label: "Messages in a Bottle", color: '#0d9488', icon: 'coll_bottle', defaultOn: false, collectible: true },
+    { id: 'coll-book-swap', label: "Book Swaps", color: '#16a34a', icon: 'coll_books', defaultOn: false, collectible: true },
+    { id: 'coll-playlist', label: "Unique Playlists", color: '#9333ea', icon: 'coll_playlist', defaultOn: false, collectible: true },
+    { id: 'coll-waink-landmark', label: "WAiNK: Landmarks", color: '#0f766e', icon: 'coll_waink_landmark', defaultOn: false, collectible: true },
+    { id: 'coll-waink-curiosity', label: "WAiNK: Curiosities", color: '#7c3aed', icon: 'coll_waink_curio', defaultOn: false, collectible: true },
+    { id: 'coll-waink-sculpture', label: "WAiNK: Sculptures", color: '#78716c', icon: 'coll_waink_sculpt', defaultOn: false, collectible: true },
+    { id: 'coll-waink-peewee', label: "WAiNK: Peewees Billboards", color: '#d97706', icon: 'coll_waink_peewee', defaultOn: false, collectible: true },
+    { id: 'coll-waink-noflusher', label: "WAiNK: No Flusher Tags", color: '#475569', icon: 'coll_waink_noflush', defaultOn: false, collectible: true },
+    { id: 'coll-yellow-loot-box', label: "Yellow Loot Boxes", color: '#eab308', icon: 'coll_yellowbox', defaultOn: false, collectible: true },
+    { id: 'coll-scoop-container', label: "SCOOP Containers", color: '#f97316', icon: 'coll_scoop', defaultOn: false, collectible: true },
     { id: 'custom-pins', label: 'My Custom Pins', color: '#ffd166', icon: 'pin', defaultOn: true },
   ];
 
   const SVG_ICONS = {
+    easter_egg: '<svg viewBox="0 0 24 24" width="16" height="16"><defs><clipPath id="eggClip"><path d="M12 2.2c-4.1 0-7.1 6-7.1 11.3 0 4.7 3.1 8.3 7.1 8.3s7.1-3.6 7.1-8.3C19.1 8.2 16.1 2.2 12 2.2z"/></clipPath></defs><path fill="#ffd6ec" d="M12 2.2c-4.1 0-7.1 6-7.1 11.3 0 4.7 3.1 8.3 7.1 8.3s7.1-3.6 7.1-8.3C19.1 8.2 16.1 2.2 12 2.2z"/><g clip-path="url(#eggClip)"><path d="M3 9.2l2.2-1.8 2.3 1.8 2.2-1.8 2.3 1.8 2.2-1.8 2.3 1.8 2.2-1.8 2.3 1.8" fill="none" stroke="#ff3fa4" stroke-width="1.7" stroke-linejoin="round"/><rect x="3" y="11.6" width="18" height="2.6" fill="#22d3ee"/><path d="M3 17.4c1.5-1.6 3-1.6 4.5 0s3 1.6 4.5 0 3-1.6 4.5 0 3 1.6 4.5 0" fill="none" stroke="#facc15" stroke-width="1.8"/><circle cx="8.2" cy="5.9" r="1" fill="#a855f7"/><circle cx="12" cy="4.7" r="1" fill="#22c55e"/><circle cx="15.8" cy="5.9" r="1" fill="#a855f7"/></g><path fill="none" stroke="#09090d" stroke-width="2.2" stroke-linejoin="round" d="M12 2.2c-4.1 0-7.1 6-7.1 11.3 0 4.7 3.1 8.3 7.1 8.3s7.1-3.6 7.1-8.3C19.1 8.2 16.1 2.2 12 2.2z"/></svg>',
+    sf_question: '<svg viewBox="0 0 24 24" width="16" height="16"><path d="M7.4 8.6c0-3 2-4.9 4.7-4.9 2.8 0 4.7 1.8 4.7 4.3 0 2-1 3.1-2.6 4.2-1.1.8-1.6 1.4-1.6 2.7v.5h-2.9v-.7c0-2 .7-3.1 2.2-4.2 1-.7 1.5-1.2 1.5-2.2 0-1.1-.8-1.8-1.8-1.8-1.1 0-1.9.8-1.9 2.1z" fill="#ffe14d" stroke="#09090d" stroke-width="3.2" stroke-linejoin="round" paint-order="stroke fill"/><circle cx="11.1" cy="19.3" r="1.9" fill="#ffe14d" stroke="#09090d" stroke-width="3" paint-order="stroke fill"/></svg>',
     scissors: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.12 15.88M14.47 14.48 20 20M8.12 8.12 12 12"/></svg>',
     shirt: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23Z"/></svg>',
     jersey: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8Z"/></svg>',
@@ -30,6 +64,25 @@
     shirt_swim: '<svg viewBox="0 0 24 24" width="16" height="16"><path fill="#fff" stroke="#09090d" stroke-width="2.2" stroke-linejoin="round" paint-order="stroke fill" d="M8.4 2.6 12 5.6l3.6-3 5.3 2.7-1.7 4.7-1.7-.8V21H6.5V9.2l-1.7.8L3.1 5.3z"/><path fill="var(--pin-bg, #333)" d="M8.2 2.5 12 5.7 9.3 8.4 6.9 4.2zM15.8 2.5 12 5.7l2.7 2.7 2.4-4.2z"/><path stroke="var(--pin-bg, #333)" stroke-width="1.1" stroke-linecap="round" d="M12 6.2v14.3"/><path fill="var(--pin-bg, #333)" d="M15.3 13.2c-.9-1.2-2-1.4-2.9-.8.8.1 1.6.5 2.1 1.2zm.2-.2c1.2-.5 2.2-.1 2.7.9-.8-.4-1.6-.4-2.4 0zm-.3-.4c-.2-1.3.4-2.2 1.5-2.5-.5.7-.6 1.5-.3 2.4zm-.2.3c-1-.8-1.2-1.9-.6-2.8.1.9.5 1.6 1.2 2.1z"/><path stroke="var(--pin-bg, #333)" stroke-width="1" stroke-linecap="round" d="M15.1 13.4c-.2 1.6-.1 3 .4 4.3"/></svg>',
     shirt_thrift: '<svg viewBox="0 0 24 24" width="16" height="16"><path fill="#fff" stroke="#09090d" stroke-width="2.2" stroke-linejoin="round" paint-order="stroke fill" d="M8.6 2.6h6.8l5.9 2.8-1.8 4.6-2-.9V21H6.5V9.1l-2 .9-1.8-4.6z"/><path fill="var(--pin-bg, #333)" d="M9.1 2.6h5.8c-.2 1.9-1.3 3-2.9 3s-2.7-1.1-2.9-3z"/><path fill="#fff" d="M10.3 2.6h3.4c-.1 1-.7 1.6-1.7 1.6s-1.6-.6-1.7-1.6z"/><path fill="var(--pin-bg, #333)" d="m3.55 7.55 2.35-1.05.75 1.9-2.35 1.05zM20.45 7.55 18.1 6.5l-.75 1.9 2.35 1.05z"/><rect x="13" y="12.2" width="3.4" height="3.4" rx=".7" fill="none" stroke="var(--pin-bg, #333)" stroke-width="1" stroke-dasharray="1.1 .8"/></svg>',
     shoe: '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 16h18v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2Z" stroke="#09090d" stroke-width="4.2" paint-order="stroke"/><path d="M4 16 6 8l4 3 3-2 4 3.5c1.5 1 3 1.5 4 3.5" stroke="#09090d" stroke-width="4.2" paint-order="stroke"/><path d="M3 16h18v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2Z"/><path d="M4 16 6 8l4 3 3-2 4 3.5c1.5 1 3 1.5 4 3.5"/></svg>',
+    gun: '<svg viewBox="0 0 24 24" width="16" height="16"><path fill="#fff" stroke="#09090d" stroke-width="2.2" stroke-linejoin="round" paint-order="stroke fill" d="M2.5 8.2h16.5v2.2h2.5v2.2h-2.5v1.2H11.5l-1.4 6.2H6.4l1.3-5.7H5.5l-.8-1.5H2.5z"/><path fill="var(--pin-bg, #dc2626)" d="M11.6 12.2h2.6v1.4h-2.6z"/><circle cx="5.2" cy="10.2" r="0.9" fill="var(--pin-bg, #dc2626)"/></svg>',
+    story: '<svg viewBox="0 0 24 24" width="16" height="16"><path fill="#fff" stroke="#09090d" stroke-width="2.4" stroke-linejoin="round" paint-order="stroke fill" d="M12 2.2 14.9 8.2l6.6.9-4.8 4.6 1.2 6.6L12 17.2 6.1 20.3l1.2-6.6-4.8-4.6 6.6-.9z"/><circle cx="12" cy="12" r="2.2" fill="var(--pin-bg, #f59e0b)"/></svg>',
+    safehouse_icon: '<svg viewBox="0 0 24 24" width="16" height="16"><path fill="#fff" stroke="#09090d" stroke-width="2.4" stroke-linejoin="round" paint-order="stroke fill" d="M12 2.6 2.6 10.6h2.6v9.8h13.6v-9.8h2.6z"/><rect x="9.6" y="13.2" width="4.8" height="7.2" rx="0.6" fill="var(--pin-bg, #10b981)"/><rect x="10.2" y="8.2" width="3.6" height="2.8" rx="0.5" fill="var(--pin-bg, #10b981)"/></svg>',
+    cocktail: '<svg viewBox="0 0 24 24" width="16" height="16"><path fill="#fff" stroke="#09090d" stroke-width="2.2" stroke-linejoin="round" paint-order="stroke fill" d="M3.5 4.5h17l-7.2 8.2v6.1h3.5v2H7.2v-2h3.5v-6.1z"/><path stroke="var(--pin-bg, #d946ef)" stroke-width="1.6" stroke-linecap="round" d="M7.2 7.4h9.6"/><circle cx="14.2" cy="6.6" r="1.4" fill="var(--pin-bg, #d946ef)"/></svg>',
+    gas_pump: '<svg viewBox="0 0 24 24" width="16" height="16"><path fill="#fff" stroke="#09090d" stroke-width="2.2" stroke-linejoin="round" paint-order="stroke fill" d="M4.5 4.5a2 2 0 0 1 2-2h7a2 2 0 0 1 2 2v16h-11zM3 20.5h14v1.5H3z"/><rect x="6.8" y="5.2" width="6.4" height="4.6" rx="0.8" fill="var(--pin-bg, #0ea5e9)"/><path fill="none" stroke="#09090d" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" d="M15.5 9.5h1.8a1.5 1.5 0 0 1 1.5 1.5v5.5a1.5 1.5 0 0 0 3 0V8.2l-2.3-2.5"/><path fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M15.5 9.5h1.8a1.5 1.5 0 0 1 1.5 1.5v5.5a1.5 1.5 0 0 0 3 0V8.2l-2.3-2.5"/></svg>',
+    cp_star: '<svg viewBox="0 0 24 24" width="16" height="16"><path fill="#fff" stroke="#09090d" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke fill" d="m12 2.3 2.95 6.05 6.65.95-4.8 4.65 1.15 6.6L12 17.45l-5.95 3.1 1.15-6.6-4.8-4.65 6.65-.95z"/></svg>',
+    cp_car: '<svg viewBox="0 0 24 24" width="16" height="16"><path fill="#fff" stroke="#09090d" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke fill" d="M4.2 11.2 5.9 6.6A2 2 0 0 1 7.8 5.3h8.4a2 2 0 0 1 1.9 1.3l1.7 4.6c.9.3 1.5 1.1 1.5 2.1v3.4c0 .6-.4 1-1 1h-1v1.1c0 .7-.5 1.2-1.2 1.2h-.9c-.7 0-1.2-.5-1.2-1.2v-1.1H8v1.1c0 .7-.5 1.2-1.2 1.2h-.9c-.7 0-1.2-.5-1.2-1.2v-1.1h-1c-.6 0-1-.4-1-1v-3.4c0-1 .6-1.8 1.5-2.1z"/><path fill="var(--pin-bg, #333)" d="M7.6 7.2h8.8l1.25 3.6H6.35z"/><circle cx="6.9" cy="14.1" r="1.25" fill="var(--pin-bg, #333)"/><circle cx="17.1" cy="14.1" r="1.25" fill="var(--pin-bg, #333)"/></svg>',
+    cp_pin: '<svg viewBox="0 0 24 24" width="16" height="16"><path fill="#fff" stroke="#09090d" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke fill" d="M12 2.2c-3.9 0-6.9 3-6.9 6.8 0 4.9 6.1 12.4 6.9 13.3.8-.9 6.9-8.4 6.9-13.3 0-3.8-3-6.8-6.9-6.8z"/><circle cx="12" cy="9" r="2.6" fill="var(--pin-bg, #333)"/></svg>',
+    cp_money: '<svg viewBox="0 0 24 24" width="16" height="16"><circle cx="12" cy="12" r="9.4" fill="#fff" stroke="#09090d" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke fill"/><circle cx="12" cy="12" r="7.1" fill="none" stroke="var(--pin-bg, #333)" stroke-width="1"/><text x="12" y="16.6" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="12.5" fill="var(--pin-bg, #333)">$</text></svg>',
+    cp_house: '<svg viewBox="0 0 24 24" width="16" height="16"><path fill="#fff" stroke="#09090d" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke fill" d="M12 2.6 2.6 10.6h2.6v9.8h13.6v-9.8h2.6z"/><rect x="9.6" y="13.2" width="4.8" height="7.2" rx="0.6" fill="var(--pin-bg, #10b981)"/><rect x="10.2" y="8.2" width="3.6" height="2.8" rx="0.5" fill="var(--pin-bg, #10b981)"/></svg>',
+    cp_boat: '<svg viewBox="0 0 24 24" width="16" height="16"><path fill="#fff" stroke="#09090d" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke fill" d="M12 2.4v11.2H4.2z"/><path fill="#fff" stroke="#09090d" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke fill" d="M13.6 4.6 20 13.6h-6.4z"/><path fill="#fff" stroke="#09090d" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke fill" d="M2.6 15.4h18.8l-2.3 4.3c-.4.7-1.1 1.1-1.9 1.1H6.8c-.8 0-1.5-.4-1.9-1.1z"/></svg>',
+    cp_flag: '<svg viewBox="0 0 24 24" width="16" height="16"><path fill="#fff" stroke="#09090d" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke fill" d="M5.2 2.6h1.9v18.8H5.2z"/><path fill="#fff" stroke="#09090d" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke fill" d="M7.1 3.4h12.6l-2.9 4.3 2.9 4.3H7.1z"/><path fill="var(--pin-bg, #333)" d="M9.1 5.3h2v2h-2zM13.1 7.3h2v2h-2zM11.1 7.3h2v2h-2zM9.1 9.3h2v2h-2zM13.1 3.9h2v1.4h-2z" opacity=".9"/></svg>',
+    cp_shirt: '<svg viewBox="0 0 24 24" width="16" height="16"><path fill="#fff" stroke="#09090d" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke fill" d="M8.6 2.6h6.8l6.1 2.9-1.9 4.6-2.1-.9V21H6.5V9.2l-2.1.9L2.5 5.5z"/><path fill="none" stroke="var(--pin-bg, #333)" stroke-width="1.3" stroke-linecap="round" d="M9.4 3.1c.3 1.7 1.3 2.6 2.6 2.6s2.3-.9 2.6-2.6"/></svg>',
+    cp_gun: '<svg viewBox="0 0 24 24" width="16" height="16"><path fill="#fff" stroke="#09090d" stroke-width="2.2" stroke-linejoin="round" paint-order="stroke fill" d="M2.5 8.2h16.5v2.2h2.5v2.2h-2.5v1.2H11.5l-1.4 6.2H6.4l1.3-5.7H5.5l-.8-1.5H2.5z"/><path fill="var(--pin-bg, #dc2626)" d="M11.6 12.2h2.6v1.4h-2.6z"/><circle cx="5.2" cy="10.2" r="0.9" fill="var(--pin-bg, #dc2626)"/></svg>',
+    cp_camera: '<svg viewBox="0 0 24 24" width="16" height="16"><path fill="#fff" stroke="#09090d" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke fill" d="M9.2 3.2h5.6l1.5 2.4H20a2 2 0 0 1 2 2v10.2a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V7.6a2 2 0 0 1 2-2h3.7z"/><circle cx="12" cy="12.7" r="4.3" fill="#fff" stroke="#09090d" stroke-width="1.6"/><circle cx="12" cy="12.7" r="2.5" fill="var(--pin-bg, #333)"/><circle cx="11.2" cy="11.9" r=".8" fill="#fff"/><rect x="17.6" y="7.2" width="2.4" height="1.6" rx=".5" fill="var(--pin-bg, #333)"/></svg>',
+    cp_skull: '<svg viewBox="0 0 24 24" width="16" height="16"><path fill="#fff" stroke="#09090d" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round" paint-order="stroke fill" d="M12 2.4c-5 0-8.6 3.5-8.6 8.2 0 2.6 1.2 4.7 3.1 6v2.3c0 1.4 1.1 2.5 2.5 2.5h6c1.4 0 2.5-1.1 2.5-2.5v-2.3c1.9-1.3 3.1-3.4 3.1-6 0-4.7-3.6-8.2-8.6-8.2z"/><circle cx="8.8" cy="10.8" r="2" fill="#09090d"/><circle cx="15.2" cy="10.8" r="2" fill="#09090d"/><path fill="#09090d" d="M12 13.4l-1.2 2.1h2.4z"/><path stroke="#09090d" stroke-width="1.2" d="M10.2 17.4v3.4M13.8 17.4v3.4"/></svg>',
+    cp_heart: '<svg viewBox="0 0 24 24" width="15" height="15" fill="#fff" stroke="#09090d" stroke-width="2.2" stroke-linejoin="round" paint-order="stroke fill"><path d="M12 21.35 10.55 20.03C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>',
+    gang_skull: '<svg viewBox="0 0 24 24" width="16" height="16"><path fill="#e9edf2" stroke="#09090d" stroke-width="2.2" stroke-linejoin="round" paint-order="stroke fill" d="M12 2.2c-4.3 0-6.9 3.1-6.9 7.4v4.1c0 4.7 2.8 8.1 6.9 8.1s6.9-3.4 6.9-8.1V9.6c0-4.3-2.6-7.4-6.9-7.4z"/><path fill="#fff" stroke="#09090d" stroke-width="1" stroke-linejoin="round" paint-order="stroke fill" d="M6.6 8.1h10.8v3.6c-2.4.9-8.4.9-10.8 0z"/><ellipse cx="9.3" cy="9.9" rx="1.35" ry="1.05" fill="#09090d"/><ellipse cx="14.7" cy="9.9" rx="1.35" ry="1.05" fill="#09090d"/><path fill="#09090d" d="M12 12.9c-2.35 0-4.05 1.65-4.05 3.8 0 2.2 1.75 3.9 4.05 3.9s4.05-1.7 4.05-3.9c0-2.15-1.7-3.8-4.05-3.8z"/><text x="12" y="19.05" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="900" font-size="6.4" fill="#ffd84d" stroke="#09090d" stroke-width=".35" paint-order="stroke fill">$</text></svg>',
+    robbery: '<svg viewBox="0 0 24 24" width="16" height="16"><path fill="#fff" stroke="#09090d" stroke-width="2.2" stroke-linejoin="round" paint-order="stroke fill" d="M8.5 3.2h7l-1.4 3.3h-4.2zM8.8 7.5h6.4c3.4 2.1 4.6 5.1 4.6 8.2 0 3.1-2.6 5.3-7.8 5.3s-7.8-2.2-7.8-5.3c0-3.1 1.2-6.1 4.6-8.2z"/><path fill="none" stroke="var(--pin-bg, #e11d48)" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" d="M12 10.4v7.6M14 12.1c0-.9-.9-1.4-2-1.4s-2 .5-2 1.4.8 1.3 2 1.6 2 .7 2 1.6-.9 1.5-2 1.5-2-.6-2-1.5"/></svg>',
     book: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg>',
     ink: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 6.91-1.01L12 2Z"/></svg>',
     pin: '<svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>',
@@ -40,6 +93,28 @@
     heart: '<svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor"><path d="M12 21.35 10.55 20.03C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>',
     camera: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3Z"/><circle cx="12" cy="13" r="3"/></svg>',
     skull: '<svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="11" r="7"/><circle cx="9.5" cy="10.5" r="1" fill="currentColor"/><circle cx="14.5" cy="10.5" r="1" fill="currentColor"/><path d="M9 18v3M12 18v3M15 18v3"/></svg>',
+    coll_card: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\"><rect x=\"3\" y=\"4.5\" width=\"11\" height=\"15\" rx=\"1.6\" transform=\"rotate(-14 8.5 12)\" fill=\"#93c5fd\" stroke=\"#09090d\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" paint-order=\"stroke fill\"/><rect x=\"9\" y=\"3.5\" width=\"11.5\" height=\"16.5\" rx=\"1.6\" transform=\"rotate(8 14.75 11.75)\" fill=\"#fff7e6\" stroke=\"#09090d\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" paint-order=\"stroke fill\"/><g transform=\"rotate(8 14.75 11.75)\"><path d=\"M14.8 6.6c-2.6 2.6-4.2 3.8-4.2 5.4 0 1.1.9 1.9 1.9 1.9.5 0 .9-.2 1.2-.5l-.6 2.3h2.4l-.6-2.3c.3.3.7.5 1.2.5 1 0 1.9-.8 1.9-1.9 0-1.6-1.6-2.8-3.2-5.4z\" fill=\"#e11d48\"/><circle cx=\"10.9\" cy=\"5.6\" r=\".9\" fill=\"#e11d48\"/><circle cx=\"18.6\" cy=\"18\" r=\".9\" fill=\"#e11d48\"/></g></svg>",
+    coll_meteorite: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\"><path d=\"M21.8 2.2 13.5 6.2l3.6 1 1 3.6z\" fill=\"#fb923c\" stroke=\"#09090d\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" paint-order=\"stroke fill\"/><path d=\"M20.6 5.4 14.9 8.4l2.1.6.6 2.1z\" fill=\"#fde047\"/><circle cx=\"9.2\" cy=\"14.8\" r=\"6.6\" fill=\"#8b5e3c\" stroke=\"#09090d\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" paint-order=\"stroke fill\"/><circle cx=\"6.9\" cy=\"13.2\" r=\"1.7\" fill=\"#5b3a22\"/><circle cx=\"11.3\" cy=\"17.3\" r=\"1.4\" fill=\"#5b3a22\"/><circle cx=\"11.6\" cy=\"12.4\" r=\"1\" fill=\"#5b3a22\"/><path d=\"M5.6 18.4c1 .9 2.3 1.4 3.6 1.4\" fill=\"none\" stroke=\"#c99a6b\" stroke-width=\"1.2\" stroke-linecap=\"round\"/></svg>",
+    coll_package: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\"><path d=\"M12 2.6 21 6.8v10.4L12 21.4 3 17.2V6.8z\" fill=\"#c8956a\" stroke=\"#09090d\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" paint-order=\"stroke fill\"/><path d=\"M3 6.8 12 11l9-4.2M12 11v10.4\" fill=\"none\" stroke=\"#09090d\" stroke-width=\"1.4\"/><path d=\"M7.5 4.7 16.5 9v3.2l-2.2-1v-1.4l-4.6-2.1z\" fill=\"#f8fafc\" stroke=\"#09090d\" stroke-width=\"1\"/></svg>",
+    coll_flamingo: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\"><path d=\"M14.5 21.5v-6\" stroke=\"#09090d\" stroke-width=\"3.2\" stroke-linecap=\"round\"/><path d=\"M14.5 21.5v-6\" stroke=\"#fb7185\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M14.8 15.8c-4.6.2-8-1.6-8.3-4.6-.2-2.6 1.8-4.6 4.6-4.6 1.6 0 2.6.6 3.2 1.4\" fill=\"#f472b6\" stroke=\"#09090d\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" paint-order=\"stroke fill\"/><path d=\"M13.6 7.6c-.4-2.8.6-5.2 3-5.2 1.7 0 2.8 1.2 2.6 2.6l2.6 1.2-2.6.9\" fill=\"#f472b6\" stroke=\"#09090d\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" paint-order=\"stroke fill\"/><circle cx=\"17.2\" cy=\"4.6\" r=\".8\" fill=\"#09090d\"/><path d=\"M21.8 6.2 19.6 6l.4 1.3z\" fill=\"#09090d\"/><path d=\"M8.6 11.6c1.6.8 3.6.8 5.2 0\" fill=\"none\" stroke=\"#be185d\" stroke-width=\"1.2\" stroke-linecap=\"round\"/></svg>",
+    coll_spray: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\"><path d=\"M7 8.2c0-1.2.8-2 2-2h6c1.2 0 2 .8 2 2V21H7z\" fill=\"#22d3ee\" stroke=\"#09090d\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" paint-order=\"stroke fill\"/><rect x=\"9.6\" y=\"2.4\" width=\"4.8\" height=\"3.4\" rx=\".8\" fill=\"#f43f5e\" stroke=\"#09090d\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" paint-order=\"stroke fill\"/><rect x=\"7\" y=\"10.4\" width=\"10\" height=\"3\" fill=\"#fde047\" stroke=\"#09090d\" stroke-width=\"1\"/><path d=\"M17.8 3.2h2.2M18.4 1.6l1.8-.8M18.4 5l1.8.8\" stroke=\"#f0abfc\" stroke-width=\"1.4\" stroke-linecap=\"round\"/></svg>",
+    coll_mural: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\"><rect x=\"2.5\" y=\"4\" width=\"19\" height=\"16\" rx=\"1.2\" fill=\"#b45309\" stroke=\"#09090d\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" paint-order=\"stroke fill\"/><path d=\"M2.5 9.3h19M2.5 14.6h19M8 4v5.3M16 4v5.3M12 9.3v5.3M6 14.6V20M18 14.6V20\" stroke=\"#7c2d12\" stroke-width=\"1\"/><path d=\"M6.5 16.5c2-6 4-6 5.5-2s3.5 3 5.5-4\" fill=\"none\" stroke=\"#f0abfc\" stroke-width=\"2.4\" stroke-linecap=\"round\"/><circle cx=\"17.5\" cy=\"7.2\" r=\"1.8\" fill=\"#fde047\" stroke=\"#09090d\" stroke-width=\".8\"/></svg>",
+    coll_books: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\"><rect x=\"3.5\" y=\"15.2\" width=\"17\" height=\"5\" rx=\"1\" fill=\"#ef4444\" stroke=\"#09090d\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" paint-order=\"stroke fill\"/><rect x=\"4.5\" y=\"10\" width=\"15\" height=\"5\" rx=\"1\" fill=\"#22c55e\" stroke=\"#09090d\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" paint-order=\"stroke fill\"/><rect x=\"3\" y=\"4.6\" width=\"16\" height=\"5\" rx=\"1\" fill=\"#3b82f6\" stroke=\"#09090d\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" paint-order=\"stroke fill\"/><path d=\"M6.5 4.6v5M7.5 10v5M6.5 15.2v5\" stroke=\"#fff\" stroke-width=\"1.2\"/></svg>",
+    coll_watch: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\"><path d=\"M8.6 8 9.4 2.2h5.2L15.4 8M8.6 16l.8 5.8h5.2l.8-5.8\" fill=\"#a16207\" stroke=\"#09090d\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" paint-order=\"stroke fill\"/><circle cx=\"12\" cy=\"12\" r=\"6\" fill=\"#fde68a\" stroke=\"#09090d\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" paint-order=\"stroke fill\"/><circle cx=\"12\" cy=\"12\" r=\"4\" fill=\"#fffbeb\"/><path d=\"M12 9.6V12l1.8 1.2\" fill=\"none\" stroke=\"#09090d\" stroke-width=\"1.3\" stroke-linecap=\"round\"/><path d=\"M18 10.6h1.4v2.8H18\" fill=\"#facc15\" stroke=\"#09090d\" stroke-width=\"1\"/></svg>",
+    coll_magazine: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\"><path d=\"M12 6.2C9.6 4.4 6.4 4 3 4.6v13.8c3.4-.6 6.6-.2 9 1.6 2.4-1.8 5.6-2.2 9-1.6V4.6c-3.4-.6-6.6-.2-9 1.6z\" fill=\"#fef3c7\" stroke=\"#09090d\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" paint-order=\"stroke fill\"/><path d=\"M12 6.2V20\" stroke=\"#09090d\" stroke-width=\"1.3\"/><path d=\"M5 8.4h5.2M5 11.2h5.2M5 14h3.6\" stroke=\"#f97316\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><path d=\"M13.8 8.2h5.2v6.2h-5.2z\" fill=\"#60a5fa\" stroke=\"#09090d\" stroke-width=\"1\"/><polygon points=\"16.40,8.90 17.03,10.43 18.68,10.56 17.43,11.63 17.81,13.24 16.40,12.38 14.99,13.24 15.37,11.63 14.12,10.56 15.77,10.43\" fill=\"#fde047\" stroke=\"#09090d\" stroke-width=\"1\" stroke-linejoin=\"round\"/></svg>",
+    coll_bottle: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\"><path d=\"M9.6 2.4h4.8v3.2c0 .8 3 2.2 3 5V20c0 1-.7 1.7-1.7 1.7H8.3c-1 0-1.7-.7-1.7-1.7v-9.4c0-2.8 3-4.2 3-5z\" fill=\"#7dd3fc\" fill-opacity=\".95\" stroke=\"#09090d\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" paint-order=\"stroke fill\"/><rect x=\"9.2\" y=\"1.6\" width=\"5.6\" height=\"2.2\" rx=\".5\" fill=\"#b45309\" stroke=\"#09090d\" stroke-width=\"1.2\"/><rect x=\"8.8\" y=\"11.4\" width=\"6.4\" height=\"6.4\" rx=\".6\" transform=\"rotate(-12 12 14.6)\" fill=\"#fef9c3\" stroke=\"#09090d\" stroke-width=\"1\"/><path d=\"M10 14h3.6M10.2 15.8h2.8\" stroke=\"#a16207\" stroke-width=\".9\" stroke-linecap=\"round\"/></svg>",
+    coll_treasure: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\"><path d=\"M3 10.5C3 6.6 6.6 4 12 4s9 2.6 9 6.5v1.7H3z\" fill=\"#b45309\" stroke=\"#09090d\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" paint-order=\"stroke fill\"/><rect x=\"3\" y=\"12\" width=\"18\" height=\"8.2\" rx=\"1\" fill=\"#92400e\" stroke=\"#09090d\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" paint-order=\"stroke fill\"/><path d=\"M3 12.2h18\" stroke=\"#facc15\" stroke-width=\"1.6\"/><path d=\"M6.6 4.9v15.3M17.4 4.9v15.3\" stroke=\"#facc15\" stroke-width=\"1.8\"/><rect x=\"10.2\" y=\"10.2\" width=\"3.6\" height=\"4.6\" rx=\".8\" fill=\"#fde047\" stroke=\"#09090d\" stroke-width=\"1.2\"/><circle cx=\"12\" cy=\"12.2\" r=\".7\" fill=\"#09090d\"/></svg>",
+    coll_doubloon: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\"><circle cx=\"12\" cy=\"12\" r=\"9.3\" fill=\"#f59e0b\" stroke=\"#09090d\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" paint-order=\"stroke fill\"/><circle cx=\"12\" cy=\"12\" r=\"6.6\" fill=\"#fcd34d\" stroke=\"#b45309\" stroke-width=\"1.2\"/><polygon points=\"12.00,7.80 13.16,10.60 16.18,10.84 13.88,12.81 14.59,15.76 12.00,14.18 9.41,15.76 10.12,12.81 7.82,10.84 10.84,10.60\" fill=\"#b45309\" stroke=\"#09090d\" stroke-width=\"1\" stroke-linejoin=\"round\"/></svg>",
+    coll_shipwreck: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\"><path d=\"M3 21c1.5-1 3-1 4.5 0s3 1 4.5 0 3-1 4.5 0 3 1 4.5 0\" fill=\"none\" stroke=\"#38bdf8\" stroke-width=\"2.6\" stroke-linecap=\"round\"/><g transform=\"rotate(-18 12 12)\"><path d=\"M2.8 12.6h18.4l-2.6 5.4H5.6z\" fill=\"#92400e\" stroke=\"#09090d\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" paint-order=\"stroke fill\"/><path d=\"M11.2 12.6V3.2l6 4.4-6 2.2\" fill=\"#f1f5f9\" stroke=\"#09090d\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" paint-order=\"stroke fill\"/><path d=\"M11.2 3.2v9.4\" stroke=\"#09090d\" stroke-width=\"1.2\"/></g><path d=\"M3 21c1.5-1 3-1 4.5 0s3 1 4.5 0 3-1 4.5 0 3 1 4.5 0\" fill=\"none\" stroke=\"#0ea5e9\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></svg>",
+    coll_underwater: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\"><path d=\"M2.8 8.4c0-1.4 1-2.4 2.4-2.4h10.2c1.4 0 2.4 1 2.4 2.4v3.4c0 3-2.4 5.4-5.2 5.4h-1c-.9 0-1.4-.6-2.3-1.6-.9 1-1.4 1.6-2.3 1.6h-1c-1.9 0-3.2-1.6-3.2-3.6z\" fill=\"#38bdf8\" stroke=\"#09090d\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" paint-order=\"stroke fill\"/><path d=\"M5.4 8.6h9.8v3c0 1.8-1.4 3.2-3.2 3.2h-.8c-.6 0-1-.4-1.5-1-.5.6-.9 1-1.5 1h-.4c-1.4 0-2.4-1.2-2.4-2.6z\" fill=\"#e0f2fe\"/><path d=\"M19.4 3v13.2c0 1.6-1 2.6-2.4 2.6\" fill=\"none\" stroke=\"#09090d\" stroke-width=\"4\" stroke-linecap=\"round\"/><path d=\"M19.4 3v13.2c0 1.6-1 2.6-2.4 2.6\" fill=\"none\" stroke=\"#facc15\" stroke-width=\"1.8\" stroke-linecap=\"round\"/></svg>",
+    coll_playlist: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\"><circle cx=\"12\" cy=\"12\" r=\"9.3\" fill=\"#a855f7\" stroke=\"#09090d\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" paint-order=\"stroke fill\"/><circle cx=\"12\" cy=\"12\" r=\"2\" fill=\"#f5d0fe\" stroke=\"#09090d\" stroke-width=\"1\"/><path d=\"M13.2 15.6V6.4l5-1.2v2.6l-3.4.8v7\" fill=\"none\" stroke=\"#09090d\" stroke-width=\"3.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><path d=\"M13.2 15.6V6.4l5-1.2v2.6l-3.4.8v7\" fill=\"none\" stroke=\"#fff\" stroke-width=\"1.4\" stroke-linejoin=\"round\" stroke-linecap=\"round\"/><ellipse cx=\"11.4\" cy=\"15.8\" rx=\"2.1\" ry=\"1.6\" fill=\"#fff\" stroke=\"#09090d\" stroke-width=\"1.2\"/></svg>",
+    coll_waink_curio: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\"><circle cx=\"10.4\" cy=\"10.4\" r=\"7.4\" fill=\"#c4b5fd\" stroke=\"#09090d\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" paint-order=\"stroke fill\"/><path d=\"M15.8 15.8 21.4 21.4\" stroke=\"#09090d\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><path d=\"M15.8 15.8 21.4 21.4\" stroke=\"#6d28d9\" stroke-width=\"2\" stroke-linecap=\"round\"/><path d=\"M8.2 8.6c0-1.4 1-2.3 2.3-2.3s2.3.9 2.3 2.1c0 1-.5 1.5-1.3 2-.6.4-.8.7-.8 1.3\" fill=\"none\" stroke=\"#09090d\" stroke-width=\"1.7\" stroke-linecap=\"round\"/><circle cx=\"10.6\" cy=\"13.6\" r=\"1\" fill=\"#09090d\"/></svg>",
+    coll_waink_landmark: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\"><path d=\"M8.4 6.2 9.8 3.8h4.4l1.4 2.4H20c1 0 1.8.8 1.8 1.8v10.2c0 1-.8 1.8-1.8 1.8H4c-1 0-1.8-.8-1.8-1.8V8c0-1 .8-1.8 1.8-1.8z\" fill=\"#2dd4bf\" stroke=\"#09090d\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" paint-order=\"stroke fill\"/><circle cx=\"12\" cy=\"12.8\" r=\"4.2\" fill=\"#f0fdfa\" stroke=\"#09090d\" stroke-width=\"1.6\"/><circle cx=\"12\" cy=\"12.8\" r=\"2\" fill=\"#0f766e\"/><circle cx=\"18.6\" cy=\"9\" r=\".9\" fill=\"#fde047\"/></svg>",
+    coll_waink_sculpt: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\"><path d=\"M8.4 9.2c0-3.2 1.5-5.4 3.6-5.4s3.6 2.2 3.6 5.4c0 1.8-.6 2.8-1.2 3.6h2.2v2.4H7.4v-2.4h2.2c-.6-.8-1.2-1.8-1.2-3.6z\" fill=\"#e7e5e4\" stroke=\"#09090d\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" paint-order=\"stroke fill\"/><path d=\"M5.6 15.2h12.8l1.2 6H4.4z\" fill=\"#a8a29e\" stroke=\"#09090d\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" paint-order=\"stroke fill\"/><path d=\"M8 18.2h8\" stroke=\"#57534e\" stroke-width=\"1.1\" stroke-linecap=\"round\"/></svg>",
+    coll_waink_peewee: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\"><rect x=\"2.4\" y=\"3.4\" width=\"19.2\" height=\"12\" rx=\"1\" fill=\"#fef08a\" stroke=\"#09090d\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" paint-order=\"stroke fill\"/><path d=\"M8.4 15.4 7.4 21.6M15.6 15.4l1 6.2\" stroke=\"#09090d\" stroke-width=\"3.4\" stroke-linecap=\"round\"/><path d=\"M8.4 15.4 7.4 21.6M15.6 15.4l1 6.2\" stroke=\"#a16207\" stroke-width=\"1.4\" stroke-linecap=\"round\"/><circle cx=\"9\" cy=\"8.6\" r=\"2.2\" fill=\"#fb923c\" stroke=\"#09090d\" stroke-width=\"1\"/><path d=\"M12.6 7h5.6M12.6 10.2h4\" stroke=\"#dc2626\" stroke-width=\"1.6\" stroke-linecap=\"round\"/></svg>",
+    coll_waink_noflush: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\"><circle cx=\"12\" cy=\"12\" r=\"9.3\" fill=\"#f8fafc\" stroke=\"#09090d\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" paint-order=\"stroke fill\"/><path d=\"M7.6 6.4h3v3.4h4.6c0 3.4-1.4 4.6-2.6 5l1 3H8.8l.8-3.2c-.9-.8-2-2.2-2-5.2z\" fill=\"#60a5fa\" stroke=\"#09090d\" stroke-width=\"1\"/><path d=\"M5.4 5.4 18.6 18.6\" stroke=\"#fff\" stroke-width=\"4.4\" stroke-linecap=\"round\"/><path d=\"M5.4 5.4 18.6 18.6\" stroke=\"#dc2626\" stroke-width=\"2.6\" stroke-linecap=\"round\"/></svg>",
+    coll_yellowbox: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\"><path d=\"M12 2.6 21 7v10l-9 4.4L3 17V7z\" fill=\"#facc15\" stroke=\"#09090d\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" paint-order=\"stroke fill\"/><path d=\"M3 7 12 11.4 21 7M12 11.4v10\" fill=\"none\" stroke=\"#09090d\" stroke-width=\"1.4\"/><path d=\"M12.8 12.6h2.6v3l-1.3-.9-1.3.9z\" fill=\"#dc2626\" stroke=\"#09090d\" stroke-width=\".8\"/></svg>",
+    coll_scoop: "<svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\"><rect x=\"2.2\" y=\"6\" width=\"19.6\" height=\"12.4\" rx=\"1\" fill=\"#f97316\" stroke=\"#09090d\" stroke-width=\"2.2\" stroke-linejoin=\"round\" stroke-linecap=\"round\" paint-order=\"stroke fill\"/><path d=\"M5.4 6v12.4M8.6 6v12.4M15.4 6v12.4M18.6 6v12.4M12 6v12.4\" stroke=\"#9a3412\" stroke-width=\"1.2\"/><rect x=\"9.4\" y=\"9.4\" width=\"5.2\" height=\"5.2\" rx=\".6\" fill=\"#fff7ed\" stroke=\"#09090d\" stroke-width=\"1\"/><path d=\"M10.6 12h2.8\" stroke=\"#09090d\" stroke-width=\"1\"/></svg>",
   };
 
   const HANGER_BADGE = '<span class="pin-hanger" title="Dressing Room"><svg viewBox="0 0 24 24"><path d="M12 8.2V6.9a2 2 0 1 0-2-2" fill="none" stroke="#000" stroke-width="2.8" stroke-linecap="round"/><path d="M12 8.2 3.2 15.4c-.9.7-.4 2.1.8 2.1h16c1.2 0 1.7-1.4.8-2.1z" fill="none" stroke="#000" stroke-width="2.8" stroke-linejoin="round"/></svg></span>';
@@ -61,6 +136,12 @@
     favClothes: [],
     fits: [],
     customPins: [],
+    trackedMarkers: [],
+    trackedClothing: [],
+    trackedHair: [],
+    trackedMagStyles: [],
+    trackedUnlocks: [],
+    hideCompletedPins: false,
   };
 
   function loadState() {
@@ -84,6 +165,9 @@
   let highlightedMarkerIds = new Set();
   let activeStoreSub = 'layers';
   let storeDirFilter = 'all';
+  let storeDirLimit = 150;
+  let collTypeFilter = 'all';
+  let collSetFilter = 'all';
   let activeHairSub = 'styles';
   let hairCharFilter = 'all';
   let hairTypeFilter = 'all';
@@ -208,18 +292,281 @@
     ).addTo(map);
   }
 
+  // ===== CUSTOM PIN LOGOS =====
+  const PIN_ICON_CHOICES = [
+    { key: 'star', svg: 'cp_star', label: 'Star', hint: 'Main Pin' },
+    { key: 'car', svg: 'cp_car', label: 'Car', hint: 'Saved Car' },
+    { key: 'pin', svg: 'cp_pin', label: 'Pushpin', hint: 'Spot' },
+    { key: 'money', svg: 'cp_money', label: 'Cash', hint: 'Loot / Money' },
+    { key: 'gun', svg: 'cp_gun', label: 'Gun', hint: 'Weapon / Stash' },
+    { key: 'house', svg: 'cp_house', label: 'House', hint: 'Base / Spot' },
+    { key: 'boat', svg: 'cp_boat', label: 'Boat', hint: 'Boat / Water' },
+    { key: 'flag', svg: 'cp_flag', label: 'Flag', hint: 'Waypoint' },
+    { key: 'camera', svg: 'cp_camera', label: 'Camera', hint: 'Photo / Secret' },
+    { key: 'shirt', svg: 'cp_shirt', label: 'Shirt', hint: 'Outfit / Drip' },
+    { key: 'skull', svg: 'cp_skull', label: 'Skull', hint: 'Danger' },
+    { key: 'heart', svg: 'cp_heart', label: 'Heart', hint: 'Favorite' },
+  ];
+  const PIN_ICON_SVG = { star: 'cp_star', car: 'cp_car', pin: 'cp_pin', money: 'cp_money', gun: 'cp_gun', house: 'cp_house', home: 'cp_house', boat: 'cp_boat', flag: 'cp_flag', camera: 'cp_camera', shirt: 'cp_shirt', skull: 'cp_skull', heart: 'cp_heart' };
+
+  // Returns SVG for known logo keys (incl. legacy 'home'); otherwise renders a legacy emoji/text icon as-is.
+  function customPinIconHtml(icon) {
+    const key = icon || 'pin';
+    if (PIN_ICON_SVG[key]) return SVG_ICONS[PIN_ICON_SVG[key]];
+    if (SVG_ICONS[key] && !/[^\x20-\x7e]/.test(key)) return SVG_ICONS[key];
+    return '<span class="pin-emoji">' + esc(key) + '</span>';
+  }
+
+  function renderPinIconGrid(selected) {
+    const grid = $('pinIconGrid');
+    if (!grid) return;
+    const sel = selected || 'star';
+    const known = !!PIN_ICON_SVG[sel] || !!PIN_ICON_SVG[sel];
+    let html = PIN_ICON_CHOICES.map(c => {
+      const active = c.key === sel || (sel === 'home' && c.key === 'house');
+      return '<button type="button" class="pin-icon-opt' + (active ? ' active' : '') + '" data-pin-icon="' + c.key + '" role="radio" aria-checked="' + active + '" title="' + c.label + ' · ' + c.hint + '">' +
+        '<span class="pin-icon-preview">' + SVG_ICONS[c.svg] + '</span>' +
+        '<span class="pin-icon-name">' + c.label + '</span>' +
+        '<span class="pin-icon-hint">' + c.hint + '</span>' +
+      '</button>';
+    }).join('');
+    if (!known && sel) {
+      html = '<button type="button" class="pin-icon-opt active" data-pin-icon="' + esc(sel) + '" role="radio" aria-checked="true" title="Current icon">' +
+        '<span class="pin-icon-preview">' + customPinIconHtml(sel) + '</span><span class="pin-icon-name">Current</span><span class="pin-icon-hint">Saved icon</span></button>' + html;
+    }
+    grid.innerHTML = html;
+    $('pinIconInput').value = sel;
+    const updateLabel = () => {
+      const v = $('pinIconInput').value;
+      const c = PIN_ICON_CHOICES.find(x => x.key === v || (v === 'home' && x.key === 'house'));
+      $('pinIconLabel').textContent = c ? c.label + ' · ' + c.hint : 'Saved icon';
+    };
+    updateLabel();
+    grid.querySelectorAll('.pin-icon-opt').forEach(btn => {
+      btn.onclick = () => {
+        $('pinIconInput').value = btn.dataset.pinIcon;
+        grid.querySelectorAll('.pin-icon-opt').forEach(b => { b.classList.toggle('active', b === btn); b.setAttribute('aria-checked', String(b === btn)); });
+        updateLabel();
+      };
+    });
+    syncPinIconPreviewColor();
+  }
+
+  function syncPinIconPreviewColor() {
+    const grid = $('pinIconGrid');
+    if (!grid) return;
+    grid.querySelectorAll('.pin-icon-preview').forEach(el => {
+      el.style.background = selectedPinColor;
+      el.style.setProperty('--pin-bg', selectedPinColor);
+    });
+  }
+
+  // ===== TRACKER (Mark Done / Picked Up) =====
+  const TRACKED_BADGE = '<span class="tracked-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4.5 12.5 9.8 17.8 19.8 6.6" fill="none" stroke="#052e16" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.5 12.5 9.8 17.8 19.8 6.6" fill="none" stroke="#22e06a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>';
+  const TRACK_KEYS = { marker: 'trackedMarkers', cloth: 'trackedClothing', mag: 'trackedMagStyles', unlock: 'trackedUnlocks', hair: 'trackedHair' };
+
+  function isTrackedIn(key, id) { return Array.isArray(state[key]) && state[key].includes(id); }
+  function isMarkerTracked(id) { return isTrackedIn('trackedMarkers', id); }
+  function isClothTracked(id) { return isTrackedIn('trackedClothing', id); }
+  function toggleTracked(key, id) {
+    if (!Array.isArray(state[key])) state[key] = [];
+    const i = state[key].indexOf(id);
+    if (i === -1) state[key].push(id); else state[key].splice(i, 1);
+    saveState();
+    return i === -1;
+  }
+  function trackedButtonHtml(kind, id, label) {
+    const on = isTrackedIn(TRACK_KEYS[kind], id);
+    return '<button type="button" class="track-toggle-btn' + (on ? ' done' : '') + '" data-track-kind="' + kind + '" data-track-id="' + esc(id) + '">' +
+      '<span class="track-toggle-ico">' + (on ? '✓' : '☐') + '</span>' + (on ? 'Done / Tracked' : (label || 'Mark Done / Tracked')) + '</button>';
+  }
+  function refreshTrackedViews() {
+    renderAllMarkers();
+    renderStoresDirectory();
+    renderHairPanel();
+    renderClothingCatalog();
+    renderTrackerPanel();
+    updateTrackerBadge();
+  }
+  function wireTrackedButtons(container, afterMarker) {
+    if (!container) return;
+    container.querySelectorAll('[data-track-kind]').forEach(btn => {
+      btn.onclick = e => {
+        e.stopPropagation();
+        const kind = btn.dataset.trackKind;
+        const on = toggleTracked(TRACK_KEYS[kind], btn.dataset.trackId);
+        showToast(on ? '✓ Saved as tracked / done' : 'Removed from tracked');
+        if (kind === 'marker' && afterMarker) { renderAllMarkers(); renderStoresDirectory(); renderTrackerPanel(); updateTrackerBadge(); afterMarker(); }
+        else refreshTrackedViews();
+      };
+    });
+    container.querySelectorAll('[data-track-mag]').forEach(btn => {
+      btn.onclick = e => { e.stopPropagation(); const on = toggleTracked('trackedMagStyles', btn.dataset.trackMag); showToast(on ? '✓ Style Magazine look marked owned' : 'Unmarked'); refreshTrackedViews(); };
+    });
+    container.querySelectorAll('[data-track-unlock]').forEach(btn => {
+      btn.onclick = e => { e.stopPropagation(); const on = toggleTracked('trackedUnlocks', btn.dataset.trackUnlock); showToast(on ? '✓ Unlockable marked owned' : 'Unmarked'); refreshTrackedViews(); };
+    });
+  }
+
+  const TRACKER_GROUPS = [
+    { id: 'easter-egg', label: 'Easter Eggs', icon: '🥚' },
+    { id: 'strangers-freaks', label: 'Strangers & Freaks', icon: '❓' },
+    { id: 'clothing', label: 'Clothing Pickups / Unlocks', icon: '👕' },
+    { id: 'gang-hideout', label: 'Gang Hideouts', icon: '🥷' },
+    { id: 'style-magazine', label: 'Style Magazines', icon: '📖' },
+    { id: 'collectibles', label: 'Collectibles', icon: '🃏' },
+    { id: 'other', label: 'Other Locations', icon: '📍' },
+  ];
+  const CLOTHING_PIN_CATS = ['clothing', 'clothing-sportswear', 'clothing-formal', 'clothing-souvenir', 'clothing-thrift', 'clothing-unlock', 'footwear'];
+
+  // Every trackable thing, normalized: { kind, id, name, group, sub, markerId, thumb, hay }
+  function trackerEntries() {
+    const out = [];
+    for (const m of MARKERS) {
+      let group = 'other';
+      if (m.category === 'easter-egg') group = 'easter-egg';
+      else if (m.category === 'strangers-freaks') group = 'strangers-freaks';
+      else if (m.category === 'gang-hideout') group = 'gang-hideout';
+      else if (m.category === 'style-magazine') group = 'style-magazine';
+      else if (m.collectible) group = 'collectibles';
+      else if (CLOTHING_PIN_CATS.includes(m.category)) group = 'clothing';
+      const meta = layerMeta(m.category);
+      out.push({ kind: 'marker', id: m.id, name: m.name, group, cat: m.category, cardSet: m.cardSet || '', sub: m.collectible && m.cardSet ? (meta.label + ' · ' + m.cardSet + (m.cardNo ? ' #' + m.cardNo : '')) : meta.label, markerId: m.id, thumb: m.image || '', color: meta.color, icon: meta.icon,
+        hay: (m.name + ' ' + meta.label + ' ' + (m.collectible ? 'collectible ' + (m.cardSet || '') + ' ' + (m.cardName || '') : '') + ' ' + (m.district || '') + ' ' + (m.description || '') + ' ' + (m.mission || '') + ' ' + (m.trigger || '') + ' ' + (m.reward || '')).toLowerCase(),
+        done: isMarkerTracked(m.id) });
+    }
+    for (const it of CLOTHING_ITEMS) {
+      out.push({ kind: 'cloth', id: it.id, name: it.name, group: 'clothing', sub: 'Clothing item · ' + it.category, thumb: it.thumb || '', hay: (it.name + ' clothing ' + it.category + ' ' + it.character).toLowerCase(), done: isClothTracked(it.id) });
+    }
+    for (const u of CLOTH_UNLOCKS) {
+      out.push({ kind: 'unlock', id: u.id, name: u.name, group: 'clothing', sub: 'Unlockable clothing · ' + (u.category || ''), thumb: '', hay: (u.name + ' unlock clothing ' + (u.how || '')).toLowerCase(), done: isTrackedIn('trackedUnlocks', u.id) });
+    }
+    for (const s of MAG_STYLES) {
+      out.push({ kind: 'mag', id: s.id, name: s.name, group: 'style-magazine', sub: 'Magazine look · ' + magKindLabel(s), markerId: s.markerId, thumb: (MARKER_MAP.get(s.markerId) || {}).image || '', hay: (s.name + ' magazine ' + s.menu).toLowerCase(), done: isTrackedIn('trackedMagStyles', s.id) });
+    }
+    return out;
+  }
+
+  let trackerStatus = 'all';
+  let trackerGroup = 'all';
+  let trackerLimit = 80;
+  let trackerCollType = 'all';
+  let trackerCollSet = 'all';
+
+  function updateTrackerBadge() {
+    const b = $('trackerBadge');
+    if (!b) return;
+    const n = ['trackedMarkers', 'trackedClothing', 'trackedMagStyles', 'trackedUnlocks', 'trackedHair'].reduce((a, k) => a + ((state[k] || []).length), 0);
+    b.textContent = n;
+    b.classList.toggle('hidden', !n);
+  }
+
+  function renderTrackerCollBreakdown(all) {
+    const box = $('trackerCollBreakdown');
+    if (!box) return;
+    if (trackerGroup !== 'collectibles') { box.classList.add('hidden'); box.innerHTML = ''; return; }
+    box.classList.remove('hidden');
+    const cols = LAYERS.filter(l => l.collectible);
+    const coll = all.filter(e => e.group === 'collectibles');
+    let html = '<div class="trk-coll-title">🃏 Collectibles by type <span class="trk-coll-hint">(tap a type to filter)</span></div><div class="trk-coll-grid">' +
+      '<button type="button" class="trk-coll-type' + (trackerCollType === 'all' ? ' active' : '') + '" data-trk-coll="all"><span>All Collectibles</span><b>' + coll.filter(e => e.done).length + ' / ' + coll.length + '</b></button>' +
+      cols.map(l => {
+        const list = coll.filter(e => e.cat === l.id);
+        const d = list.filter(e => e.done).length;
+        const p = list.length ? Math.round(d / list.length * 100) : 0;
+        return '<button type="button" class="trk-coll-type' + (trackerCollType === l.id ? ' active' : '') + '" data-trk-coll="' + l.id + '">' +
+          '<span class="trk-coll-name"><span class="layer-dot coll-mini" style="background:' + l.color + ';--pin-bg:' + l.color + '">' + SVG_ICONS[l.icon] + '</span>' + esc(l.label) + '</span><b>' + d + ' / ' + list.length + '</b>' +
+          '<span class="trk-bar"><span style="width:' + p + '%"></span></span></button>';
+      }).join('') + '</div>';
+    if (trackerCollType === 'coll-card') {
+      const sets = {};
+      coll.filter(e => e.cardSet).forEach(e => { (sets[e.cardSet] = sets[e.cardSet] || []).push(e); });
+      html += '<div class="trk-coll-title">Card sets</div><div class="chip-row">' +
+        '<button type="button" class="chip' + (trackerCollSet === 'all' ? ' active' : '') + '" data-trk-set="all">All sets</button>' +
+        Object.keys(sets).sort().map(k => '<button type="button" class="chip' + (trackerCollSet === k ? ' active' : '') + '" data-trk-set="' + esc(k) + '">' + esc(k) + ' ' + sets[k].filter(e => e.done).length + '/' + sets[k].length + '</button>').join('') + '</div>';
+    }
+    box.innerHTML = html;
+    box.querySelectorAll('[data-trk-coll]').forEach(b => { b.onclick = () => { trackerCollType = trackerCollType === b.dataset.trkColl ? 'all' : b.dataset.trkColl; if (trackerCollType !== 'coll-card') trackerCollSet = 'all'; trackerLimit = 80; renderTrackerPanel(); }; });
+    box.querySelectorAll('[data-trk-set]').forEach(b => { b.onclick = () => { trackerCollSet = b.dataset.trkSet; trackerLimit = 80; renderTrackerPanel(); }; });
+  }
+
+  function renderTrackerPanel() {
+    const box = $('trackerList');
+    if (!box) return;
+    const all = trackerEntries();
+    const doneAll = all.filter(e => e.done).length;
+    const pct = all.length ? Math.round(doneAll / all.length * 100) : 0;
+    $('trackerSummary').innerHTML =
+      '<div class="trk-overall"><div class="trk-overall-top"><span>✅ Overall Progress</span><b>' + doneAll + ' / ' + all.length + ' · ' + pct + '%</b></div>' +
+      '<div class="trk-bar big"><span style="width:' + pct + '%"></span></div></div>' +
+      '<div class="trk-groups">' + TRACKER_GROUPS.map(g => {
+        const list = all.filter(e => e.group === g.id);
+        const d = list.filter(e => e.done).length;
+        const p = list.length ? Math.round(d / list.length * 100) : 0;
+        return '<button type="button" class="trk-group' + (trackerGroup === g.id ? ' active' : '') + '" data-trk-group="' + g.id + '">' +
+          '<div class="trk-group-top"><span>' + g.icon + ' ' + g.label + '</span><b>' + d + ' / ' + list.length + '</b></div>' +
+          '<div class="trk-bar"><span style="width:' + p + '%"></span></div></button>';
+      }).join('') + '</div>';
+    $('trackerSummary').querySelectorAll('[data-trk-group]').forEach(btn => {
+      btn.onclick = () => { trackerGroup = trackerGroup === btn.dataset.trkGroup ? 'all' : btn.dataset.trkGroup; if ($('trackerGroupSelect')) $('trackerGroupSelect').value = trackerGroup; trackerLimit = 80; renderTrackerPanel(); };
+    });
+
+    const q = ($('trackerSearch').value || '').trim().toLowerCase();
+    renderTrackerCollBreakdown(all);
+    let list = all.filter(e => (trackerGroup === 'all' || e.group === trackerGroup) &&
+      (trackerGroup !== 'collectibles' || trackerCollType === 'all' || e.cat === trackerCollType) &&
+      (trackerGroup !== 'collectibles' || trackerCollSet === 'all' || e.cardSet === trackerCollSet) &&
+      (trackerStatus === 'all' || (trackerStatus === 'done' ? e.done : !e.done)) &&
+      (!q || e.hay.includes(q)));
+    $('trackerCount').textContent = list.length + ' shown';
+    const shown = list.slice(0, trackerLimit);
+    box.innerHTML = shown.length ? shown.map(e => {
+      const meta = TRACKER_GROUPS.find(g => g.id === e.group);
+      const thumb = e.thumb
+        ? '<img class="hair-thumb" src="' + esc(e.thumb) + '" alt="" loading="lazy" onerror="this.hidden=true">'
+        : (e.kind === 'marker' ? '<div class="layer-dot" style="background:' + e.color + ';--pin-bg:' + e.color + '">' + SVG_ICONS[e.icon] + '</div>' : '<div class="layer-dot trk-generic">' + meta.icon + '</div>');
+      return '<div class="item-card trk-row' + (e.done ? ' is-tracked' : '') + '">' +
+        '<div class="item-card-top">' +
+          '<button type="button" class="trk-check' + (e.done ? ' done' : '') + '" data-trk-toggle="' + e.kind + '|' + esc(e.id) + '" title="' + (e.done ? 'Unmark' : 'Mark done') + '">' + (e.done ? '✓' : '') + '</button>' +
+          '<span class="trk-thumb-wrap"' + (e.markerId ? ' data-trk-jump="' + esc(e.markerId) + '"' : '') + '>' + thumb + (e.done ? TRACKED_BADGE : '') + '</span>' +
+          '<div class="item-info"' + (e.markerId ? ' data-trk-jump="' + esc(e.markerId) + '" style="cursor:pointer"' : '') + '>' +
+            '<div class="item-title">' + esc(e.name) + '</div>' +
+            '<div class="item-sub"><span>' + meta.icon + ' ' + esc(e.sub) + '</span>' + (e.done ? '<span class="trk-done-label">✓ Done</span>' : '') + '</div>' +
+          '</div>' +
+          (e.markerId ? '<button type="button" class="sm-btn map-jump" data-trk-jump="' + esc(e.markerId) + '">📍</button>' : '') +
+        '</div></div>';
+    }).join('') + (list.length > shown.length ? '<button type="button" class="btn-secondary full-width" id="trackerMoreBtn">Show more (' + (list.length - shown.length) + ' left)</button>' : '')
+      : '<div class="empty-state">Nothing matches this filter.</div>';
+
+    box.querySelectorAll('[data-trk-toggle]').forEach(btn => {
+      btn.onclick = () => {
+        const [kind, id] = btn.dataset.trkToggle.split('|');
+        const on = toggleTracked(TRACK_KEYS[kind], id);
+        showToast(on ? '✓ Saved as tracked / done' : 'Removed from tracked');
+        refreshTrackedViews();
+      };
+    });
+    box.querySelectorAll('[data-trk-jump]').forEach(el => { el.onclick = () => jumpToUnlockMarker(el.dataset.trkJump); });
+    const more = $('trackerMoreBtn');
+    if (more) more.onclick = () => { trackerLimit += 120; renderTrackerPanel(); };
+    const hide = $('hideCompletedToggle');
+    if (hide) hide.checked = !!state.hideCompletedPins;
+  }
+
   // ===== MARKER ICONS & RENDERING =====
+  const TRACKED_CHECK = '<span class="tracked-check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4.5 12.5 9.8 17.8 19.8 6.6" fill="none" stroke="#052e16" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.5 12.5 9.8 17.8 19.8 6.6" fill="none" stroke="#22e06a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>';
+
   function makeMarkerIcon(cat, isFav, isPulsing, customColor, customIconName) {
     const meta = layerMeta(cat);
     const bg = customColor || meta.color;
-    const svg = SVG_ICONS[customIconName || meta.icon] || SVG_ICONS.pin;
+    const svg = cat === 'custom-pins' ? customPinIconHtml(customIconName || 'pin') : (SVG_ICONS[customIconName || meta.icon] || SVG_ICONS.pin);
     const cls = 'gta-pin' + (isFav ? ' fav' : '') + (isPulsing ? ' pulse' : '');
     const star = isFav ? '<span class="fav-star">★</span>' : '';
     return L.divIcon({
       className: '',
       iconSize: [32, 32],
       iconAnchor: [16, 16],
-      html: '<div class="gta-pin-wrap"><div class="' + cls + '" style="background:' + bg + ';--pin-bg:' + bg + '">' + svg + star + (arguments[5] ? HANGER_BADGE : '') + '</div><span class="pin-dot"></span></div>'
+      html: '<div class="gta-pin-wrap' + (arguments[6] ? ' is-tracked' : '') + '"><div class="' + cls + (arguments[6] ? ' tracked' : '') + '" style="background:' + bg + ';--pin-bg:' + bg + '">' + svg + star + (arguments[5] ? HANGER_BADGE : '') + '</div>' + (arguments[6] ? TRACKED_CHECK : '') + '<span class="pin-dot"></span></div>'
     });
   }
 
@@ -228,16 +575,19 @@
     LEAFLET_MARKERS.clear();
 
     const favSet = new Set(state.favMarkers);
+    const trackedSet = new Set(state.trackedMarkers || []);
     for (const m of MARKERS) {
       const isFav = favSet.has(m.id);
       const isHighlighted = highlightedMarkerIds.has(m.id);
+      const isTracked = trackedSet.has(m.id);
+      if (isTracked && state.hideCompletedPins && !isHighlighted) continue;
       const show = isHighlighted || (activeLayers.has(m.category) && (!favoritesOnly || isFav));
       if (!show) continue;
 
       const meta = layerMeta(m.category);
       const typeLabel = m.category === 'haircut' ? (m.salonType || 'Salon') : meta.label;
       const lm = L.marker([m.y, m.x], {
-        icon: makeMarkerIcon(m.category, isFav, isHighlighted, null, null, m.hasDressingRoom === true),
+        icon: makeMarkerIcon(m.category, isFav, isHighlighted, null, null, m.hasDressingRoom === true, isTracked),
         zIndexOffset: isHighlighted ? 900 : (isFav ? 500 : (m.category === 'haircut' ? 300 : 100))
       });
       lm.bindTooltip(
@@ -307,6 +657,11 @@
   function openMarkerDetail(id) {
     const m = MARKER_MAP.get(id);
     if (!m) return;
+    if (!activeLayers.has(m.category)) {
+      activeLayers.add(m.category);
+      renderLayerList();
+      renderAllMarkers();
+    }
     setSidebarCollapsed(false);
     flyToMarker(m.x, m.y, 4);
 
@@ -317,14 +672,22 @@
     let extraHtml = '';
     if (m.category === 'haircut') extraHtml = buildSalonDrawerSection(m);
     else if ((m.category.startsWith('clothing') && m.category !== 'clothing-unlock') || m.category === 'footwear') extraHtml = buildClothingStoreDrawerSection(m);
+    else if (m.category === 'gun-store') extraHtml = buildGunStoreDrawerSection(m);
+    else if (m.category === 'robbery') extraHtml = buildRobberyDrawerSection(m);
+    else if (m.category === 'story-location') extraHtml = buildStoryDrawerSection(m);
+    else if (m.category === 'safehouse') extraHtml = buildSafehouseDrawerSection(m);
+    else if (m.category === 'gang-hideout') extraHtml = buildGangHideoutDrawerSection(m);
+    else if (m.category === 'easter-egg' || m.category === 'strangers-freaks') extraHtml = buildSecretsDrawerSection(m);
+    else if (m.collectible) extraHtml = buildCollectibleDrawerSection(m);
     if (m.category === 'style-magazine' || m.category === 'clothing-unlock' || UNLOCKS_BY_MARKER.has(m.id)) extraHtml += buildUnlockMarkerDrawerSection(m);
+    if (m.eggLinks || m.cardLinks || m.extraPhotos) extraHtml += buildEggCardLinksSection(m);
 
     $('drawerContent').innerHTML =
       '<div class="drawer-hero">' +
         (heroImg ? '<img src="' + esc(heroImg) + '" alt="' + esc(m.name) + '" onerror="this.hidden=true">' : '') +
         '<div class="drawer-hero-grad"></div>' +
         '<div class="drawer-hero-badges">' +
-          '<span class="tag" style="background:' + meta.color + ';color:#fff">' + esc(m.salonType || meta.label) + '</span>' +
+          '<span class="tag" style="background:' + meta.color + ';color:#fff">' + esc(m.salonType || (m.chapter ? m.chapter + ' Safehouse' : '') || (m.gang ? m.gang : '') || m.robberyType || m.storyType || (m.stockTier ? m.stockTier + ' Guns' : '') || m.venueType || meta.label) + '</span>' +
           (m.ultimate ? '<span class="tag gold">Ultimate Edition</span>' : '') +
           (m.makeup ? '<span class="tag lucia">Makeup</span>' : '') +
           (m.nails ? '<span class="tag both">Nails</span>' : '') +
@@ -340,12 +703,14 @@
           '<button id="drawerFavBtn" class="fav-toggle-btn ' + (isFav ? 'active' : '') + '">' + (isFav ? '★ Favorited' : '☆ Favorite Place') + '</button>' +
           '<button id="drawerCoordsBtn" class="coords-chip" title="Copy coordinates">X: ' + m.x + ', Y: ' + m.y + '</button>' +
         '</div>' +
+        trackedButtonHtml('marker', m.id, 'Mark Done / Tracked') +
         extraHtml +
       '</div>';
 
     $('detailDrawer').classList.remove('hidden');
 
     $('drawerFavBtn').onclick = () => { toggleFavMarker(m.id); openMarkerDetail(m.id); };
+    wireTrackedButtons($('drawerContent'), () => openMarkerDetail(m.id));
     $('drawerCoordsBtn').onclick = () => {
       navigator.clipboard?.writeText('X: ' + m.x + ', Y: ' + m.y).catch(() => {});
       showToast('Copied X: ' + m.x + ', Y: ' + m.y);
@@ -354,6 +719,214 @@
     if (m.category === 'haircut') wireSalonDrawerEvents(m);
     if ((m.category.startsWith('clothing') && m.category !== 'clothing-unlock') || m.category === 'footwear') wireStoreDrawerEvents(m);
     wireUnlockMarkerDrawer(m);
+    wireJumpButtons($('drawerContent'));
+  }
+
+  function buildGunStoreDrawerSection(m) {
+    const tierColors = { Expanded: '#22c55e', Hunting: '#f59e0b', Standard: '#38bdf8', Limited: '#94a3b8' };
+    const tc = tierColors[m.stockTier] || '#38bdf8';
+    const ex = m.exclusiveWeapons || [];
+    const am = m.amenities || [];
+    return (
+      '<div class="divider"></div>' +
+      '<div class="intel-card">' +
+        '<div class="intel-head"><span>🔫 Ammu-Nation Inventory</span><span class="tag" style="background:' + tc + '28;color:' + tc + ';border:1px solid ' + tc + '55">' + esc(m.stockTier || 'Standard') + ' Stock</span></div>' +
+        (am.length ? '<div class="intel-chips">' + am.map(a => '<span class="intel-chip">' + esc(a) + '</span>').join('') + '</div>' : '') +
+        (m.stockNote ? '<p class="intel-note">' + esc(m.stockNote) + '</p>' : '') +
+        '<div class="intel-subhead">Store-Exclusive Unique Weapon' + (ex.length === 1 ? '' : 's') + '</div>' +
+        (ex.length
+          ? '<ul class="gun-exclusive-list">' + ex.map(w => '<li>★ ' + esc(w) + '</li>').join('') + '</ul>'
+          : '<p class="intel-note">No store-exclusive unique weapon confirmed yet — check the display cases in-game.</p>') +
+      '</div>'
+    );
+  }
+
+  function buildRobberyDrawerSection(m) {
+    const rows = [];
+    if (m.robberyType) rows.push('<div class="rob-stat"><span>Type</span><b>' + esc(m.robberyType) + '</b></div>');
+    if (m.security) rows.push('<div class="rob-stat"><span>Security</span><b>' + esc(m.security) + '</b></div>');
+    if (m.takeValue) rows.push('<div class="rob-stat"><span>Take Value</span><b class="take-val">' + esc(m.takeValue) + '</b></div>');
+    if (m.unlocked) rows.push('<div class="rob-stat"><span>Unlocks</span><b>' + esc(m.unlocked) + '</b></div>');
+    if (!rows.length) return '';
+    return (
+      '<div class="divider"></div>' +
+      '<div class="intel-card">' +
+        '<div class="intel-head"><span>💰 Robbery Intel</span></div>' +
+        '<div class="rob-grid">' + rows.join('') + '</div>' +
+      '</div>'
+    );
+  }
+
+  function buildGangHideoutDrawerSection(m) {
+    const vals = m.valuables || [];
+    const codes = m.safeCodes || [];
+    const stats = [];
+    if (m.gang) stats.push('<div class="rob-stat"><span>Gang</span><b>' + esc(m.gang) + '</b></div>');
+    if (m.security) stats.push('<div class="rob-stat"><span>Security</span><b>' + esc(m.security) + '</b></div>');
+    if (m.takeValue) stats.push('<div class="rob-stat"><span>Take / Sell Value</span><b class="take-val">' + esc(m.takeValue) + '</b></div>');
+    return (
+      '<div class="divider"></div>' +
+      '<div class="intel-card">' +
+        '<div class="intel-head"><span>💀 Gang Hideout Intel</span>' +
+        (m.gang ? '<span class="tag" style="background:rgba(185,28,28,0.28);color:#fca5a5;border:1px solid rgba(248,113,113,0.45)">' + esc(m.gang) + '</span>' : '') + '</div>' +
+        (stats.length ? '<div class="rob-grid">' + stats.join('') + '</div>' : '') +
+        (codes.length
+          ? '<div class="intel-subhead">🔐 Safe / Door Code' + (codes.length === 1 ? '' : 's') + '</div><ul class="safe-code-list">' + codes.map(c => '<li>🔑 ' + esc(c) + '</li>').join('') + '</ul>'
+          : '') +
+        (vals.length
+          ? '<div class="intel-subhead">💎 Key Valuables</div><ul class="gun-exclusive-list">' + vals.map(v => '<li>★ ' + esc(v) + '</li>').join('') + '</ul>'
+          : '') +
+      '</div>'
+    );
+  }
+
+  function buildSecretsDrawerSection(m) {
+    const isEgg = m.category === 'easter-egg';
+    const stats = [];
+    const add = (label, val, cls) => { if (val) stats.push('<div class="rob-stat"><span>' + label + '</span><b' + (cls ? ' class="' + cls + '"' : '') + '>' + esc(val) + '</b></div>'); };
+    add('Character', m.character);
+    add(isEgg ? 'Available' : 'Chapter / Unlock', m.unlockChapter);
+    add('Time of Day / Weather', m.timeOfDay);
+    const steps = (m.triggerSteps || []);
+    return (
+      '<div class="divider"></div>' +
+      '<div class="intel-card secrets-card ' + (isEgg ? 'egg-card' : 'sf-card') + '">' +
+        '<div class="intel-head"><span>' + (isEgg ? '🥚 Easter Egg Intel' : '❓ Strangers &amp; Freaks Intel') + '</span>' +
+        (m.intelType ? '<span class="tag" style="background:' + (isEgg ? 'rgba(163,230,53,0.2);color:#d9f99d;border:1px solid rgba(190,242,100,0.45)' : 'rgba(139,92,246,0.25);color:#ddd6fe;border:1px solid rgba(167,139,250,0.5)') + '">' + esc(isEgg ? m.intelType : (m.mission || 'Side Mission')) + '</span>' : '') + '</div>' +
+        (stats.length ? '<div class="rob-grid">' + stats.join('') + '</div>' : '') +
+        (m.characterNote ? '<p class="intel-note secrets-note">' + esc(m.characterNote) + '</p>' : '') +
+        (m.trigger
+          ? '<div class="intel-subhead">' + (isEgg ? '🔎 How to Find / Trigger' : '▶️ How to Start / Trigger') + '</div><p class="intel-note secrets-trigger">' + esc(m.trigger) + '</p>'
+          : '') +
+        (m.reward
+          ? '<div class="intel-subhead">🎁 ' + (isEgg ? 'What It Gives' : 'Reward') + '</div><p class="intel-note secrets-reward">' + esc(m.reward) + '</p>'
+          : '') +
+        (!m.character && !m.timeOfDay ? '<p class="intel-note secrets-muted">Character &amp; time-of-day requirements: none documented.</p>' : '') +
+      '</div>'
+    );
+  }
+
+  const COLL_HINTS = {
+    'card': 'Trading card — pick it up to add it to its set in your collection.',
+    'meteorite': 'Meteorite fragment — many are underwater; dive or use the submersible / scuba gear.',
+    'hidden-package': 'Hidden Package — drugs, cash or other stash hidden around Leonida.',
+    'cocaine-flamingo': 'Cocaine Flamingo — destroy the flamingo lawn ornament to reveal the cocaine inside.',
+    'treasure': "Kenton's Treasure — dive at the wreck and dig it up with the metal detector.",
+    'doubloon': 'Gold Doubloon — usually underwater on the sea floor; use the metal detector.',
+    'shipwreck': "Kenton's Dive Site — a shipwreck linked to Kenton's treasure hunts.",
+    'underwater': 'Underwater Discovery — dive to find it.',
+    'ahol-street-art': 'Ahol Street Art — a piece of Ahol street art to find.',
+    'mural': '1010 Mural — stand on the mark on the sidewalk and take a photo with your phone.',
+    'luxury-watch': 'Luxury Watch — a valuable watch to pick up.',
+    'magazine': 'Magazine, Book or Comic to collect.',
+    'message-bottle': 'Message in a Bottle — shoot the bottle.',
+    'book-swap': 'Book Swap location.',
+    'playlist': 'Unique Playlist — find the poster to unlock the playlist.',
+    'waink-landmark': 'WAiNK Landmark — scan it with the WAiNK app.',
+    'waink-curiosity': 'WAiNK Curiosity — scan it with the WAiNK app.',
+    'waink-sculpture': 'WAiNK Sculpture — scan it with the WAiNK app.',
+    'waink-peewee': 'WAiNK Peewees Billboard — open the Peewees post on Snapmatic first, then scan the billboard.',
+    'waink-noflusher': 'WAiNK No Flusher Tag — scan the tag on the sidewalk with WAiNK.',
+    'yellow-loot-box': 'Yellow Loot Box — random contents (a card, cash, jewelry...).',
+    'scoop-container': 'SCOOP Container / Crate — break it open for random contents.',
+  };
+
+  function buildCollectibleDrawerSection(m) {
+    const meta = layerMeta(m.category);
+    const same = MARKERS.filter(x => x.category === m.category);
+    const doneSame = same.filter(x => isMarkerTracked(x.id)).length;
+    const stats = [];
+    const add = (label, val, cls) => { if (val) stats.push('<div class="rob-stat"><span>' + label + '</span><b' + (cls ? ' class="' + cls + '"' : '') + '>' + esc(val) + '</b></div>'); };
+    add('Collectible Type', m.collLabel);
+    if (m.cardSet) add('Card Set', m.cardSet);
+    if (m.cardName) add('Card', m.cardName);
+    if (m.cardNo) add('Card Number', '#' + m.cardNo + (m.cardSetSize ? ' of ' + m.cardSetSize : ''));
+    if (m.cardVariant) add('Variant', m.cardVariant);
+    add('District', (m.district || 'Leonida') + (m.county ? ' · ' + m.county + ' County' : ''));
+    add('Coordinates', 'X: ' + m.x + ', Y: ' + m.y);
+    if (m.depth) add('Depth', m.depth);
+    if (m.site) add('Dive Site', m.site);
+    if (m.unlock) add('Available', m.unlock);
+    if (m.shotBy) add('Photo by', m.shotBy);
+    let setProg = '';
+    if (m.cardSet) {
+      const set = MARKERS.filter(x => x.cardSet === m.cardSet);
+      const d = set.filter(x => isMarkerTracked(x.id)).length;
+      setProg = '<div class="coll-prog"><div class="trk-group-top"><span>🃏 ' + esc(m.cardSet) + ' set</span><b>' + d + ' / ' + set.length + '</b></div><div class="trk-bar"><span style="width:' + (set.length ? Math.round(d / set.length * 100) : 0) + '%"></span></div></div>';
+    }
+    const hint = !m.description ? COLL_HINTS[m.collType] : '';
+    return (
+      '<div class="divider"></div>' +
+      '<div class="intel-card coll-card-intel" style="border-color:' + meta.color + '66">' +
+        '<div class="intel-head"><span class="coll-head-ico layer-dot" style="background:' + meta.color + ';--pin-bg:' + meta.color + '">' + (SVG_ICONS[meta.icon] || '') + '</span><span>Collectible Intel</span>' +
+        '<span class="tag" style="background:' + meta.color + '33;color:#fff;border:1px solid ' + meta.color + '88">' + esc(m.collLabel) + '</span></div>' +
+        '<div class="rob-grid">' + stats.join('') + '</div>' +
+        (m.description ? '<div class="intel-subhead">📍 Description / Directions</div><p class="intel-note secrets-trigger">' + esc(m.description) + '</p>'
+                       : '<div class="intel-subhead">📍 Description / Directions</div><p class="intel-note secrets-muted">No extra directions documented yet. ' + esc(hint || '') + '</p>') +
+        (m.reward ? '<div class="intel-subhead">🎁 Reward</div><p class="intel-note secrets-reward">' + esc(m.reward) + '</p>' : '') +
+        setProg +
+        '<div class="coll-prog"><div class="trk-group-top"><span>' + esc(m.collLabel) + ' collected</span><b>' + doneSame + ' / ' + same.length + '</b></div><div class="trk-bar"><span style="width:' + (same.length ? Math.round(doneSame / same.length * 100) : 0) + '%"></span></div></div>' +
+      '</div>'
+    );
+  }
+
+  // Cross-links + extra location photos for Collectible Cards tied to Easter Eggs
+  function buildEggCardLinksSection(m) {
+    const links = [];
+    (m.eggLinks || []).forEach(l => links.push(Object.assign({ kind: 'egg' }, l)));
+    (m.cardLinks || []).forEach(l => links.push(Object.assign({ kind: 'card' }, l)));
+    const photos = m.extraPhotos || [];
+    if (!links.length && !photos.length && !m.eggCardNote) return '';
+    return (
+      '<div class="divider"></div>' +
+      '<div class="intel-card eggcard-card">' +
+        '<div class="intel-head"><span>' + (m.category === 'easter-egg' ? '🃏 Collectible Card in this Easter Egg' : '🥚 Easter Egg Collectible Card') + '</span></div>' +
+        (m.eggCardNote ? '<p class="intel-note secrets-trigger">' + esc(m.eggCardNote) + '</p>' : '') +
+        (photos.length ? '<div class="eggcard-photos">' + photos.map(p =>
+          '<figure class="eggcard-photo"><span data-lightbox="' + esc(p.full) + '" data-lb-title="' + esc(p.caption || m.name) + '" title="Click to enlarge">' +
+          '<img src="' + esc(p.thumb || p.full) + '" alt="' + esc(p.caption || m.name) + '" loading="lazy" onerror="this.hidden=true"></span>' +
+          '<figcaption>' + esc(p.caption || '') + '</figcaption></figure>').join('') + '</div>' : '') +
+        links.map(l => {
+          const t = MARKER_MAP.get(l.id);
+          return '<div class="eggcard-link">' +
+            (t && t.image ? '<img src="' + esc(t.image) + '" alt="" loading="lazy" onerror="this.hidden=true">' : '') +
+            '<div class="eggcard-link-info"><div class="eggcard-link-title">' + (l.kind === 'egg' ? '🥚 ' : '🃏 ') + esc(l.label) + '</div>' +
+            (l.note ? '<div class="eggcard-link-note">' + esc(l.note) + '</div>' : '') +
+            (t ? '<div class="eggcard-link-note">' + esc(t.district || 'Leonida') + ' · X: ' + t.x + ', Y: ' + t.y + '</div>' : '') + '</div>' +
+            '<button type="button" class="sm-btn map-jump" data-jump-marker="' + esc(l.id) + '">📍 ' + (l.kind === 'egg' ? 'Go to Easter Egg' : 'Go to Card') + '</button>' +
+          '</div>';
+        }).join('') +
+      '</div>'
+    );
+  }
+
+  function buildSafehouseDrawerSection(m) {
+    const am = m.amenities || [];
+    return (
+      '<div class="divider"></div>' +
+      '<div class="intel-card">' +
+        '<div class="intel-head"><span>🏠 Story Safehouse</span>' +
+        (m.chapter ? '<span class="tag" style="background:rgba(16,185,129,0.22);color:#34d399;border:1px solid rgba(16,185,129,0.45)">' + esc(m.chapter) + '</span>' : '') + '</div>' +
+        (m.unlockHow ? '<p class="intel-note"><b>Unlock:</b> ' + esc(m.unlockHow) + '</p>' : '') +
+        (am.length ? '<div class="intel-subhead">Safehouse Amenities</div><div class="intel-chips">' + am.map(a => '<span class="intel-chip">' + esc(a) + '</span>').join('') + '</div>' : '') +
+        (m.safehouseNote ? '<p class="intel-note">' + esc(m.safehouseNote) + '</p>' : '') +
+      '</div>'
+    );
+  }
+
+  function buildStoryDrawerSection(m) {
+    if (!m.storyType && !m.unlocked && !m.storyNote) return '';
+    return (
+      '<div class="divider"></div>' +
+      '<div class="intel-card">' +
+        '<div class="intel-head"><span>⭐ Story Mode Location</span>' +
+        (m.storyChapter ? '<span class="tag gold story-chapter-badge">' + esc(m.storyChapter) + '</span>' : (m.storyType ? '<span class="tag gold">' + esc(m.storyType) + '</span>' : '')) + '</div>' +
+        (m.storyType ? '<p class="intel-note"><b>Type:</b> ' + esc(m.storyType) + '</p>' : '') +
+        (m.storyNote
+          ? '<div class="story-note"><div class="story-note-title">📖 Story Encounter</div><p>' + esc(m.storyNote) + '</p></div>'
+          : (m.unlocked ? '<p class="intel-note">Story appearance / unlock: <b>' + esc(m.unlocked) + '</b></p>' : '')) +
+      '</div>'
+    );
   }
 
   function buildSalonDrawerSection(salon) {
@@ -399,6 +972,7 @@
         box.innerHTML = MAG_INTRO + magFilterChipsHtml('drawerMagChips') + renderMagazineListHtml(charF, q, true);
         wireMagFilterChips(box, renderList);
         wireJumpButtons(box);
+        wireTrackedButtons(box);
       } else if (dsub === 'styles') {
         const list = HAIR_STYLES.filter(s => {
           const sold = s.salons.length === 0 || s.salons.includes(salon.name);
@@ -614,15 +1188,24 @@
     saveState();
   }
 
+  function collectiblesHeaderHtml(counts) {
+    const cols = LAYERS.filter(l => l.collectible);
+    const total = cols.reduce((a, l) => a + (counts[l.id] || 0), 0);
+    const on = cols.filter(l => activeLayers.has(l.id)).length;
+    return '<div class="layer-group-head"><span>🃏 Collectibles <b>' + total + '</b></span>' +
+      '<button type="button" class="mini-link" data-coll-all="1">' + (on === cols.length ? 'Hide all' : 'Show all') + '</button></div>';
+  }
+
   // ===== STORES & LAYERS =====
   function renderLayerList() {
     const counts = {};
     for (const m of MARKERS) counts[m.category] = (counts[m.category] || 0) + 1;
     counts['custom-pins'] = state.customPins.length;
 
+    let collHeaderDone = false;
     $('layerList').innerHTML = LAYERS.map(l => {
       const on = activeLayers.has(l.id);
-      return (
+      return (l.collectible && !collHeaderDone ? (collHeaderDone = true, collectiblesHeaderHtml(counts)) : '') + (
         '<div class="layer-item ' + (on ? '' : 'off') + '" data-layer="' + l.id + '">' +
           '<div class="layer-dot" style="background:' + l.color + ';--pin-bg:' + l.color + '">' + SVG_ICONS[l.icon] + '</div>' +
           '<span class="layer-name">' + l.label + '</span>' +
@@ -631,6 +1214,15 @@
       );
     }).join('');
 
+    $('layerList').querySelectorAll('[data-coll-all]').forEach(btn => {
+      btn.onclick = e => {
+        e.stopPropagation();
+        const ids = LAYERS.filter(l => l.collectible).map(l => l.id);
+        const allOn = ids.every(id => activeLayers.has(id));
+        ids.forEach(id => allOn ? activeLayers.delete(id) : activeLayers.add(id));
+        renderLayerList(); renderAllMarkers();
+      };
+    });
     $('layerList').querySelectorAll('.layer-item').forEach(el => {
       el.onclick = () => {
         const lid = el.dataset.layer;
@@ -642,31 +1234,78 @@
     });
   }
 
+  function renderCollSubChips() {
+    const row = $('collSubChips');
+    if (!row) return;
+    const inColl = storeDirFilter === 'collectibles' || storeDirFilter.startsWith('coll-');
+    row.classList.toggle('hidden', !inColl);
+    if (!inColl) { row.innerHTML = ''; return; }
+    const cols = LAYERS.filter(l => l.collectible);
+    const counts = {};
+    for (const m of MARKERS) if (m.collectible) counts[m.category] = (counts[m.category] || 0) + 1;
+    let html = '';
+    if (storeDirFilter === 'collectibles') {
+      const total = cols.reduce((a, l) => a + (counts[l.id] || 0), 0);
+      html += '<button type="button" class="chip coll-chip' + (collTypeFilter === 'all' ? ' active' : '') + '" data-coll-type="all">All Collectibles (' + total + ')</button>' +
+        cols.map(l => '<button type="button" class="chip coll-chip' + (collTypeFilter === l.id ? ' active' : '') + '" data-coll-type="' + l.id + '"><span class="coll-chip-ico layer-dot" style="background:' + l.color + ';--pin-bg:' + l.color + '">' + SVG_ICONS[l.icon] + '</span>' + esc(l.label) + ' (' + (counts[l.id] || 0) + ')</button>').join('');
+    }
+    const showSets = storeDirFilter === 'coll-card' || (storeDirFilter === 'collectibles' && collTypeFilter === 'coll-card');
+    if (showSets) {
+      const sets = {};
+      for (const m of MARKERS) if (m.cardSet) sets[m.cardSet] = (sets[m.cardSet] || 0) + 1;
+      html += '<div class="coll-set-label">🃏 Card sets:</div>' +
+        '<button type="button" class="chip coll-chip' + (collSetFilter === 'all' ? ' active' : '') + '" data-coll-set="all">All sets</button>' +
+        Object.keys(sets).sort().map(k => '<button type="button" class="chip coll-chip' + (collSetFilter === k ? ' active' : '') + '" data-coll-set="' + esc(k) + '">' + esc(k) + ' (' + sets[k] + ')</button>').join('');
+    }
+    row.innerHTML = html;
+    row.querySelectorAll('[data-coll-type]').forEach(b => { b.onclick = () => { collTypeFilter = b.dataset.collType; if (collTypeFilter !== 'coll-card') collSetFilter = 'all'; storeDirLimit = 150; renderCollSubChips(); renderStoresDirectory(); }; });
+    row.querySelectorAll('[data-coll-set]').forEach(b => { b.onclick = () => { collSetFilter = b.dataset.collSet; storeDirLimit = 150; renderCollSubChips(); renderStoresDirectory(); }; });
+  }
+
   function renderStoresDirectory() {
     const favSet = new Set(state.favMarkers);
     const q = ($('storeDirSearch')?.value || '').trim().toLowerCase();
     const list = MARKERS.filter(m => {
       if (m.category === 'style-magazine' || m.category === 'tattoo' || m.category === 'clothing-unlock') return false;
+      if (m.collectible) {
+        if (!(storeDirFilter === 'collectibles' || storeDirFilter === m.category)) return false;
+        if (storeDirFilter === 'collectibles' && collTypeFilter !== 'all' && m.category !== collTypeFilter) return false;
+        if (collSetFilter !== 'all' && m.cardSet !== collSetFilter) return false;
+      }
       if (activeStoreSub === 'favStores' && !favSet.has(m.id)) return false;
       if (storeDirFilter === 'haircut' && m.category !== 'haircut') return false;
       if (storeDirFilter === 'clothing' && !m.category.startsWith('clothing')) return false;
       if (storeDirFilter === 'footwear' && m.category !== 'footwear') return false;
-      if (q && !(m.name.toLowerCase().includes(q) || (m.district || '').toLowerCase().includes(q))) return false;
+      if (storeDirFilter === 'gun-store' && m.category !== 'gun-store') return false;
+      if (storeDirFilter === 'safehouse' && m.category !== 'safehouse') return false;
+      if (storeDirFilter === 'story-location' && m.category !== 'story-location') return false;
+      if (storeDirFilter === 'bar-club' && m.category !== 'bar-club') return false;
+      if (storeDirFilter === 'gas-station' && m.category !== 'gas-station') return false;
+      if (storeDirFilter === 'robbery' && m.category !== 'robbery') return false;
+      if (storeDirFilter === 'gang-hideout' && m.category !== 'gang-hideout') return false;
+      if (storeDirFilter === 'easter-egg' && m.category !== 'easter-egg') return false;
+      if (storeDirFilter === 'strangers-freaks' && m.category !== 'strangers-freaks') return false;
+      if ((storeDirFilter === 'collectibles' || storeDirFilter.startsWith('coll-')) && !m.collectible) return false;
+      if (q) {
+        const hay = (m.name + ' ' + (m.district || '') + ' ' + (m.county || '') + ' ' + (m.robberyType || '') + ' ' + (m.storyType || '') + ' ' + (m.stockTier || '') + ' ' + (m.storyChapter || '') + ' ' + (m.unlockChapter || '') + ' ' + (m.storyNote || '') + ' ' + (m.exclusiveWeapons || []).join(' ') + ' ' + (m.description || '') + ' ' + (m.character || '') + ' ' + (m.timeOfDay || '') + ' ' + (m.trigger || '') + ' ' + (m.reward || '') + ' ' + (m.mission || '') + ' ' + (m.intelType || '') + ' ' + (m.characterNote || '') + ' ' + (m.collectible ? 'collectible ' + (m.collLabel || '') + ' ' + (m.cardSet || '') : '')).toLowerCase();
+        if (!hay.includes(q)) return false;
+      }
       return true;
     });
 
     const box = $('storesDirectoryList');
     if (!box) return;
-    box.innerHTML = list.length ? list.map(m => {
+    const dirShown = list.slice(0, storeDirLimit);
+    box.innerHTML = list.length ? dirShown.map(m => {
       const isFav = favSet.has(m.id);
       const meta = layerMeta(m.category);
       return (
-        '<div class="item-card" style="cursor:pointer" data-open-marker="' + m.id + '">' +
+        '<div class="item-card' + (isMarkerTracked(m.id) ? ' is-tracked' : '') + '" style="cursor:pointer" data-open-marker="' + m.id + '">' +
           '<div class="item-card-top">' +
-            (m.image ? '<img class="hair-thumb" src="' + esc(m.image) + '" alt="' + esc(m.name) + '" loading="lazy" onerror="this.hidden=true">' : '<div class="layer-dot" style="background:' + meta.color + ';--pin-bg:' + meta.color + '">' + SVG_ICONS[meta.icon] + '</div>') +
+            '<span class="trk-thumb-wrap">' + (m.image ? '<img class="hair-thumb" src="' + esc(m.image) + '" alt="' + esc(m.name) + '" loading="lazy" onerror="this.hidden=true">' : '<div class="layer-dot" style="background:' + meta.color + ';--pin-bg:' + meta.color + '">' + SVG_ICONS[meta.icon] + '</div>') + (isMarkerTracked(m.id) ? TRACKED_BADGE : '') + '</span>' +
             '<div class="item-info">' +
               '<div class="item-title">' + esc(m.name) + '</div>' +
-              '<div class="item-sub"><span class="tag" style="background:' + meta.color + '28;color:' + meta.color + '">' + esc(m.salonType || meta.label) + '</span><span>' + esc(m.district || 'Leonida') + '</span></div>' +
+              '<div class="item-sub"><span class="tag" style="background:' + meta.color + '28;color:' + meta.color + '">' + esc(m.salonType || (m.chapter ? m.chapter + ' Safehouse' : '') || (m.gang ? m.gang : '') || m.robberyType || m.storyType || (m.stockTier ? m.stockTier + ' Guns' : '') || m.venueType || meta.label) + '</span><span>' + esc(m.district || 'Leonida') + '</span></div>' +
             '</div>' +
             '<button class="heart-btn ' + (isFav ? 'active' : '') + '" data-fav-store="' + m.id + '" title="Favorite">' + (isFav ? '★' : '☆') + '</button>' +
           '</div>' +
@@ -674,6 +1313,9 @@
       );
     }).join('') : '<div class="empty-state">' + (activeStoreSub === 'favStores' ? 'No favorite stores yet — tap ☆ on any salon or store!' : 'No stores match.') + '</div>';
 
+    if (list.length > dirShown.length) box.insertAdjacentHTML('beforeend', '<button type="button" class="btn-secondary full-width" id="storeDirMoreBtn">Show more (' + (list.length - dirShown.length) + ' left)</button>');
+    const dirMore = $('storeDirMoreBtn');
+    if (dirMore) dirMore.onclick = () => { storeDirLimit += 150; renderStoresDirectory(); };
     box.querySelectorAll('[data-open-marker]').forEach(el => {
       el.onclick = e => {
         if (e.target.closest('[data-fav-store]')) return;
@@ -696,6 +1338,7 @@
       box.innerHTML = MAG_INTRO + magFilterChipsHtml('hairMagChips') + renderMagazineListHtml(hairCharFilter, q, false);
       wireMagFilterChips(box, renderHairPanel);
       wireJumpButtons(box);
+      wireTrackedButtons(box);
     } else if (activeHairSub === 'styles' || activeHairSub === 'saved') {
       const styles = HAIR_STYLES.filter(s => {
         if (activeHairSub === 'saved' && !state.savedHair.includes(s.id)) return false;
@@ -779,14 +1422,16 @@
   // ===== CLOTHES CATALOG =====
   function renderClothCardHtml(it, compactStoreMode) {
     const isFav = state.favClothes.includes(it.id);
+    const isTrk = isClothTracked(it.id);
     const storeNames = it.stores.map(s => CLOTHING_STORES[s] || s);
     return (
-      '<div class="cloth-card">' +
+      '<div class="cloth-card' + (isTrk ? ' is-tracked' : '') + '">' +
         '<div class="cloth-img-wrap">' +
           '<img src="' + esc(it.thumb) + '" alt="' + esc(it.name) + '" loading="lazy" data-lightbox="' + esc(it.img || it.thumb) + '" data-lb-title="' + esc(it.name) + '" data-lb-kind="cloth" title="Click to zoom in" />' +
           '<span class="cloth-cat-badge">' + esc(it.category) + '</span>' +
           (isStock305Exclusive(it) ? '<span class="cloth-unlock-badge" title="Only sold at Stock 305 (Ultimate Edition)">🔒 ⭐ Ultimate</span>' : '') +
           '<button class="cloth-fav-corner ' + (isFav ? 'active' : '') + '" data-fav-cloth="' + esc(it.id) + '" title="Favorite item">' + (isFav ? '♥' : '♡') + '</button>' +
+          (isTrk ? TRACKED_BADGE : '') +
         '</div>' +
         '<div class="cloth-body">' +
           '<div class="cloth-name">' + esc(it.name) + '</div>' +
@@ -795,6 +1440,7 @@
           (isStock305Exclusive(it) ? '<div class="cloth-unlock-note">🔒 Unlock Required · ⭐ Only at Stock 305 (Ultimate Edition)</div>' : '') +
           '<div class="cloth-actions">' +
             '<button class="sm-btn primary" data-add-fit="' + esc(it.id) + '">+ Outfit</button>' +
+            '<button class="sm-btn trk-btn' + (isTrk ? ' done' : '') + '" data-track-cloth="' + esc(it.id) + '" title="Mark as picked up / owned">' + (isTrk ? '✓ Owned' : '✓ Picked Up') + '</button>' +
             (!compactStoreMode ? '<button class="sm-btn' + (isStock305Exclusive(it) ? ' unlock-jump" data-jump-marker="clothing-001' : '" data-find-cloth="' + esc(it.id)) + '">' + (isStock305Exclusive(it) ? '📍 Find on Map' : 'Map') + '</button>' : '') +
           '</div>' +
         '</div>' +
@@ -803,6 +1449,14 @@
   }
 
   function wireClothCardButtons(container, onFavChange) {
+    container.querySelectorAll('[data-track-cloth]').forEach(btn => {
+      btn.onclick = e => {
+        e.stopPropagation();
+        const on = toggleTracked('trackedClothing', btn.dataset.trackCloth);
+        showToast(on ? '✓ Marked as picked up / owned' : 'Unmarked clothing item');
+        refreshTrackedViews();
+      };
+    });
     container.querySelectorAll('[data-fav-cloth]').forEach(btn => {
       btn.onclick = () => {
         toggleFavCloth(btn.dataset.favCloth);
@@ -845,6 +1499,7 @@
     $('loadMoreClothBtn').classList.toggle('hidden', filtered.length <= clothPageLimit);
     wireClothCardButtons(grid);
     wireJumpButtons(grid);
+    wireTrackedButtons(grid);
   }
 
   // ===== OUTFITS (SAVED FITS + PRICE PLANNER) =====
@@ -1009,9 +1664,9 @@
     $('pinModalTitle').textContent = existingPin ? 'Edit Custom Pin' : 'Add Custom Pin';
     $('pinModalCoords').textContent = 'X: ' + coords.x + ', Y: ' + coords.y;
     $('pinNameInput').value = existingPin ? existingPin.name : '';
-    $('pinIconInput').value = existingPin ? (existingPin.icon || 'star') : 'star';
     $('pinNotesInput').value = existingPin ? (existingPin.notes || '') : '';
     selectedPinColor = existingPin ? (existingPin.color || '#ff4f8b') : '#ff4f8b';
+    renderPinIconGrid(existingPin ? (existingPin.icon || 'star') : 'star');
     $('pinColorSwatches').querySelectorAll('.cswatch').forEach(b => {
       b.classList.toggle('active', b.dataset.color === selectedPinColor);
     });
@@ -1026,7 +1681,7 @@
     box.innerHTML = list.length ? list.map(p => (
       '<div class="item-card" style="cursor:pointer" data-jump-pin="' + p.id + '">' +
         '<div class="item-card-top">' +
-          '<div class="layer-dot" style="background:' + (p.color || '#ff4f8b') + '">' + (SVG_ICONS[p.icon || 'pin'] || SVG_ICONS.pin) + '</div>' +
+          '<div class="layer-dot" style="background:' + (p.color || '#ff4f8b') + '">' + customPinIconHtml(p.icon || 'pin') + '</div>' +
           '<div class="item-info">' +
             '<div class="item-title">' + esc(p.name) + '</div>' +
             '<div class="item-sub"><span style="font-family:monospace;color:var(--cyan)">X: ' + p.x + ', Y: ' + p.y + '</span></div>' +
@@ -1055,14 +1710,37 @@
       const hits = MARKERS.filter(m =>
         m.name.toLowerCase().includes(q) ||
         (m.district || '').toLowerCase().includes(q) ||
-        (m.brand || '').toLowerCase().includes(q)
-      ).slice(0, 12);
+        (m.county || '').toLowerCase().includes(q) ||
+        (m.brand || '').toLowerCase().includes(q) ||
+        (m.robberyType || '').toLowerCase().includes(q) ||
+        (m.storyType || '').toLowerCase().includes(q) ||
+        (m.storyChapter || '').toLowerCase().includes(q) ||
+        (m.storyNote || '').toLowerCase().includes(q) ||
+        (m.chapter || '').toLowerCase().includes(q) ||
+        (m.unlockChapter || '').toLowerCase().includes(q) ||
+        (m.exclusiveWeapons || []).join(' ').toLowerCase().includes(q) ||
+        (m.gang || '').toLowerCase().includes(q) ||
+        (m.valuables || []).join(' ').toLowerCase().includes(q) ||
+        (m.safeCodes || []).join(' ').toLowerCase().includes(q) ||
+        (m.description || '').toLowerCase().includes(q) ||
+        (m.character || '').toLowerCase().includes(q) ||
+        (m.timeOfDay || '').toLowerCase().includes(q) ||
+        (m.trigger || '').toLowerCase().includes(q) ||
+        (m.reward || '').toLowerCase().includes(q) ||
+        (m.mission || '').toLowerCase().includes(q) ||
+        (m.intelType || '').toLowerCase().includes(q) ||
+        (m.cardSet || '').toLowerCase().includes(q) ||
+        (m.collLabel || '').toLowerCase().includes(q)
+      ).sort((a, b) => {
+        const r = m => m.name.toLowerCase().startsWith(q) ? 0 : (m.name.toLowerCase().includes(q) ? 1 : 2);
+        return r(a) - r(b);
+      }).slice(0, 12);
 
       drop.innerHTML = hits.length ? hits.map(m => {
         const meta = layerMeta(m.category);
         return (
           '<div class="search-hit" data-hit="' + m.id + '">' +
-            '<div><div class="search-hit-name">' + esc(m.name) + '</div><div class="search-hit-meta">' + esc(m.salonType || meta.label) + (m.district ? ' · ' + esc(m.district) : '') + '</div></div>' +
+            '<div><div class="search-hit-name">' + esc(m.name) + '</div><div class="search-hit-meta">' + esc(m.salonType || (m.chapter ? m.chapter + ' Safehouse' : '') || (m.gang ? m.gang : '') || m.robberyType || m.storyType || (m.stockTier ? m.stockTier + ' Guns' : '') || m.venueType || meta.label) + (m.district ? ' · ' + esc(m.district) : '') + '</div></div>' +
             '<span style="font-family:monospace;font-size:10.5px;color:var(--cyan)">' + m.x + ', ' + m.y + '</span>' +
           '</div>'
         );
@@ -1099,6 +1777,7 @@
     closeDetailDrawer();
     document.querySelectorAll('.main-tabs .tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tabName));
     document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('active', p.id === 'panel-' + tabName));
+    if (tabName === 'tracker') renderTrackerPanel();
   }
 
   function wireEvents() {
@@ -1120,10 +1799,14 @@
         if (!isLayers) renderStoresDirectory();
       };
     });
-    $('storeDirSearch').oninput = renderStoresDirectory;
+    $('storeDirSearch').oninput = () => { storeDirLimit = 150; renderStoresDirectory(); };
     $('storeDirChips').querySelectorAll('.chip').forEach(btn => {
       btn.onclick = () => {
         storeDirFilter = btn.dataset.val;
+        storeDirLimit = 150;
+        if (storeDirFilter !== 'coll-card') collSetFilter = 'all';
+        if (storeDirFilter !== 'collectibles') collTypeFilter = 'all';
+        renderCollSubChips();
         $('storeDirChips').querySelectorAll('.chip').forEach(b => b.classList.toggle('active', b === btn));
         renderStoresDirectory();
       };
@@ -1227,6 +1910,7 @@
       btn.onclick = () => {
         selectedPinColor = btn.dataset.color;
         $('pinColorSwatches').querySelectorAll('.cswatch').forEach(b => b.classList.toggle('active', b === btn));
+        syncPinIconPreviewColor();
       };
     });
     $('pinForm').onsubmit = e => {
@@ -1277,13 +1961,30 @@
           renderClothingCatalog();
           renderFitsList();
           renderCustomPinsList();
+          renderStoresDirectory();
+          renderTrackerPanel();
+          updateTrackerBadge();
           showToast('Imported backup successfully!');
         } catch { showToast('Invalid JSON file'); }
       };
       reader.readAsText(file);
     };
 
+    $('trackerSearch').oninput = () => { trackerLimit = 80; renderTrackerPanel(); };
+    $('trackerStatusChips').querySelectorAll('[data-trk-status]').forEach(btn => {
+      btn.onclick = () => {
+        trackerStatus = btn.dataset.trkStatus;
+        $('trackerStatusChips').querySelectorAll('[data-trk-status]').forEach(b => b.classList.toggle('active', b === btn));
+        trackerLimit = 80;
+        renderTrackerPanel();
+      };
+    });
+    $('trackerGroupSelect').onchange = e => { trackerGroup = e.target.value; trackerLimit = 80; renderTrackerPanel(); };
+    $('hideCompletedToggle').onchange = e => { state.hideCompletedPins = e.target.checked; saveState(); renderAllMarkers(); };
+
     wireGlobalSearch();
+    renderTrackerPanel();
+    updateTrackerBadge();
   }
 
   // ===== PHOTO LIGHTBOX =====
@@ -1378,8 +2079,9 @@
   function renderMagStyleCard(s, compact) {
     const m = MARKER_MAP.get(s.markerId);
     const desc = m ? (m.description || '') : '';
+    const isTrk = isTrackedIn('trackedMagStyles', s.id);
     return (
-      '<div class="item-card mag-card" data-mag-style="' + s.id + '">' +
+      '<div class="item-card mag-card' + (isTrk ? ' is-tracked' : '') + '" data-mag-style="' + s.id + '">' +
         '<div class="item-card-top">' +
           '<div class="item-info">' +
             '<div class="item-title">' + esc(s.name) + '</div>' +
@@ -1392,7 +2094,7 @@
           '</div>' +
         '</div>' +
         '<div class="mag-loc">' +
-          magPhotoHtml(m, m ? m.name : s.name) +
+          '<span class="trk-thumb-wrap">' + magPhotoHtml(m, m ? m.name : s.name) + (isTrk ? TRACKED_BADGE : '') + '</span>' +
           '<div class="mag-loc-info">' +
             '<div class="mag-loc-title"><span class="pin-ico">📍</span> ' + esc(m ? m.name : 'Style Magazine') + (s.county ? ' · ' + esc(s.county) + ' County' : '') + '</div>' +
             (s.guideWhere ? '<div class="mag-dirs"><b>Where:</b> ' + esc(s.guideWhere.charAt(0).toUpperCase() + s.guideWhere.slice(1)) + '</div>' : '') +
@@ -1401,6 +2103,7 @@
         '</div>' +
         '<div class="item-actions wrap">' +
           '<button class="sm-btn map-jump" data-jump-marker="' + esc(s.markerId) + '">📍 Find on Map</button>' +
+          '<button class="sm-btn trk-btn' + (isTrk ? ' done' : '') + '" data-track-mag="' + esc(s.id) + '">' + (isTrk ? '✓ Owned' : '✓ Picked Up') + '</button>' +
         '</div>' +
       '</div>'
     );
@@ -1474,8 +2177,9 @@
   }
 
   function renderClothUnlockCard(u) {
+    const isTrk = isTrackedIn('trackedUnlocks', u.id);
     return (
-      '<div class="item-card unlock-card" data-cloth-unlock="' + esc(u.id) + '">' +
+      '<div class="item-card unlock-card' + (isTrk ? ' is-tracked' : '') + '" data-cloth-unlock="' + esc(u.id) + '">' +
         '<div class="item-card-top"><div class="item-info">' +
           '<div class="item-title">' + esc(u.name) + '</div>' +
           '<div class="item-sub">' + unlockBadgesHtml(u) +
@@ -1485,20 +2189,24 @@
         '</div></div>' +
         '<div class="unlock-how"><b>How to unlock:</b> ' + esc(u.how) + (u.note ? ' ' + esc(u.note) : '') + '</div>' +
         ((u.locations || []).length ? '<div class="unlock-locs">' + u.locations.map(renderUnlockLocationHtml).join('') + '</div>' : '') +
+        '<div class="item-actions wrap"><button class="sm-btn trk-btn' + (isTrk ? ' done' : '') + '" data-track-unlock="' + esc(u.id) + '">' + (isTrk ? '✓ Owned' : '✓ Picked Up / Owned') + '</button></div>' +
+        (isTrk ? TRACKED_BADGE : '') +
       '</div>'
     );
   }
 
   function renderStock305UnlockCard(it, compactStoreMode) {
     const isFav = state.favClothes.includes(it.id);
+    const isTrk = isClothTracked(it.id);
     const s305 = MARKER_MAP.get(STOCK305 ? STOCK305.markerId : 'clothing-001');
     return (
-      '<div class="cloth-card cloth-unlock-card">' +
+      '<div class="cloth-card cloth-unlock-card' + (isTrk ? ' is-tracked' : '') + '">' +
         '<div class="cloth-img-wrap">' +
           '<img src="' + esc(it.thumb) + '" alt="' + esc(it.name) + '" loading="lazy" data-lightbox="' + esc(it.img || it.thumb) + '" data-lb-title="' + esc(it.name) + '" data-lb-kind="cloth" title="Click to zoom in" />' +
           '<span class="cloth-cat-badge">' + esc(it.category) + '</span>' +
           '<span class="cloth-unlock-badge">⭐ Ultimate Edition</span>' +
           '<button class="cloth-fav-corner ' + (isFav ? 'active' : '') + '" data-fav-cloth="' + esc(it.id) + '" title="Favorite item">' + (isFav ? '♥' : '♡') + '</button>' +
+          (isTrk ? TRACKED_BADGE : '') +
         '</div>' +
         '<div class="cloth-body">' +
           '<div class="cloth-name">' + esc(it.name) + '</div>' +
@@ -1507,6 +2215,7 @@
           (s305 && s305.image && !compactStoreMode ? '<span class="mag-photo" style="width:100%;height:70px;flex-basis:auto;margin-top:4px" data-lightbox="' + esc(s305.imageFull || s305.image) + '" data-lb-title="Stock 305, Stockyard" title="Click to enlarge"><img src="' + esc(s305.image) + '" alt="Stock 305 storefront" loading="lazy" onerror="this.parentNode.hidden=true"></span>' : '') +
           '<div class="cloth-actions">' +
             '<button class="sm-btn primary" data-add-fit="' + esc(it.id) + '">+ Outfit</button>' +
+            '<button class="sm-btn trk-btn' + (isTrk ? ' done' : '') + '" data-track-cloth="' + esc(it.id) + '" title="Mark as picked up / owned">' + (isTrk ? '✓ Owned' : '✓ Picked Up') + '</button>' +
             '<button class="sm-btn unlock-jump" data-jump-marker="clothing-001">📍 Find on Map</button>' +
           '</div>' +
         '</div>' +
@@ -1550,6 +2259,7 @@
     $('loadMoreClothBtn').classList.add('hidden');
     wireClothCardButtons(grid);
     wireJumpButtons(grid);
+    wireTrackedButtons(grid);
     grid.querySelectorAll('[data-unlockf]').forEach(btn => {
       btn.onclick = () => { unlockTypeFilter = btn.dataset.unlockf; renderUnlockablesCatalog(); };
     });
@@ -1613,17 +2323,36 @@
     renderClothingCatalog();
   }
 
+  function renderPlaceLabels(places) {
+    if (!places || !places.length) return;
+    if (!map.getPane('placeLabelsPane')) {
+      const pane = map.createPane('placeLabelsPane');
+      pane.style.zIndex = '420';
+      pane.style.pointerEvents = 'none';
+    }
+    places.forEach(p => {
+      const icon = L.divIcon({
+        className: 'place-label-wrap',
+        html: '<span class="place-label kind-' + esc(p.kind) + '">' + esc(p.name) + '</span>',
+        iconSize: [0, 0],
+        iconAnchor: [0, 0]
+      });
+      L.marker([p.y, p.x], { icon, interactive: false, keyboard: false, pane: 'placeLabelsPane' }).addTo(map);
+    });
+  }
+
   async function boot() {
     initMap();
     wireEvents();
 
     if (window.innerWidth <= 820) setSidebarCollapsed(true);
 
-    const [markers, hair, clothing, unlocks] = await Promise.all([
+    const [markers, hair, clothing, unlocks, places] = await Promise.all([
       fetch('data/markers.json').then(r => r.json()),
       fetch('data/hair.json').then(r => r.json()),
       fetch('data/clothing.json').then(r => r.json()),
       fetch('data/unlocks.json').then(r => r.json()).catch(() => null),
+      fetch('data/places.json').then(r => r.json()).catch(() => []),
     ]);
     if (unlocks) {
       MAG_STYLES = unlocks.magazineStyles || [];
@@ -1652,10 +2381,13 @@
 
     renderLayerList();
     renderAllMarkers();
+    renderPlaceLabels(places);
     renderHairPanel();
     renderClothingCatalog();
     renderFitsList();
     renderCustomPinsList();
+    renderTrackerPanel();
+    updateTrackerBadge();
     updateBadges();
   }
 
