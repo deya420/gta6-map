@@ -122,6 +122,7 @@
   const HANGER_BADGE = '<span class="pin-hanger" title="Dressing Room"><svg viewBox="0 0 24 24"><path d="M12 8.2V6.9a2 2 0 1 0-2-2" fill="none" stroke="#000" stroke-width="2.8" stroke-linecap="round"/><path d="M12 8.2 3.2 15.4c-.9.7-.4 2.1.8 2.1h16c1.2 0 1.7-1.4.8-2.1z" fill="none" stroke="#000" stroke-width="2.8" stroke-linejoin="round"/></svg></span>';
 
   let MARKERS = [];
+  let PLACES = [];
   let HAIR_STYLES = [];
   let HAIR_COLORS = [];
   let CLOTHING_ITEMS = [];
@@ -159,6 +160,7 @@
   function saveState() {
     try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch {}
     updateBadges();
+    if (typeof SEARCH_INDEX !== 'undefined') SEARCH_INDEX = null;
   }
 
   const activeLayers = new Set(LAYERS.filter(l => l.defaultOn).map(l => l.id));
@@ -258,12 +260,16 @@
       $('coordsValue').innerHTML = 'X: ' + lastCoords.x.toFixed(1) + ' &nbsp; Y: ' + lastCoords.y.toFixed(1);
     });
 
+    PinCanvas.init();
+
     map.on('click', e => {
       if (dropPinMode) {
         openPinModal({ x: Number(e.latlng.lng.toFixed(1)), y: Number(e.latlng.lat.toFixed(1)) });
         setDropPinMode(false);
         return;
       }
+      // A tap on a pin opens that pin (handled by the canvas pin layer), not "close panel"
+      if (PinCanvas.hit(e.containerPoint)) return;
       // Tap/click on the map closes the left panel in one go (even from a store detail view)
       if (!$('sidebar').classList.contains('collapsed')) setSidebarCollapsed(true);
     });
@@ -291,6 +297,9 @@
         maxZoom: 7,
         maxNativeZoom: maxNative,
         noWrap: true,
+        updateWhenIdle: L.Browser.mobile,
+        updateWhenZooming: false,
+        keepBuffer: 3,
         errorTileUrl: 'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7'
       }
     ).addTo(map);
@@ -559,6 +568,283 @@
     if (hide) hide.checked = !!state.hideCompletedPins;
   }
 
+
+  // ===== CANVAS PIN LAYER (fast pan/zoom: pins drawn as cached sprites on one canvas) =====
+  const PIN_PAD = 14;            // sprite padding around the 36x46 pin box (badges, shadow, highlight ring)
+  const PIN_W = 36, PIN_H = 46;
+  const NEEDLE_OUTER = 'M18 45.2C16.2 40.5 2.2 28.6 2.2 17.6a15.8 15.8 0 1 1 31.6 0c0 11-14 22.9-15.8 27.6z';
+  const NEEDLE_INNER = 'M18 43.4C16.4 38.9 3.6 27.9 3.6 17.6a14.4 14.4 0 1 1 28.8 0c0 10.3-12.8 21.3-14.4 25.8z';
+  const HANGER_SVG = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8.2V6.9a2 2 0 1 0-2-2" fill="none" stroke="#000" stroke-width="2.8" stroke-linecap="round"/><path d="M12 8.2 3.2 15.4c-.9.7-.4 2.1.8 2.1h16c1.2 0 1.7-1.4.8-2.1z" fill="none" stroke="#000" stroke-width="2.8" stroke-linejoin="round"/></svg>';
+  const CHECK_SVG = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4.5 12.5 9.8 17.8 19.8 6.6" fill="none" stroke="#052e16" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.5 12.5 9.8 17.8 19.8 6.6" fill="none" stroke="#22e06a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+
+  function svgToImage(svg, color, bg) {
+    let s = svg;
+    if (!/xmlns=/.test(s)) s = s.replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" ');
+    s = s.replace(/currentColor/g, color || '#fff');
+    s = s.replace(/var\(--pin-bg,\s*([^)]+)\)/g, bg || '$1');
+    s = s.replace(/\swidth="16"\sheight="16"/, ' width="64" height="64"');
+    return new Promise(resolve => {
+      const img = new Image();
+      img.onload = () => resolve(img);
+      img.onerror = () => resolve(null);
+      img.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(s);
+    });
+  }
+
+  const PinCanvas = {
+    canvas: null, ctx: null, items: [], sprites: new Map(), images: new Map(), hover: null,
+    tip: null, raf: 0, pad: 256, origin: null, dpr: 1, ready: false, pending: 0,
+
+    init() {
+      const pane = map.createPane('pinCanvasPane');
+      pane.style.zIndex = '600';
+      pane.style.pointerEvents = 'none';
+      const c = document.createElement('canvas');
+      c.className = 'pin-canvas';
+      c.style.position = 'absolute';
+      c.style.pointerEvents = 'none';
+      pane.appendChild(c);
+      this.canvas = c;
+      this.ctx = c.getContext('2d');
+      const tip = document.createElement('div');
+      tip.className = 'leaflet-tooltip leaflet-tooltip-top gta-tip pin-canvas-tip';
+      tip.style.display = 'none';
+      map.getPane('tooltipPane').appendChild(tip);
+      this.tip = tip;
+      // During a drag the canvas rides along inside the map pane, so only redraw when the
+      // view gets near the edge of the pre-drawn padding (or when the drag ends).
+      map.on('move', () => {
+        if (!this.origin) return this.schedule();
+        const tl = map.containerPointToLayerPoint([0, 0]);
+        const dx = tl.x - this.origin.x, dy = tl.y - this.origin.y;
+        const m = this.pad * 0.5;
+        if (dx < m || dy < m || dx > this.pad * 1.5 || dy > this.pad * 1.5) this.schedule();
+      });
+      map.on('moveend zoom viewreset resize', () => this.schedule());
+      map.on('zoomstart', () => { this.hideTip(); });
+      map.on('movestart', () => { this.hideTip(); });
+      map.on('click', e => this.onClick(e));
+      map.on('mousemove', e => this.onHover(e));
+      map.on('mouseout', () => this.hideTip());
+      this.ready = true;
+    },
+
+    pinScale() {
+      const z = map.getZoom();
+      if (z <= 1) return window.innerWidth <= 820 ? 0.5 : 0.54;
+      if (z <= 2) return 0.66;
+      if (z >= 5) return 0.94;
+      if (z >= 3) return 0.88;
+      return 1;
+    },
+
+    schedule() {
+      if (this.raf) return;
+      this.raf = requestAnimationFrame(() => { this.raf = 0; this.draw(); });
+    },
+
+    imageFor(key, svg, color, bg) {
+      let e = this.images.get(key);
+      if (e) return e;
+      e = { img: null, emoji: null };
+      this.images.set(key, e);
+      if (svg.indexOf('pin-emoji') !== -1) {
+        const tmp = document.createElement('div');
+        tmp.innerHTML = svg;
+        e.emoji = tmp.textContent;
+        return e;
+      }
+      this.pending++;
+      svgToImage(svg, color, bg).then(img => { e.img = img; this.pending--; this.schedule(); });
+      return e;
+    },
+
+    sprite(it) {
+      const key = [it.bg, it.iconKey, it.fav ? 1 : 0, it.hanger ? 1 : 0, it.tracked ? 1 : 0, it.pulse ? 1 : 0].join('|');
+      const cached = this.sprites.get(key);
+      if (cached) return cached;
+      const iconEntry = this.imageFor(it.iconKey + '|' + it.bg, it.svg, '#fff', it.bg);
+      const hangerEntry = it.hanger ? this.imageFor('__hanger', HANGER_SVG) : null;
+      const checkEntry = it.tracked ? this.imageFor('__check', CHECK_SVG) : null;
+      const waiting = (!iconEntry.img && iconEntry.emoji === null) || (hangerEntry && !hangerEntry.img) || (checkEntry && !checkEntry.img);
+      const dpr = Math.max(1, Math.min(3, window.devicePixelRatio || 1));
+      const W = PIN_W + PIN_PAD * 2, H = PIN_H + PIN_PAD * 2;
+      const cv = document.createElement('canvas');
+      cv.width = Math.ceil(W * dpr); cv.height = Math.ceil(H * dpr);
+      const g = cv.getContext('2d');
+      g.scale(dpr, dpr);
+      g.translate(PIN_PAD, PIN_PAD);
+      // needle body with drop shadow
+      const outer = new Path2D(NEEDLE_OUTER);
+      g.save();
+      g.shadowColor = 'rgba(0,0,0,0.55)'; g.shadowBlur = 3; g.shadowOffsetY = 2;
+      g.fillStyle = it.bg; g.fill(outer);
+      g.restore();
+      g.lineJoin = 'round';
+      g.strokeStyle = '#0a0b12'; g.lineWidth = 1.6; g.stroke(outer);
+      g.strokeStyle = 'rgba(255,255,255,0.92)'; g.lineWidth = 1.3; g.stroke(new Path2D(NEEDLE_INNER));
+      if (it.pulse) {
+        g.save(); g.strokeStyle = '#00e5ff'; g.lineWidth = 2.5; g.globalAlpha = 0.9; g.stroke(outer); g.restore();
+      }
+      // logo (centered in the round head: head circle 27px at top 2px)
+      const ls = 19 * (it.pulse ? 1.14 : 1);
+      const cx = 18, cy = 2 + 13.5;
+      g.save();
+      if (it.tracked) { g.filter = 'grayscale(1) brightness(0.8)'; g.globalAlpha = 1; }
+      if (iconEntry.img) g.drawImage(iconEntry.img, cx - ls / 2, cy - ls / 2, ls, ls);
+      else if (iconEntry.emoji !== null) { g.font = '15px "Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillStyle = '#fff'; g.fillText(iconEntry.emoji, cx, cy); }
+      g.restore();
+      // hanger badge (top-left of head: left -5, top -4 within .gta-pin => x 4.5-5, y 2-4)
+      if (hangerEntry && hangerEntry.img) {
+        const bx = 4.5 - 5, by = 2 - 4, bs = 16;
+        g.save();
+        g.shadowColor = 'rgba(0,0,0,0.5)'; g.shadowBlur = 3; g.shadowOffsetY = 1;
+        g.beginPath(); g.arc(bx + bs / 2, by + bs / 2, bs / 2, 0, Math.PI * 2); g.fillStyle = '#fff'; g.fill();
+        g.restore();
+        g.drawImage(hangerEntry.img, bx + 2.5, by + 2.5, 11, 11);
+        g.beginPath(); g.arc(bx + bs / 2, by + bs / 2, bs / 2 - 1, 0, Math.PI * 2); g.strokeStyle = '#000'; g.lineWidth = 2; g.stroke();
+        g.beginPath(); g.arc(bx + bs / 2, by + bs / 2, bs / 2 + 0.5, 0, Math.PI * 2); g.strokeStyle = 'rgba(255,255,255,0.85)'; g.lineWidth = 1; g.stroke();
+      }
+      // favorite star (top-right)
+      if (it.fav) {
+        const sx = 31.5 - 16 + 6 + 8, sy = 2 - 4 + 8;
+        g.beginPath(); g.arc(sx, sy, 8, 0, Math.PI * 2); g.fillStyle = '#ffd166'; g.fill();
+        g.strokeStyle = '#111'; g.lineWidth = 1.5; g.stroke();
+        g.fillStyle = '#111'; g.font = '900 10px system-ui, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle';
+        g.fillText('★', sx, sy + 0.5);
+      }
+      // tracked: grey the whole pin, then big green check over the head
+      if (it.tracked) {
+        g.save();
+        g.globalCompositeOperation = 'source-atop';
+        g.fillStyle = 'rgba(128,128,128,1)';
+        // grayscale already applied to icon; desaturate body via saturation blend
+        g.globalCompositeOperation = 'saturation';
+        g.fillStyle = '#808080';
+        g.fillRect(-PIN_PAD, -PIN_PAD, W, H);
+        g.globalCompositeOperation = 'source-atop';
+        g.fillStyle = 'rgba(0,0,0,0.28)';
+        g.fillRect(-PIN_PAD, -PIN_PAD, W, H);
+        g.restore();
+        if (checkEntry && checkEntry.img) {
+          const cs = 34;
+          g.save();
+          g.shadowColor = 'rgba(0,0,0,0.85)'; g.shadowBlur = 2; g.shadowOffsetY = 1;
+          g.drawImage(checkEntry.img, 18 - cs / 2, 15.5 - cs / 2, cs, cs);
+          g.restore();
+        }
+      }
+      const sp = { canvas: cv, w: W, h: H };
+      if (!waiting) this.sprites.set(key, sp);
+      return sp;
+    },
+
+    setItems(items) {
+      this.items = items;
+      this.buildGrid();
+      this.schedule();
+    },
+
+    buildGrid() {
+      // spatial grid in layer pixels at max zoom (7) for hit-testing
+      this.grid = new Map();
+      const cell = 64;
+      for (const it of this.items) {
+        const p = map.project([it.y, it.x], 7);
+        it.px7 = p.x; it.py7 = p.y;
+        const k = Math.floor(p.x / cell) + ',' + Math.floor(p.y / cell);
+        let a = this.grid.get(k); if (!a) { a = []; this.grid.set(k, a); }
+        a.push(it);
+      }
+    },
+
+    draw() {
+      if (!this.ready) return;
+      const size = map.getSize();
+      const dpr = Math.max(1, Math.min(3, window.devicePixelRatio || 1));
+      this.dpr = dpr;
+      const W = size.x + this.pad * 2, H = size.y + this.pad * 2;
+      if (this.canvas.width !== Math.round(W * dpr) || this.canvas.height !== Math.round(H * dpr)) {
+        this.canvas.width = Math.round(W * dpr); this.canvas.height = Math.round(H * dpr);
+        this.canvas.style.width = W + 'px'; this.canvas.style.height = H + 'px';
+      }
+      const topLeft = map.containerPointToLayerPoint([-this.pad, -this.pad]);
+      L.DomUtil.setPosition(this.canvas, topLeft);
+      this.origin = topLeft;
+      const ctx = this.ctx;
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      ctx.clearRect(0, 0, W, H);
+      const s = this.pinScale();
+      const bounds = map.getBounds().pad(0.35);
+      const order = this.items;
+      // draw low priority first so highlighted / favorites / custom pins end on top
+      for (let pass = 0; pass < 2; pass++) {
+        for (const it of order) {
+          const top = it.z >= 500;
+          if ((pass === 0) === top) continue;
+          if (!bounds.contains([it.y, it.x])) continue;
+          const p = map.latLngToLayerPoint([it.y, it.x]);
+          const sp = this.sprite(it);
+          const dx = p.x - topLeft.x - (PIN_W / 2 + PIN_PAD) * s;
+          const dy = p.y - topLeft.y - (PIN_H + PIN_PAD) * s;
+          ctx.drawImage(sp.canvas, dx, dy, sp.w * s, sp.h * s);
+        }
+      }
+    },
+
+    hit(containerPoint) {
+      const s = this.pinScale();
+      const lp = map.containerPointToLayerPoint(containerPoint);
+      const zoom = map.getZoom();
+      const f = Math.pow(2, 7 - zoom);
+      let best = null, bestScore = Infinity;
+      for (const it of this.items) {
+        const p = map.latLngToLayerPoint([it.y, it.x]);
+        const dx = lp.x - p.x, dy = lp.y - p.y; // tip at p
+        if (Math.abs(dx) > 22 * s + 4 || dy > 6 || dy < -50 * s - 4) continue;
+        // inside teardrop? head circle center is ~28px above tip
+        const hx = dx, hy = dy + 28.4 * s;
+        const inHead = hx * hx + hy * hy <= (17.5 * s + 3) * (17.5 * s + 3);
+        const inBody = dy <= 0 && dy >= -46 * s && Math.abs(dx) <= (17.5 * s) * Math.max(0.15, (dy + 46 * s) / (18 * s));
+        if (!inHead && !inBody) continue;
+        const score = hx * hx + hy * hy - (it.z || 0) * 0.01;
+        if (score < bestScore) { bestScore = score; best = it; }
+      }
+      return best;
+    },
+
+    onClick(e) {
+      if (dropPinMode) return;
+      const it = this.hit(e.containerPoint);
+      if (!it) return;
+      this.lastHitAt = Date.now();
+      this.hideTip();
+      if (it.kind === 'custom') openCustomPinDetail(it.id); else openMarkerDetail(it.id);
+    },
+
+    onHover(e) {
+      if (L.Browser.mobile || (window.matchMedia && window.matchMedia('(hover: none)').matches)) return;
+      const it = this.hit(e.containerPoint);
+      if (!it) { this.hideTip(); if (this.canvas) map.getContainer().style.cursor = ''; return; }
+      map.getContainer().style.cursor = 'pointer';
+      if (this.hover !== it) {
+        this.hover = it;
+        this.tip.innerHTML = it.tip;
+        this.tip.style.display = '';
+      }
+      const tp = map.latLngToLayerPoint([it.y, it.x]);
+      const s = this.pinScale();
+      this.tip.style.position = 'absolute';
+      const w = this.tip.offsetWidth, h = this.tip.offsetHeight;
+      L.DomUtil.setPosition(this.tip, L.point(tp.x - w / 2, tp.y - 46 * s - h - 6));
+    },
+
+    hideTip() {
+      if (this.tip) this.tip.style.display = 'none';
+      this.hover = null;
+    }
+  };
+
   // ===== MARKER ICONS & RENDERING =====
   const TRACKED_CHECK = '<span class="tracked-check" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4.5 12.5 9.8 17.8 19.8 6.6" fill="none" stroke="#052e16" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M4.5 12.5 9.8 17.8 19.8 6.6" fill="none" stroke="#22e06a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>';
 
@@ -577,11 +863,9 @@
   }
 
   function renderAllMarkers() {
-    LEAFLET_MARKERS.forEach(lm => map.removeLayer(lm));
-    LEAFLET_MARKERS.clear();
-
     const favSet = new Set(state.favMarkers);
     const trackedSet = new Set(state.trackedMarkers || []);
+    const items = [];
     for (const m of MARKERS) {
       const isFav = favSet.has(m.id);
       const isHighlighted = highlightedMarkerIds.has(m.id);
@@ -589,44 +873,34 @@
       if (isTracked && state.hideCompletedPins && !isHighlighted) continue;
       const show = isHighlighted || (activeLayers.has(m.category) && (!favoritesOnly || isFav));
       if (!show) continue;
-
       const meta = layerMeta(m.category);
       const typeLabel = m.category === 'haircut' ? (m.salonType || 'Salon') : meta.label;
-      const lm = L.marker([m.y, m.x], {
-        icon: makeMarkerIcon(m.category, isFav, isHighlighted, null, null, m.hasDressingRoom === true, isTracked),
-        zIndexOffset: isHighlighted ? 900 : (isFav ? 500 : (m.category === 'haircut' ? 300 : 100))
+      let tip = '<div style="font-weight:700">' + esc(m.name) + '</div><div style="font-size:10.5px;color:#98a2bf">' + esc(typeLabel) + (m.district ? ' · ' + esc(m.district) : '') + '</div>';
+      if (m.hasDressingRoom === true) tip += '<div style="font-size:10.5px;color:#ffd166">🧥 Dressing Room</div>';
+      items.push({
+        kind: 'marker', id: m.id, x: m.x, y: m.y,
+        bg: meta.color, svg: SVG_ICONS[meta.icon] || SVG_ICONS.pin, iconKey: meta.icon,
+        fav: isFav, pulse: isHighlighted, hanger: m.hasDressingRoom === true, tracked: isTracked,
+        z: isHighlighted ? 900 : (isFav ? 500 : (m.category === 'haircut' ? 300 : 100)),
+        tip
       });
-      lm.bindTooltip(
-        '<div style="font-weight:700">' + esc(m.name) + '</div><div style="font-size:10.5px;color:#98a2bf">' + esc(typeLabel) + (m.district ? ' · ' + esc(m.district) : '') + '</div>',
-        { direction: 'top', offset: [0, -44], className: 'gta-tip' }
-      );
-      if (m.hasDressingRoom === true) lm.setTooltipContent('<div style="font-weight:700">' + esc(m.name) + '</div><div style="font-size:10.5px;color:#98a2bf">' + esc(typeLabel) + (m.district ? ' · ' + esc(m.district) : '') + '</div><div style="font-size:10.5px;color:#ffd166">🧥 Dressing Room</div>');
-      lm.on('click', () => openMarkerDetail(m.id));
-      lm.addTo(map);
-      LEAFLET_MARKERS.set(m.id, lm);
     }
-    renderCustomPinsOnMap();
+    if (activeLayers.has('custom-pins')) {
+      for (const p of state.customPins) {
+        const svg = customPinIconHtml(p.icon || 'pin');
+        items.push({
+          kind: 'custom', id: p.id, x: p.x, y: p.y,
+          bg: p.color || '#ff4f8b', svg, iconKey: 'custom:' + (p.icon || 'pin'),
+          fav: false, pulse: false, hanger: false, tracked: false, z: 700,
+          tip: '<div style="font-weight:700">' + esc(p.name) + '</div><div style="font-size:10.5px;color:#ffd166">Custom Pin · X: ' + p.x + ', Y: ' + p.y + '</div>'
+        });
+      }
+    }
+    items.sort((a, b) => (a.z - b.z) || (b.y - a.y));
+    PinCanvas.setItems(items);
   }
 
-  function renderCustomPinsOnMap() {
-    CUSTOM_LEAFLET_MARKERS.forEach(lm => map.removeLayer(lm));
-    CUSTOM_LEAFLET_MARKERS.clear();
-    if (!activeLayers.has('custom-pins')) return;
-
-    for (const p of state.customPins) {
-      const lm = L.marker([p.y, p.x], {
-        icon: makeMarkerIcon('custom-pins', false, false, p.color || '#ff4f8b', p.icon || 'pin'),
-        zIndexOffset: 700
-      });
-      lm.bindTooltip(
-        '<div style="font-weight:700">' + esc(p.name) + '</div><div style="font-size:10.5px;color:#ffd166">Custom Pin · X: ' + p.x + ', Y: ' + p.y + '</div>',
-        { direction: 'top', offset: [0, -44], className: 'gta-tip' }
-      );
-      lm.on('click', () => openCustomPinDetail(p.id));
-      lm.addTo(map);
-      CUSTOM_LEAFLET_MARKERS.set(p.id, lm);
-    }
-  }
+  function renderCustomPinsOnMap() { renderAllMarkers(); }
 
   function flyToMarker(x, y, zoom = 5) {
     map.flyTo([y, x], Math.max(map.getZoom(), zoom), { duration: 0.55 });
@@ -656,7 +930,49 @@
   function setSidebarCollapsed(collapsed) {
     $('sidebar').classList.toggle('collapsed', collapsed);
     $('expandSidebarBtn').classList.toggle('visible', collapsed);
+    document.body.classList.toggle('sidebar-collapsed', collapsed);
     setTimeout(() => map && map.invalidateSize(), 300);
+  }
+
+  // ===== STEPS (numbered walkthrough derived from verified source text) =====
+  const STEPS_CATS = ['story-location', 'strangers-freaks', 'easter-egg', 'random-event'];
+  function splitSentences(text) {
+    const t = String(text || '').replace(/\s+/g, ' ').trim();
+    if (!t) return [];
+    return t.split(/(?<=[.!?])\s+(?=[A-Z0-9"'“(])|;\s+(?=[A-Z])/).map(s => s.trim()).filter(Boolean);
+  }
+  function buildSteps(m) {
+    if (Array.isArray(m.steps) && m.steps.length) return m.steps;
+    const where = (m.district || 'Leonida') + (m.county ? ', ' + m.county + ' County' : '');
+    let src = '';
+    if (m.category === 'story-location') src = m.storyNote || m.description || '';
+    else src = m.trigger || m.description || '';
+    src = String(src).replace(/;\s*(Unlocked|Missable):[^;]*/gi, '').trim();
+    let steps = splitSentences(src);
+    // drop pure source-credit / meta sentences
+    steps = steps.filter(s => !/^(GTABase|Source|Members? report that it is not)/i.test(s) || s.length > 60);
+    if (steps.length <= 1) {
+      const only = steps[0] || '';
+      const go = 'Head to ' + m.name.replace(/^Easter Egg:\s*/i, '') + ' in ' + where + ' (X: ' + m.x + ', Y: ' + m.y + ').';
+      steps = only ? [go, only] : [go];
+    }
+    if (steps.length > 8) {
+      // merge overflow into the last step so the list stays scannable
+      steps = steps.slice(0, 7).concat([steps.slice(7).join(' ')]);
+    }
+    return steps;
+  }
+  function buildStepsSection(m) {
+    if (!STEPS_CATS.includes(m.category)) return '';
+    const steps = buildSteps(m);
+    if (!steps.length) return '';
+    const meta = layerMeta(m.category);
+    return (
+      '<div class="steps-card" style="border-color:' + meta.color + '66">' +
+        '<div class="steps-head"><span>📋 STEPS</span><span class="steps-count">' + steps.length + ' step' + (steps.length === 1 ? '' : 's') + '</span></div>' +
+        '<ol class="steps-list">' + steps.map(s => '<li>' + esc(s) + '</li>').join('') + '</ol>' +
+      '</div>'
+    );
   }
 
   // ===== LEFT PANEL DETAIL VIEW =====
@@ -687,6 +1003,7 @@
     else if (m.collectible) extraHtml = buildCollectibleDrawerSection(m);
     if (m.category === 'style-magazine' || m.category === 'clothing-unlock' || UNLOCKS_BY_MARKER.has(m.id)) extraHtml += buildUnlockMarkerDrawerSection(m);
     if (m.eggLinks || m.cardLinks || m.extraPhotos) extraHtml += buildEggCardLinksSection(m);
+    extraHtml += buildStepsSection(m);
 
     $('drawerContent').innerHTML =
       '<div class="drawer-hero">' +
@@ -1708,66 +2025,186 @@
     });
   }
 
-  // ===== GLOBAL SEARCH =====
-  function wireGlobalSearch() {
-    const inp = $('globalSearch');
-    const clearBtn = $('globalSearchClear');
-    const drop = $('globalSearchResults');
-
-    inp.oninput = () => {
-      const q = inp.value.trim().toLowerCase();
-      clearBtn.classList.toggle('hidden', !q);
-      if (!q) { drop.classList.add('hidden'); return; }
-
-      const hits = MARKERS.filter(m =>
-        m.name.toLowerCase().includes(q) ||
-        (m.district || '').toLowerCase().includes(q) ||
-        (m.county || '').toLowerCase().includes(q) ||
-        (m.brand || '').toLowerCase().includes(q) ||
-        (m.robberyType || '').toLowerCase().includes(q) ||
-        (m.storyType || '').toLowerCase().includes(q) ||
-        (m.storyChapter || '').toLowerCase().includes(q) ||
-        (m.storyNote || '').toLowerCase().includes(q) ||
-        (m.chapter || '').toLowerCase().includes(q) ||
-        (m.unlockChapter || '').toLowerCase().includes(q) ||
-        (m.exclusiveWeapons || []).join(' ').toLowerCase().includes(q) ||
-        (m.gang || '').toLowerCase().includes(q) ||
-        (m.valuables || []).join(' ').toLowerCase().includes(q) ||
-        (m.safeCodes || []).join(' ').toLowerCase().includes(q) ||
-        (m.description || '').toLowerCase().includes(q) ||
-        (m.character || '').toLowerCase().includes(q) ||
-        (m.timeOfDay || '').toLowerCase().includes(q) ||
-        (m.trigger || '').toLowerCase().includes(q) ||
-        (m.reward || '').toLowerCase().includes(q) ||
-        (m.mission || '').toLowerCase().includes(q) ||
-        (m.intelType || '').toLowerCase().includes(q) ||
-        (m.cardSet || '').toLowerCase().includes(q) ||
-        (m.collLabel || '').toLowerCase().includes(q)
-      ).sort((a, b) => {
-        const r = m => m.name.toLowerCase().startsWith(q) ? 0 : (m.name.toLowerCase().includes(q) ? 1 : 2);
-        return r(a) - r(b);
-      }).slice(0, 12);
-
-      drop.innerHTML = hits.length ? hits.map(m => {
-        const meta = layerMeta(m.category);
-        return (
-          '<div class="search-hit" data-hit="' + m.id + '">' +
-            '<div><div class="search-hit-name">' + esc(m.name) + '</div><div class="search-hit-meta">' + esc(m.salonType || (m.chapter ? m.chapter + ' Safehouse' : '') || (m.gang ? m.gang : '') || m.robberyType || m.storyType || (m.stockTier ? m.stockTier + ' Guns' : '') || m.venueType || meta.label) + (m.district ? ' · ' + esc(m.district) : '') + '</div></div>' +
-            '<span style="font-family:monospace;font-size:10.5px;color:var(--cyan)">' + m.x + ', ' + m.y + '</span>' +
-          '</div>'
-        );
-      }).join('') : '<div class="search-hit"><span class="search-hit-meta">No locations found</span></div>';
+  // ===== GLOBAL SEARCH (sidebar + on-map search bar) =====
+  const SEARCH_PLACE_COLOR = '#f3d9a4';
+  function searchCategoryLabel(cat) {
+    if (cat === '__place') return 'Town / County';
+    if (cat === '__custom') return 'Custom Pin';
+    return layerMeta(cat).label;
+  }
+  function searchIconHtml(meta) {
+    const key = meta && meta.icon;
+    const svg = key && SVG_ICONS[key];
+    return svg ? svg.replace(/currentColor/g, '#fff') : '📍';
+  }
+  function buildSearchIndex() {
+    const idx = [];
+    for (const m of MARKERS) {
+      const meta = layerMeta(m.category);
+      const name = String(m.name || '');
+      const catText = [meta.label, m.intelType, m.mission, m.storyType, m.robberyType, m.venueType, m.salonType, m.collLabel, m.cardSet, m.gang,
+        m.category === 'easter-egg' ? 'easter egg easter eggs' : '', m.category === 'collectible' ? 'collectible collectibles' : '', m.category === 'story-location' ? 'story mission' : ''].filter(Boolean).join(' ');
+      const region = [m.district, m.county ? m.county + ' County' : ''].filter(Boolean).join(' ');
+      const reward = String(m.reward || '');
+      const body = [m.description, m.trigger, m.storyNote, m.character, m.timeOfDay, m.brand, m.stockTier, m.chapter, m.storyChapter, m.unlockChapter,
+        (m.exclusiveWeapons || []).join(' '), (m.valuables || []).join(' '), (m.safeCodes || []).join(' '), Array.isArray(m.steps) ? m.steps.join(' ') : ''].filter(Boolean).join(' ');
+      idx.push({ kind: 'marker', id: m.id, x: m.x, y: m.y, name, n: name.toLowerCase(), cat: m.category, catText: catText.toLowerCase(),
+        region, r: region.toLowerCase(), reward, rw: reward.toLowerCase(), b: body.toLowerCase(),
+        type: m.salonType || (m.chapter ? m.chapter + ' Safehouse' : '') || m.gang || m.robberyType || m.storyType || (m.stockTier ? m.stockTier + ' Guns' : '') || m.venueType || '' });
+    }
+    for (const p of PLACES) {
+      const name = String(p.name || '');
+      const isCounty = p.kind === 'county' || /county/i.test(name);
+      const region = isCounty ? 'County' : (p.county ? p.county + ' County' : 'Town');
+      idx.push({ kind: 'place', id: 'place:' + name, x: p.x, y: p.y, name, n: name.toLowerCase(), cat: '__place', catText: (isCounty ? 'county ' : 'town ') + 'town county city place',
+        region, r: region.toLowerCase(), reward: '', rw: '', b: '', type: '' });
+    }
+    for (const p of (state.customPins || [])) {
+      idx.push({ kind: 'custom', id: p.id, x: p.x, y: p.y, name: String(p.name || 'Custom Pin'), n: String(p.name || '').toLowerCase(), cat: '__custom', catText: 'custom pin my pins',
+        region: 'X: ' + p.x + ', Y: ' + p.y, r: '', reward: '', rw: '', b: String(p.notes || '').toLowerCase(), type: '' });
+    }
+    return idx;
+  }
+  let SEARCH_INDEX = null;
+  function normQ(s) { return String(s || '').toLowerCase().replace(/\s+/g, ' ').trim(); }
+  function runGlobalSearch(query, limit) {
+    if (!SEARCH_INDEX) SEARCH_INDEX = buildSearchIndex();
+    const q = normQ(query);
+    if (!q) return [];
+    const tokens = q.split(' ');
+    const re = new RegExp('\\b' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'));
+    const out = [];
+    for (const it of SEARCH_INDEX) {
+      let score = 0;
+      if (it.n === q) score = 1000;
+      else if (it.n.startsWith(q)) score = 800;
+      else if (re.test(it.n)) score = 700;
+      else if (it.n.includes(q)) score = 600;
+      else if (it.catText.includes(q)) score = it.cat === 'easter-egg' && /easter/.test(q) ? 520 : 380;
+      else if (it.r.includes(q)) score = 300;
+      else if (it.rw.includes(q)) score = 260;
+      else if (it.b.includes(q)) score = 180;
+      else if (tokens.length > 1) {
+        const all = it.n + ' ' + it.catText + ' ' + it.r + ' ' + it.rw + ' ' + it.b;
+        if (tokens.every(t => all.includes(t))) score = it.n.includes(tokens[0]) ? 420 : 150;
+      }
+      if (!score) continue;
+      // query names a category (e.g. "gun store", "easter eggs"): that category's items come first
+      if (q.length >= 3 && it.kind === 'marker') {
+        const lbl = layerMeta(it.cat).label.toLowerCase();
+        const sing = s => s.replace(/s\b/g, '');
+        if (sing(lbl).includes(sing(q))) score = Math.max(score, 760);
+      }
+      if (it.kind === 'place') score += 40;
+      if (it.kind === 'custom') score += 20;
+      score -= Math.min(30, it.n.length / 4);
+      out.push({ it, score });
+    }
+    out.sort((a, b) => b.score - a.score || a.it.name.localeCompare(b.it.name));
+    return out.slice(0, limit || 20).map(o => o.it);
+  }
+  function searchHitHtml(it) {
+    const isPlace = it.kind === 'place', isCustom = it.kind === 'custom';
+    const meta = isPlace || isCustom ? null : layerMeta(it.cat);
+    const cp = isCustom ? (state.customPins.find(p => p.id === it.id) || {}) : null;
+    const color = isPlace ? SEARCH_PLACE_COLOR : (isCustom ? (cp.color || '#ff4f8b') : meta.color);
+    const icon = isPlace ? '<span class="gsearch-emoji">📍</span>' : (isCustom ? customPinIconHtml(cp.icon || 'pin') : searchIconHtml(meta));
+    const snippet = [];
+    if (it.region) snippet.push(it.region);
+    if (it.reward) snippet.push('🎁 ' + it.reward);
+    else if (it.type && !snippet.includes(it.type)) snippet.push(it.type);
+    return (
+      '<div class="search-hit gsearch-hit" role="option" data-skind="' + it.kind + '" data-hit="' + esc(it.id) + '">' +
+        '<span class="gsearch-ico" style="background:' + color + '">' + icon + '</span>' +
+        '<span class="gsearch-text">' +
+          '<span class="search-hit-name">' + esc(it.name) + '</span>' +
+          '<span class="search-hit-meta">' + esc(snippet.join(' · ')) + '</span>' +
+        '</span>' +
+        '<span class="gsearch-badge" style="border-color:' + color + '99;color:' + color + '">' + esc(searchCategoryLabel(it.cat)) + '</span>' +
+      '</div>'
+    );
+  }
+  function searchResultsHtml(query, limit) {
+    const lim = limit || 25;
+    const hits = runGlobalSearch(query, lim);
+    if (!hits.length) return '<div class="search-hit gsearch-empty"><span class="search-hit-meta">No results for “' + esc(query.trim()) + '”. Try a name, category (e.g. Easter Egg), reward, town or county.</span></div>';
+    return '<div class="gsearch-count">' + hits.length + (hits.length >= lim ? '+' : '') + ' result' + (hits.length === 1 ? '' : 's') + '</div>' + hits.map(searchHitHtml).join('');
+  }
+  function goToSearchHit(kind, id) {
+    if (kind === 'custom') { openCustomPinDetail(id); renderAllMarkers(); return; }
+    if (kind === 'place') {
+      const p = PLACES.find(x => 'place:' + x.name === id);
+      if (!p) return;
+      map.flyTo(L.latLng(p.y, p.x), p.kind === 'county' ? 2 : Math.max(map.getZoom(), 4), { duration: 0.9 });
+      showToast('📍 ' + p.name);
+      return;
+    }
+    openMarkerDetail(id); // turns the layer on if hidden, flies to the pin, opens the detail panel
+    renderAllMarkers();
+  }
+  function wireSearchBox(inp, clearBtn, drop, onPick) {
+    let t = null;
+    const render = () => {
+      const q = inp.value;
+      if (clearBtn) clearBtn.classList.toggle('hidden', !q.trim());
+      if (!q.trim()) { drop.classList.add('hidden'); drop.innerHTML = ''; return; }
+      drop.innerHTML = searchResultsHtml(q, 25);
       drop.classList.remove('hidden');
-
-      drop.querySelectorAll('[data-hit]').forEach(el => {
-        el.onclick = () => { drop.classList.add('hidden'); openMarkerDetail(el.dataset.hit); };
-      });
+      drop.scrollTop = 0;
     };
-
-    clearBtn.onclick = () => { inp.value = ''; clearBtn.classList.add('hidden'); drop.classList.add('hidden'); };
-    document.addEventListener('click', e => {
-      if (!e.target.closest('.global-search-wrap') && !e.target.closest('#globalSearchResults')) drop.classList.add('hidden');
+    inp.addEventListener('input', () => { clearTimeout(t); t = setTimeout(render, 30); });
+    inp.addEventListener('focus', () => { if (inp.value.trim()) render(); });
+    inp.addEventListener('keydown', e => {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        const first = drop.querySelector('.gsearch-hit');
+        if (first) first.click();
+      } else if (e.key === 'Escape') {
+        drop.classList.add('hidden');
+        if (onPick) onPick(true);
+      }
     });
+    drop.addEventListener('click', e => {
+      const hit = e.target.closest('.gsearch-hit');
+      if (!hit) return;
+      drop.classList.add('hidden');
+      inp.blur();
+      goToSearchHit(hit.dataset.skind, hit.dataset.hit);
+      if (onPick) onPick(false);
+    });
+    if (clearBtn) clearBtn.addEventListener('click', () => { inp.value = ''; clearBtn.classList.add('hidden'); drop.classList.add('hidden'); inp.focus(); });
+  }
+  function wireGlobalSearch() {
+    SEARCH_INDEX = null;
+    wireSearchBox($('globalSearch'), $('globalSearchClear'), $('globalSearchResults'), null);
+    document.addEventListener('click', e => {
+      if (!e.target.closest('.global-search-wrap') && !e.target.closest('#globalSearchResults')) $('globalSearchResults').classList.add('hidden');
+    });
+    const bar = $('mapSearch'), btn = $('mapSearchBtn'), inp = $('mapSearchInput'), drop = $('mapSearchResults'), closeBtn = $('mapSearchClose');
+    if (!bar || !btn) return;
+    const openMapSearch = () => {
+      bar.classList.add('open');
+      btn.classList.add('active');
+      btn.setAttribute('aria-expanded', 'true');
+      setTimeout(() => inp.focus(), 30);
+    };
+    const closeMapSearch = () => {
+      bar.classList.remove('open');
+      btn.classList.remove('active');
+      btn.setAttribute('aria-expanded', 'false');
+      drop.classList.add('hidden');
+      inp.value = '';
+    };
+    btn.addEventListener('click', e => { e.stopPropagation(); if (bar.classList.contains('open')) closeMapSearch(); else openMapSearch(); });
+    closeBtn.addEventListener('click', closeMapSearch);
+    wireSearchBox(inp, null, drop, isEsc => {
+      if (isEsc) closeMapSearch();
+      else { bar.classList.remove('open'); btn.classList.remove('active'); btn.setAttribute('aria-expanded', 'false'); inp.value = ''; }
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === '/' && !/input|textarea|select/i.test((document.activeElement || {}).tagName || '')) { e.preventDefault(); openMapSearch(); }
+    });
+    [bar, btn].forEach(el => { L.DomEvent.disableClickPropagation(el); L.DomEvent.disableScrollPropagation(el); });
   }
 
   function updateBadges() {
@@ -2393,6 +2830,7 @@
 
     renderLayerList();
     renderAllMarkers();
+    PLACES = places || [];
     renderPlaceLabels(places);
     renderHairPanel();
     renderClothingCatalog();

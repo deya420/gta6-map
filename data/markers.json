@@ -8335,12 +8335,13 @@
   "district": "Grassrivers",
   "county": "Mariana",
   "reward": "Safe code 0072 for items; pin 0212 leads to an MP5 and $10k",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "Secret / Easter Egg",
+  "origCategory": "easter-egg"
  },
  {
   "id": "hidden-package-022",
-  "name": "Easter Egg: QR Code (NoFlushers)",
-  "category": "easter-egg",
+  "name": "QR Code (NoFlushers)",
+  "category": "random-event",
   "x": -965,
   "y": -4022,
   "description": "A QR code on a \"Stop! Don't flush\" poster. It leads to a seized FIB page on Rockstar's website.",
@@ -8348,12 +8349,13 @@
   "imageFull": "images/stores/hidden-package-022.webp",
   "district": "Hamlet",
   "county": "Mariana",
-  "intelType": "QR Code / NoFlushers"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "waink-curiosity-038",
   "name": "NoFlushers QR Code",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2519,
   "y": -4601,
   "description": "A #NoFlushers QR code on the restroom wall. Members report that scanning it does not start a mission.",
@@ -8361,12 +8363,13 @@
   "imageFull": "images/stores/waink-curiosity-038.webp",
   "district": "Hamlet",
   "county": "Mariana",
-  "intelType": "QR Code / NoFlushers"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "waink-curiosity-039",
   "name": "Dolores the Snake",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2356.5,
   "y": -5520.2,
   "description": "Under the stairs: Dolores the snake with her eggs.",
@@ -8375,13 +8378,14 @@
   "district": "Key Lento",
   "county": "Mariana",
   "unlock": "After Chapter 1",
-  "intelType": "Secret / Easter Egg",
-  "unlockChapter": "After Chapter 1"
+  "intelType": "NPC Interaction / Random Event",
+  "unlockChapter": "After Chapter 1",
+  "origCategory": "easter-egg"
  },
  {
   "id": "hidden-package-072",
-  "name": "Easter Egg: Evidence of a Murder",
-  "category": "easter-egg",
+  "name": "Evidence of a Murder",
+  "category": "random-event",
   "x": -2199,
   "y": -5462,
   "description": "Behind Mandy's house: a plastic drum big enough to fit a person, next to a body-sized patch of dug-up dirt.",
@@ -8389,12 +8393,13 @@
   "imageFull": "images/stores/hidden-package-072.webp",
   "district": "Key Lento",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "waink-curiosity-040",
   "name": "#NoFlushers QR Code",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2022,
   "y": 3911,
   "description": "In the bathroom of The Thirsty Wolf. Scan the QR code with WAiNK.",
@@ -8402,12 +8407,13 @@
   "imageFull": "images/stores/waink-curiosity-040.webp",
   "district": "Lake Leonida",
   "county": "Leonard",
-  "intelType": "QR Code / NoFlushers"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "hidden-package-076",
-  "name": "Easter Egg: Bird Nest on the Mast",
-  "category": "easter-egg",
+  "name": "Bird Nest on the Mast",
+  "category": "random-event",
   "x": -2550,
   "y": -2338,
   "description": "Climb the mast all the way up to find a nest with an egg. Nothing to keep: you can only throw it. Throwing it from the top triggers a cutscene: the egg lands on a passing car.",
@@ -8416,12 +8422,13 @@
   "district": "Southside",
   "county": "Mariana",
   "reward": "Nothing to keep: throwing the egg from the top triggers a cutscene where it lands on a passing car",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "waink-curiosity-041",
   "name": "QR Code (Stop! Don't Flush)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -4478,
   "y": 2559,
   "description": "Inside the men's restroom. Scan it with WAiNK.",
@@ -8429,7 +8436,8 @@
   "imageFull": "",
   "district": "Emerald Springs",
   "county": "Kelly",
-  "intelType": "QR Code / NoFlushers"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "hidden-package-091",
@@ -8443,12 +8451,13 @@
   "district": "Capri",
   "county": "Kelly",
   "reward": "Exploding whale scatters cocaine bricks, a gun and a wheelchair, and drops a meteorite fragment",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "Secret / Easter Egg",
+  "origCategory": "easter-egg"
  },
  {
   "id": "hidden-package-093",
-  "name": "Easter Egg: Sex Dungeon",
-  "category": "easter-egg",
+  "name": "Sex Dungeon",
+  "category": "random-event",
   "x": -2239.2,
   "y": -5395.2,
   "description": "In the garage of the house: a hidden sex room.",
@@ -8456,12 +8465,13 @@
   "imageFull": "images/stores/hidden-package-093.webp",
   "district": "Key Lento",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "hidden-package-105",
-  "name": "Easter Egg: Porn Studio Basement",
-  "category": "easter-egg",
+  "name": "Porn Studio Basement",
+  "category": "random-event",
   "x": -3768,
   "y": 4214,
   "description": "In the basement at the side of the house: go down and check it out. The other small shed has the materials for a porn shoot.",
@@ -8469,7 +8479,8 @@
   "imageFull": "images/stores/hidden-package-105.webp",
   "district": "Ambrosia",
   "county": "Kelly",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "hidden-package-107",
@@ -8482,12 +8493,14 @@
   "imageFull": "images/stores/hidden-package-107.webp",
   "district": "Emerald Springs",
   "county": "Kelly",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "Secret / Easter Egg",
+  "origCategory": "easter-egg",
+  "reward": "Drugs on the porch"
  },
  {
   "id": "hidden-package-123",
-  "name": "Easter Egg: GTA San Andreas Definitive Edition House",
-  "category": "easter-egg",
+  "name": "GTA San Andreas Definitive Edition House",
+  "category": "random-event",
   "x": -1505,
   "y": 2976,
   "description": "This house was found in 2021 in GTA San Andreas: The Definitive Edition and was thought to tease a GTA 6 location.",
@@ -8495,12 +8508,13 @@
   "imageFull": "images/stores/hidden-package-123.webp",
   "district": "Belville",
   "county": "Leonard",
-  "intelType": "Game / Movie Reference"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "waink-curiosity-043",
   "name": "#NoFlushers QR Code",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -4085,
   "y": -3023,
   "description": "Scan the barcode hanging up in the building.",
@@ -8508,12 +8522,13 @@
   "imageFull": "images/stores/waink-curiosity-043.webp",
   "district": "Grassrivers",
   "county": "Mariana",
-  "intelType": "QR Code / NoFlushers"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "waink-curiosity-044",
   "name": "#NoFlushers QR Code",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -5383,
   "y": 258,
   "description": "In the women's bathroom: a QR code to scan with WAiNK.",
@@ -8521,7 +8536,8 @@
   "imageFull": "images/stores/waink-curiosity-044.webp",
   "district": "Capri",
   "county": "Kelly",
-  "intelType": "QR Code / NoFlushers"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "hidden-package-128",
@@ -8535,7 +8551,8 @@
   "district": "Grassrivers",
   "county": "Mariana",
   "reward": "A member looted $18,000 here",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "Secret / Easter Egg",
+  "origCategory": "easter-egg"
  },
  {
   "id": "hidden-package-129",
@@ -8549,12 +8566,13 @@
   "district": "Capri",
   "county": "Mariana",
   "reward": "A quick drink fills health, stamina and the third bar to their temporary max",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "Secret / Easter Egg",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-001",
-  "name": "Easter Egg: \"He Must Be Found\"",
-  "category": "easter-egg",
+  "name": "\"He Must Be Found\"",
+  "category": "random-event",
   "x": -3441,
   "y": -4367,
   "description": "Writing on a cabin wall, possibly about the Skunk Ape. Several weapons can be found in the area.",
@@ -8562,12 +8580,13 @@
   "imageFull": "images/stores/easter-egg-001.webp",
   "district": "Grassrivers",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "waink-curiosity-045",
   "name": "QR Code: Stop! Don't Flush",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -6132,
   "y": 5274,
   "description": "Scan it with WAiNK.",
@@ -8575,12 +8594,13 @@
   "imageFull": "images/stores/waink-curiosity-045.webp",
   "district": "Port Gellhorn",
   "county": "Kelly",
-  "intelType": "QR Code / NoFlushers"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-002",
-  "name": "Easter Egg: Fisherwoman Swallowed by a Python",
-  "category": "easter-egg",
+  "name": "Fisherwoman Swallowed by a Python",
+  "category": "random-event",
   "x": -4043,
   "y": -3774,
   "description": "A giant python half-swallows a fisherwoman; her phone on the ground shows her last video.",
@@ -8588,12 +8608,13 @@
   "imageFull": "images/stores/easter-egg-002.webp",
   "district": "Grassrivers",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-003",
-  "name": "Easter Egg: Dexter's Apartment",
-  "category": "easter-egg",
+  "name": "Dexter's Apartment",
+  "category": "random-event",
   "x": 1431,
   "y": 2203,
   "description": "The apartment from the Dexter series, with items referencing the show.",
@@ -8601,12 +8622,13 @@
   "imageFull": "",
   "district": "Washington Beach",
   "county": "Vice-Dale",
-  "intelType": "Game / Movie Reference"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-004",
-  "name": "Easter Egg: Skunk Ape Attack Video",
-  "category": "easter-egg",
+  "name": "Skunk Ape Attack Video",
+  "category": "random-event",
   "x": -3570,
   "y": -4084.4,
   "description": "Two victims lie dead in a swamp cabin; a phone on the ground shows the video of the Skunk Ape attack.",
@@ -8614,12 +8636,13 @@
   "imageFull": "images/stores/easter-egg-004.webp",
   "district": "Grassrivers",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-005",
-  "name": "Easter Egg: Satan",
-  "category": "easter-egg",
+  "name": "Satan",
+  "category": "strangers-freaks",
   "x": -6337,
   "y": 4373,
   "description": "At midnight, drink with the bikers; a van arrives, watch the campfire, step into the portal and kill Satan.",
@@ -8629,12 +8652,14 @@
   "county": "Kelly",
   "timeOfDay": "Midnight",
   "trigger": "At midnight, drink with the bikers; a van arrives, watch the campfire, step into the portal and kill Satan. (Same spot as the Defeat Satan side mission.)",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "Strangers & Freaks",
+  "origCategory": "easter-egg",
+  "mission": "Secret quest / side mission step"
  },
  {
   "id": "easter-egg-006",
   "name": "Abandoned Factory Secret",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -6604,
   "y": 508,
   "description": "An abandoned factory with a paranormal secret.",
@@ -8642,12 +8667,13 @@
   "imageFull": "images/stores/easter-egg-006.webp",
   "district": "Capri",
   "county": "Kelly",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-007",
-  "name": "Easter Egg: Killer Whale",
-  "category": "easter-egg",
+  "name": "Killer Whale",
+  "category": "random-event",
   "x": 84,
   "y": -1621,
   "description": "",
@@ -8655,7 +8681,8 @@
   "imageFull": "images/stores/easter-egg-007.webp",
   "district": "Tequesta",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-008",
@@ -8697,12 +8724,13 @@
     "thumb": "images/stores/card-americas-next-top-hooker-011-thumb.webp",
     "caption": "The Chastity card at its other spot (red dumpster, Salton)"
    }
-  ]
+  ],
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-009",
-  "name": "Easter Egg: SOS Phone Video",
-  "category": "easter-egg",
+  "name": "SOS Phone Video",
+  "category": "random-event",
   "x": -7266,
   "y": -3928,
   "description": "",
@@ -8710,7 +8738,8 @@
   "imageFull": "images/stores/easter-egg-009.webp",
   "district": "Watson Bay",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-010",
@@ -8724,12 +8753,13 @@
   "district": "Downtown",
   "county": "Vice-Dale",
   "reward": "Safe in the basement (a member found code 955214; the paper with the code is on the roof)",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "Secret / Easter Egg",
+  "origCategory": "easter-egg"
  },
  {
   "id": "waink-curiosity-048",
   "name": "#NoFlushers Poster (church)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -6319.7,
   "y": 4085,
   "description": "On the church bulletin board outside: a WAiNK code to scan; the No Flushers text you.",
@@ -8737,12 +8767,13 @@
   "imageFull": "images/stores/waink-curiosity-048.webp",
   "district": "Port Gellhorn",
   "county": "Kelly",
-  "intelType": "QR Code / NoFlushers"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-011",
-  "name": "Easter Egg: Moreau Watchtower",
-  "category": "easter-egg",
+  "name": "Moreau Watchtower",
+  "category": "random-event",
   "x": -3794,
   "y": 7781,
   "description": "Part of the fire watchtowers mystery: the radio plays creepy audio at night.",
@@ -8752,12 +8783,13 @@
   "county": "Lummox",
   "timeOfDay": "Night",
   "trigger": "Part of the fire watchtowers mystery: the radio plays creepy audio at night.",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-012",
-  "name": "Easter Egg: Mineshaft Carcasses",
-  "category": "easter-egg",
+  "name": "Mineshaft Carcasses",
+  "category": "random-event",
   "x": -3966,
   "y": 7855,
   "description": "Enter the mineshaft where you meet the San Fierro tourist: at the end of the tunnel, by a broken ladder, there are piles of carcasses and fruit drenched in blood.",
@@ -8765,12 +8797,13 @@
   "imageFull": "images/stores/easter-egg-012.webp",
   "district": "Bonanza",
   "county": "Lummox",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-013",
-  "name": "Easter Egg: QR Code (real website)",
-  "category": "easter-egg",
+  "name": "QR Code (real website)",
+  "category": "random-event",
   "x": 389,
   "y": 408,
   "description": "A QR code that opens a real website.",
@@ -8778,12 +8811,13 @@
   "imageFull": "images/stores/easter-egg-013.webp",
   "district": "Vice City",
   "county": "Vice-Dale",
-  "intelType": "QR Code / NoFlushers"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "waink-curiosity-059",
   "name": "Manhole Tags: HQ",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": 1342,
   "y": 508,
   "description": "The end of the NoFlusher tags trail: enter the PIN 8554013 (on the back of the note next to the keypad), photograph the address on the computer and examine everything.",
@@ -8791,12 +8825,13 @@
   "imageFull": "images/stores/waink-curiosity-059.webp",
   "district": "Vice Beach",
   "county": "Vice-Dale",
-  "intelType": "QR Code / NoFlushers"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-016",
   "name": "Dexter's Garage",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2771,
   "y": -6503,
   "description": "A serial killer's kill room in a garage, a nod to Dexter: plastic wrap, knives, hammers, a chainsaw.",
@@ -8804,12 +8839,13 @@
   "imageFull": "images/stores/easter-egg-016.webp",
   "district": "Key Lento",
   "county": "Mariana",
-  "intelType": "Game / Movie Reference"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-018",
   "name": "Flamingo Garage Lounge",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -1998,
   "y": -5532,
   "description": "Break into the garage: a chill hangout with lawn flamingos hanging from the ceiling.",
@@ -8817,7 +8853,8 @@
   "imageFull": "images/stores/easter-egg-018.webp",
   "district": "Key Lento",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-019",
@@ -8831,12 +8868,13 @@
   "district": "Hamlet",
   "county": "Mariana",
   "reward": "Members report a boost to all three stats",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "Secret / Easter Egg",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-020",
   "name": "Gary's Not the Only One",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2235,
   "y": -5560,
   "description": "Another adult-sized alligator wearing a hat, hidden in the locked shed. Come during the Sale Yard random event and open the garage door. If the yard sale isn't on, the garage door stays closed: come back later.",
@@ -8846,13 +8884,14 @@
   "county": "Mariana",
   "unlock": "After the mission Hey Arnold!",
   "trigger": "Come during the Sale Yard random event and open the garage door. If the yard sale isn't on, the garage door stays closed: come back later.",
-  "intelType": "Secret / Easter Egg",
-  "unlockChapter": "After the mission Hey Arnold!"
+  "intelType": "NPC Interaction / Random Event",
+  "unlockChapter": "After the mission Hey Arnold!",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-025",
   "name": "Brian and Lori's House",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -1937,
   "y": -5351,
   "description": "Brian and Lori's Key Lento home, as seen at the end of Hey Arnold.",
@@ -8860,12 +8899,13 @@
   "imageFull": "images/stores/easter-egg-025.webp",
   "district": "Key Lento",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-026",
   "name": "Domestobot",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -1733,
   "y": 339,
   "description": "Open the door that can be seen from under the highway.",
@@ -8873,12 +8913,13 @@
   "imageFull": "images/stores/easter-egg-026.webp",
   "district": "Balsero",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-027",
   "name": "Bird Cult Ritual",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -8055,
   "y": -6790,
   "description": "A demonic star bird in the middle of the room, part of the bird obsession in this area. Outside, left of the door, there is writing on the wall.",
@@ -8886,12 +8927,13 @@
   "imageFull": "images/stores/easter-egg-027.webp",
   "district": "Goose Key",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-028",
   "name": "Bird Cult Clue",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -8034,
   "y": -6738,
   "description": "\"Don't trust the birds\" written on the wall inside the room, linked to the Bird Cult Ritual in the building across.",
@@ -8899,12 +8941,13 @@
   "imageFull": "images/stores/easter-egg-028.webp",
   "district": "Goose Key",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-029",
   "name": "Teens' Party Aftermath",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -1870.6,
   "y": -5348.8,
   "description": "The aftermath of a party thrown by teens whose parents said no party, and a dog.",
@@ -8912,12 +8955,13 @@
   "imageFull": "images/stores/easter-egg-029.webp",
   "district": "Key Lento",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-030",
   "name": "Michael De Santa's Boat",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2350.1,
   "y": -5550,
   "description": "The boat Michael loses in the GTA V mission Father/Son.",
@@ -8925,7 +8969,8 @@
   "imageFull": "images/stores/easter-egg-030.webp",
   "district": "Key Lento",
   "county": "Mariana",
-  "intelType": "Game / Movie Reference"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-032",
@@ -8938,12 +8983,14 @@
   "imageFull": "images/stores/easter-egg-032.webp",
   "district": "Capri",
   "county": "Kelly",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "Secret / Easter Egg",
+  "origCategory": "easter-egg",
+  "reward": "A member found $656 on the desk in the corner of the room"
  },
  {
   "id": "easter-egg-033",
   "name": "Spaceship Sighting",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -3202,
   "y": 4073,
   "description": "Go to the roof of the Spaceship House at night and sit on the chair: after a few seconds you see the spaceship.",
@@ -8953,12 +9000,13 @@
   "county": "Kelly",
   "timeOfDay": "Night",
   "trigger": "Go to the roof of the Spaceship House at night and sit on the chair: after a few seconds you see the spaceship.",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "waink-curiosity-067",
   "name": "Painted Cat",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -1194,
   "y": 7163,
   "description": "A cat painted in the colors of the United States.",
@@ -8966,12 +9014,13 @@
   "imageFull": "images/stores/waink-curiosity-067.webp",
   "district": "Millport",
   "county": "Lummox",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-034",
   "name": "Pink Leopard Dog",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -7466,
   "y": 359,
   "description": "A pink leopard dog with a mini mansion as a doghouse.",
@@ -8979,7 +9028,8 @@
   "imageFull": "images/stores/easter-egg-034.webp",
   "district": "Capri",
   "county": "Kelly",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-036",
@@ -8992,12 +9042,14 @@
   "imageFull": "",
   "district": "Grassrivers",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "Secret / Easter Egg",
+  "origCategory": "easter-egg",
+  "reward": "Crab Lab Puzzle: safe code 0072 for items; pin 0212 leads to an MP5 and $10k (same puzzle as Crab Lab Puzzle nearby)"
  },
  {
   "id": "easter-egg-037",
   "name": "#NoFlushers QR Code Flyer",
-  "category": "easter-egg",
+  "category": "strangers-freaks",
   "x": 1409,
   "y": 1741,
   "description": "In one of the toilet stalls of the men's bathroom/changing room at the Ajax Gym: scan the flyer with WAiNK to start the secret quest line.",
@@ -9005,12 +9057,14 @@
   "imageFull": "images/stores/easter-egg-037.webp",
   "district": "Washington Beach",
   "county": "Vice-Dale",
-  "intelType": "QR Code / NoFlushers"
+  "intelType": "Strangers & Freaks",
+  "origCategory": "easter-egg",
+  "mission": "Secret quest / side mission step"
  },
  {
   "id": "easter-egg-038",
   "name": "Mysterious Purple Drank",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -621,
   "y": 733,
   "description": "Take the elevator up to the storage units and look for the open one with a drink on a small table: it triggers a scene. Go alone: members report it doesn't work with Jason and Lucia together. It is not always there: one member found it around 10 PM.",
@@ -9022,12 +9076,13 @@
   "characterNote": "Members report it doesn't work with Jason and Lucia together.",
   "timeOfDay": "Not always there; one member found it around 10 PM",
   "trigger": "Take the elevator up to the storage units and look for the open one with a drink on a small table: it triggers a scene. Go alone.",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "waink-curiosity-069",
   "name": "#NoFlushers QR Code",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -3152,
   "y": 5948,
   "description": "Next to the left entrance of the toilet block.",
@@ -9035,7 +9090,8 @@
   "imageFull": "images/stores/waink-curiosity-069.webp",
   "district": "Mount Kalaga",
   "county": "Lummox",
-  "intelType": "QR Code / NoFlushers"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-044",
@@ -9050,12 +9106,13 @@
   "county": "Lummox",
   "trigger": "Smoke the bong on the table, then look up above the tallest part of the ruin: a see-through Mario-style block appears. Jump under it or shoot it to break it.",
   "reward": "Mario and Luigi hats drop",
-  "intelType": "Game / Movie Reference"
+  "intelType": "Game / Movie Reference",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-045",
   "name": "Breaking Bad: Pest Control Front",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -6558,
   "y": -43,
   "description": "A nod to Breaking Bad S5E3 \"Hazard Pay\" and the Vamonos Pest front.",
@@ -9063,12 +9120,13 @@
   "imageFull": "images/stores/easter-egg-045.webp",
   "district": "Capri",
   "county": "Mariana",
-  "intelType": "Game / Movie Reference"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-042",
   "name": "Ghost (foggy road)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2754,
   "y": 7524,
   "description": "Drive here around 3 am: fog covers this short stretch of road. You can stay in your car.",
@@ -9078,12 +9136,13 @@
   "county": "Lummox",
   "timeOfDay": "Around 3 AM (fog)",
   "trigger": "Drive here around 3 AM: fog covers this short stretch of road. You can stay in your car.",
-  "intelType": "Ghost / Mystery"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-040",
   "name": "Poolside Porn Set",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -6499,
   "y": 2929,
   "description": "A pool with a camera, lighting and a suspicious item.",
@@ -9091,12 +9150,13 @@
   "imageFull": "images/stores/easter-egg-040.webp",
   "district": "Port Gellhorn",
   "county": "Kelly",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-039",
   "name": "Scarface",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": 1931,
   "y": 398,
   "description": "The Scarface movie scene starts here: three men run off with the car; a chair in the hotel room.",
@@ -9104,12 +9164,13 @@
   "imageFull": "images/stores/easter-egg-039.webp",
   "district": "Ocean Beach",
   "county": "Vice-Dale",
-  "intelType": "Game / Movie Reference"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-046",
   "name": "Dante's Basement (glitch)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": 590.3,
   "y": 389.3,
   "description": "Park your car parallel to the front door, as close as possible, climb on top and drop into the gap between car and door; crouch and take out your phone to phase into the house. Take the elevator to the basement.",
@@ -9117,12 +9178,13 @@
   "imageFull": "",
   "district": "Starfish Island",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-048",
   "name": "#NoFlushers QR Code",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -5755.3,
   "y": 6628.8,
   "description": "",
@@ -9130,12 +9192,13 @@
   "imageFull": "images/stores/easter-egg-048.webp",
   "district": "Grayson",
   "county": "Lummox",
-  "intelType": "QR Code / NoFlushers"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "random-event-415",
   "name": "Sexy Times in Watson Bay",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -4065,
   "y": -3118,
   "description": "Two men and one woman are heard inside a shed. Rush in and sit down in the chair for a surprise.",
@@ -9143,12 +9206,13 @@
   "imageFull": "images/stores/random-event-415.webp",
   "district": "Grassrivers",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "waink-curiosity-070",
   "name": "Cartoon Labrador",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -1868,
   "y": -5343,
   "description": "A Labrador doodled on with a marker pen, roaming around the party house. WAiNK doesn't work on it: study it like any other animal. A member reports it counts as a unique animal under Others. The house is locked in Chapter 1.",
@@ -9156,12 +9220,13 @@
   "imageFull": "images/stores/waink-curiosity-070.webp",
   "district": "Key Lento",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "waink-curiosity-072",
   "name": "#NoFlushers Flyer (toilet)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -6788,
   "y": -1042,
   "description": "In the restrooms: a #NoFlushers flyer with a QR code to scan with WAiNK.",
@@ -9169,12 +9234,13 @@
   "imageFull": "images/stores/waink-curiosity-072.webp",
   "district": "Capri",
   "county": "Mariana",
-  "intelType": "QR Code / NoFlushers"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-050",
   "name": "Invincible Stalker",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2627,
   "y": -6029,
   "description": "Look at a person from the top of the tower: they chase you, can't be shot, and kill you.",
@@ -9182,12 +9248,13 @@
   "imageFull": "images/stores/easter-egg-050.webp",
   "district": "Key Lento",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "waink-curiosity-071",
   "name": "#NoFlushers",
-  "category": "easter-egg",
+  "category": "strangers-freaks",
   "x": -3814,
   "y": -2660,
   "description": "Scan it to get a small odd quest line.",
@@ -9195,7 +9262,9 @@
   "imageFull": "images/stores/waink-curiosity-071.webp",
   "district": "Grassrivers",
   "county": "Mariana",
-  "intelType": "QR Code / NoFlushers"
+  "intelType": "Strangers & Freaks",
+  "origCategory": "easter-egg",
+  "mission": "Secret quest / side mission step"
  },
  {
   "id": "easter-egg-049",
@@ -9210,12 +9279,13 @@
   "county": "Kelly",
   "trigger": "Carry a knife (buy one at the nearby Ammu-Nation if needed) and check this tree to carve “J+L” in a heart.",
   "reward": "Big boost to the relationship stat",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "Secret / Easter Egg",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-056",
   "name": "Self-Aware NPC House",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -1498.3,
   "y": 2980.8,
   "description": "Inside the garage are handwritten notes and theories by an NPC who believes he lives in a simulation, with the number 6 everywhere.",
@@ -9223,12 +9293,13 @@
   "imageFull": "images/stores/easter-egg-056.webp",
   "district": "Belville",
   "county": "Leonard",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-052",
   "name": "Sex Toy Shed",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -3694,
   "y": 4260,
   "description": "A small shed full of sex toys.",
@@ -9236,12 +9307,13 @@
   "imageFull": "images/stores/easter-egg-052.webp",
   "district": "Ambrosia",
   "county": "Kelly",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-060",
   "name": "Phone with an Attack Video (small camp)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -8067,
   "y": -435,
   "description": "At a small camp near the Belpoint Lighthouse. The phone is on the ground, between the light blue kayak and the black and white striped towel, next to the fire. Its video shows three men killing a man.",
@@ -9249,12 +9321,13 @@
   "imageFull": "images/stores/easter-egg-060.webp",
   "district": "Capri",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-062",
   "name": "Dead Man Under the Bridge",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -4426,
   "y": 7421,
   "description": "A man found dead under a bridge, with a video on his phone.",
@@ -9262,12 +9335,13 @@
   "imageFull": "images/stores/easter-egg-062.webp",
   "district": "Bonanza",
   "county": "Lummox",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-063",
   "name": "Hanging Body with Alligators",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -3953,
   "y": -3916,
   "description": "A hanging dead body, surrounded by two alligators.",
@@ -9275,12 +9349,13 @@
   "imageFull": "images/stores/easter-egg-063.webp",
   "district": "Grassrivers",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-064",
   "name": "Bunker: The Final Flush (door code 3612)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -1783,
   "y": 8535,
   "description": "Door code 3612. Come back after finishing the side mission The Final Flush: there is something to see inside.",
@@ -9288,12 +9363,13 @@
   "imageFull": "images/stores/easter-egg-064.webp",
   "district": "Bonanza",
   "county": "Lummox",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-065",
   "name": "Piano Playing Previous GTA Themes",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": 553,
   "y": 1400,
   "description": "Break open the door to this houses garage and in it you’ll find a piano. Play the piano and it should play the themes for Vice City (2002), followed by GTA IV (2008) then it repeats.",
@@ -9301,12 +9377,13 @@
   "imageFull": "images/stores/easter-egg-065.webp",
   "district": "Vice City",
   "county": "Vice-Dale",
-  "intelType": "Game / Movie Reference"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-066",
   "name": "Burning House",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -5553,
   "y": 6890,
   "description": "The house can catch fire at random, and is gradually rebuilt over later visits.",
@@ -9314,12 +9391,13 @@
   "imageFull": "images/stores/easter-egg-066.webp",
   "district": "Grayson",
   "county": "Lummox",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-067",
   "name": "Artificial Leg",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2848,
   "y": -3720,
   "description": "A prosthetic foot in a croc.",
@@ -9327,12 +9405,13 @@
   "imageFull": "images/stores/easter-egg-067.webp",
   "district": "Hamlet",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-059",
   "name": "#NoFlushers QR Code (men's bathroom)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": 245,
   "y": 4994,
   "description": "In the men's bathroom",
@@ -9340,7 +9419,8 @@
   "imageFull": "images/stores/easter-egg-059.webp",
   "district": "North Beaches",
   "county": "Leonard",
-  "intelType": "QR Code / NoFlushers"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-069",
@@ -9353,12 +9433,14 @@
   "imageFull": "images/stores/easter-egg-069.webp",
   "district": "Goose Key",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "Secret / Easter Egg",
+  "origCategory": "easter-egg",
+  "reward": "A medkit inside"
  },
  {
   "id": "easter-egg-070",
   "name": "Satanic Room (Benson Real Estate office)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -5702,
   "y": 6793,
   "description": "A satanic room in the Benson real estate office.",
@@ -9366,12 +9448,13 @@
   "imageFull": "images/stores/easter-egg-070.webp",
   "district": "Grayson",
   "county": "Lummox",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-071",
   "name": "Caravan with Two Bodies",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2202.7,
   "y": 7967.1,
   "description": "",
@@ -9379,12 +9462,13 @@
   "imageFull": "images/stores/easter-egg-071.webp",
   "district": "Bonanza",
   "county": "Lummox",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-073",
   "name": "St. Lucia Lighthouse Ghosts",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": 654,
   "y": 6329,
   "description": "Climb the Lighthouse in the Middle of the Night (Past 10:00 PM) to witness a Ghost Fight",
@@ -9394,12 +9478,13 @@
   "county": "Leonard",
   "timeOfDay": "Middle of the night, past 10:00 PM",
   "trigger": "Climb the lighthouse in the middle of the night (past 10:00 PM) to witness a ghost fight.",
-  "intelType": "Ghost / Mystery"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-074",
   "name": "The Ghost's House",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": 524,
   "y": 6418,
   "description": "Look for the Journal in the house (Ghost Ship trigger), between 10 PM and 4 AM.",
@@ -9410,8 +9495,9 @@
   "unlock": "After the St. Lucia Lighthouse ghost event",
   "timeOfDay": "Between 10 PM and 4 AM",
   "trigger": "Look for the Journal in the house (Ghost Ship trigger), between 10 PM and 4 AM.",
-  "intelType": "Ghost / Mystery",
-  "unlockChapter": "After the St. Lucia Lighthouse ghost event"
+  "intelType": "NPC Interaction / Random Event",
+  "unlockChapter": "After the St. Lucia Lighthouse ghost event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-075",
@@ -9426,12 +9512,13 @@
   "county": "Leonard",
   "trigger": "After finding the Journal, head east with a boat to encounter the Ghost Ship.",
   "reward": "Cursed Knife (dive down to find it)",
-  "intelType": "Ghost / Mystery"
+  "intelType": "Ghost / Mystery",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-077",
   "name": "#NoFlushers QR Code (bar bathroom)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -1109,
   "y": 6499,
   "description": "In the bar bathroom.",
@@ -9439,12 +9526,13 @@
   "imageFull": "images/stores/easter-egg-077.webp",
   "district": "Millport",
   "county": "Leonard",
-  "intelType": "QR Code / NoFlushers"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-078",
   "name": "Murder House",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2578,
   "y": -6293,
   "description": "A murder happened here: blood and markers explain what happened.",
@@ -9452,12 +9540,13 @@
   "imageFull": "images/stores/easter-egg-078.webp",
   "district": "Key Lento",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-079",
   "name": "Leviathan Graffiti",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -6379,
   "y": -6235,
   "description": "Painted on the back wall of the warehouse, on its smaller section, next to the electrical box. It claims that the Leviathan is real and lives in Leonida.",
@@ -9465,12 +9554,13 @@
   "imageFull": "images/stores/easter-egg-079.webp",
   "district": "Southwind",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-080",
   "name": "Man Underwater (Kraken sculpture)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": 2446,
   "y": -1735,
   "description": "A man standing on the sea floor near the Kraken sculpture. He is not always there: most members found only the sculpture.",
@@ -9478,12 +9568,13 @@
   "imageFull": "images/stores/easter-egg-080.webp",
   "district": "Port Vice City",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-084",
   "name": "Keyboard Demo",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2881,
   "y": 719,
   "description": "Cycle through different Demo's on the Keyboard to hear the intro Soundtrack of GTA Vice City and GTA IV.",
@@ -9491,12 +9582,13 @@
   "imageFull": "images/stores/easter-egg-084.webp",
   "district": "Balsero",
   "county": "Vice-Dale",
-  "intelType": "Game / Movie Reference"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-086",
   "name": "#SendBeer Sign",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -7276,
   "y": -3902,
   "description": "Written with empty beer bottles and cans.",
@@ -9504,12 +9596,13 @@
   "imageFull": "images/stores/easter-egg-086.webp",
   "district": "Watson Bay",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "magazine-124",
   "name": "Watchpost Log Book",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -4248,
   "y": 6538,
   "description": "Part of the fire watchtower mystery: when you read the diary in the room, a fog rolls in. The password is up in the tower. A member reports the shed code 69185.",
@@ -9517,7 +9610,8 @@
   "imageFull": "images/stores/magazine-124.webp",
   "district": "Mount Kalaga National Park",
   "county": "Lummox",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-088",
@@ -9530,12 +9624,14 @@
   "imageFull": "images/stores/easter-egg-088.webp",
   "district": "Belville",
   "county": "Leonard",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "Secret / Easter Egg",
+  "origCategory": "easter-egg",
+  "reward": "Drugs inside the house"
  },
  {
   "id": "easter-egg-089",
   "name": "#NoFlushers QR Code (shower)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -346,
   "y": 1512,
   "description": "In the building, left shower. It can't be scanned, it is only there to see.",
@@ -9543,12 +9639,13 @@
   "imageFull": "images/stores/easter-egg-089.webp",
   "district": "Stockyard",
   "county": "Vice-Dale",
-  "intelType": "QR Code / NoFlushers"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-090",
   "name": "#NoFlushers QR Code (bathrooms)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -3997,
   "y": 2121,
   "description": "In both the men's and women's bathrooms: a #NoFlushers flyer with a QR code to scan with WAiNK.",
@@ -9556,12 +9653,13 @@
   "imageFull": "images/stores/easter-egg-090.webp",
   "district": "Emerald Springs",
   "county": "Kelly",
-  "intelType": "QR Code / NoFlushers"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-091",
   "name": "Tommy Vercetti Garden Gnome",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -5337.1,
   "y": 3516,
   "description": "A funny garden gnome wearing underwear patterned like Tommy Vercetti's iconic Hawaiian shirt, mooning three rubber ducks on a rooftop AC unit.",
@@ -9569,12 +9667,13 @@
   "imageFull": "images/stores/easter-egg-091.webp",
   "district": "Emerald Springs",
   "county": "Kelly",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-092",
   "name": "Hidden Party Cave",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -3555,
   "y": 6567,
   "description": "a hidden cave that you have to crouch under some rocks to reach",
@@ -9582,12 +9681,13 @@
   "imageFull": "images/stores/easter-egg-092.webp",
   "district": "Mount Kalaga",
   "county": "Lummox",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-093",
   "name": "The Voice in the Tall Grass",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -1470,
   "y": 3904,
   "description": "Between 23.00 and 04.00 you can hear a voice of a child inside the tallgrass",
@@ -9597,12 +9697,13 @@
   "county": "Leonard",
   "timeOfDay": "Between 23:00 and 04:00",
   "trigger": "Between 23:00 and 04:00 you can hear the voice of a child inside the tall grass.",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-094",
   "name": "Furry Hideout",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": 733,
   "y": 578,
   "description": "During the random encounter with a Furry, you are asked to drive to this 'safe' location.. Hideout is located in the garage.",
@@ -9610,12 +9711,13 @@
   "imageFull": "images/stores/easter-egg-094.webp",
   "district": "Starfish Island",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-095",
   "name": "Teenage Mutant Ninja Turtles Reference",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -1315,
   "y": 6932,
   "description": "",
@@ -9623,12 +9725,13 @@
   "imageFull": "images/stores/easter-egg-095.webp",
   "district": "Millport",
   "county": "Lummox",
-  "intelType": "Game / Movie Reference"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-097",
   "name": "#NoFlushers QR Code (Zenith gym)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -819,
   "y": -558,
   "description": "There is a QR code scannable through Waink in the locker room bathroom at the Zenith Gym. Once you text it you will receive a text asking you to either opt in or out.",
@@ -9636,12 +9739,13 @@
   "imageFull": "images/stores/easter-egg-097.webp",
   "district": "Salton",
   "county": "Vice-Dale",
-  "intelType": "QR Code / NoFlushers"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-099",
   "name": "Four Horses Monument (globe)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -5860,
   "y": 5524,
   "description": "Look at globe through lense during lightening storm. Get inside the globe with a plane or helicopter.",
@@ -9651,12 +9755,13 @@
   "county": "Kelly",
   "timeOfDay": "During a lightning storm",
   "trigger": "Look at the globe through a lens during a lightning storm. Get inside the globe with a plane or helicopter.",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-100",
   "name": "Disco-Potty",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -6440,
   "y": -1876,
   "description": "Mixed drinks and a disco ball. Someone partied hard here. Question is how many??",
@@ -9664,12 +9769,13 @@
   "imageFull": "images/stores/easter-egg-100.webp",
   "district": "Watson Bay",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-101",
   "name": "Ghost Cat",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -5517,
   "y": 6871,
   "description": "Walking beside the church, a black Bombay cat comes up and suddenly disappears: it runs away and vanishes in ghost form. You can't interact with it.",
@@ -9677,12 +9783,13 @@
   "imageFull": "images/stores/easter-egg-101.webp",
   "district": "Grayson",
   "county": "Lummox",
-  "intelType": "Ghost / Mystery"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "waink-noflusher-003",
   "name": "#NoFlushers QR Code Flyer (Downtown Pawn garage)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -794,
   "y": 903,
   "description": "On the notice board inside the garage of the Downtown pawn shop: a #NoFlushers flyer with a QR code to scan with WAiNK. It is not one of the 15 No Flusher Tags, and the QR code can be scanned only once: if you already scanned one elsewhere, nothing happens.",
@@ -9690,12 +9797,13 @@
   "imageFull": "images/stores/waink-noflusher-003.webp",
   "district": "Crosstown",
   "county": "Vice-Dale",
-  "intelType": "QR Code / NoFlushers"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-103",
   "name": "Telefon call",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2622,
   "y": 6827,
   "description": "On the hunting tower",
@@ -9703,12 +9811,13 @@
   "imageFull": "images/stores/easter-egg-103.webp",
   "district": "Mount Kalaga",
   "county": "Lummox",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-106",
   "name": "Mini Football With Dog",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -6511,
   "y": 2859,
   "description": "You can play foot ball with the dog and throw it and the dog fetches it. This is the perfect distraction to steal the car right next to the dog for moses",
@@ -9716,12 +9825,13 @@
   "imageFull": "images/stores/easter-egg-106.webp",
   "district": "Port Gellhorn",
   "county": "Kelly",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-108",
   "name": "RED DEAD REDEMPTION 2 - Assault on Braithwaite Manor",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -7474,
   "y": 349,
   "description": "Here is a villa from Red Dead Redemption 2.",
@@ -9729,12 +9839,13 @@
   "imageFull": "images/stores/easter-egg-108.webp",
   "district": "Capri",
   "county": "Kelly",
-  "intelType": "Game / Movie Reference"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-109",
   "name": "Splattered House",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -7193,
   "y": 612,
   "description": "",
@@ -9742,12 +9853,13 @@
   "imageFull": "images/stores/easter-egg-109.webp",
   "district": "Capri",
   "county": "Kelly",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-110",
   "name": "Alien Abduction Video",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -3266,
   "y": 6311,
   "description": "Only at night, and not every night: next to the human shape burned on the rock there is a mountain bike and a phone. The phone holds a video of a cyclist being abducted.",
@@ -9757,12 +9869,13 @@
   "county": "Lummox",
   "timeOfDay": "Only at night, and not every night",
   "trigger": "Only at night, and not every night: next to the human shape burned on the rock there is a mountain bike and a phone. The phone holds a video of a cyclist being abducted.",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-111",
   "name": "Gnomes and Action Figures (billboard)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -6234.2,
   "y": 3318.8,
   "description": "Gnomes and action figures of all kinds on and around the billboard, including a gnome dressed like Tommy Vercetti on top of the tower.",
@@ -9770,12 +9883,13 @@
   "imageFull": "images/stores/easter-egg-111.webp",
   "district": "Port Gellhorn",
   "county": "Kelly",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-112",
   "name": "Megamundo Studios",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -468,
   "y": -308,
   "description": "Studio and headquarters of the in-game TV channel Megamundo.",
@@ -9783,12 +9897,13 @@
   "imageFull": "images/stores/easter-egg-112.webp",
   "district": "Downtown",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-116",
   "name": "Crocodile in a Cupboard",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -3415,
   "y": 5106,
   "description": "In the building next to the dam.",
@@ -9796,12 +9911,13 @@
   "imageFull": "images/stores/easter-egg-116.webp",
   "district": "Ambrosia",
   "county": "Lummox",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-119",
   "name": "Conspiracy Van",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -3887,
   "y": 8132,
   "description": "A big green van covered in anti-fast-food and satanist conspiracy graffiti, with a QR code.",
@@ -9809,12 +9925,13 @@
   "imageFull": "images/stores/easter-egg-119.webp",
   "district": "Bonanza",
   "county": "Lummox",
-  "intelType": "QR Code / NoFlushers"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "waink-noflusher-004",
   "name": "#NoFlushers QR Code (Peewee's bathroom)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -1332,
   "y": 542,
   "description": "In the bathroom of Peewee's: a #NoFlushers flyer with a QR code to scan with WAiNK. It is not one of the 15 No Flusher Tags, and the QR code can be scanned only once: if you already scanned one elsewhere, nothing happens.",
@@ -9822,12 +9939,13 @@
   "imageFull": "images/stores/waink-noflusher-004.webp",
   "district": "Rockridge",
   "county": "Vice-Dale",
-  "intelType": "QR Code / NoFlushers"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-120",
   "name": "No Flushers Movement Building",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2974,
   "y": -3056,
   "description": "Just some graffiti on the walls and toilets.",
@@ -9835,12 +9953,13 @@
   "imageFull": "images/stores/easter-egg-120.webp",
   "district": "Hamlet",
   "county": "Mariana",
-  "intelType": "QR Code / NoFlushers"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-121",
   "name": "Pizza on the Roof (Breaking Bad reference)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -3404,
   "y": 4180,
   "description": "A pizza on the roof, a nod to Breaking Bad.",
@@ -9848,12 +9967,13 @@
   "imageFull": "images/stores/easter-egg-121.webp",
   "district": "Ambrosia",
   "county": "Kelly",
-  "intelType": "Game / Movie Reference"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-123",
   "name": "Serial Killer Victim 1 (Waning Sands)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": 145,
   "y": 3385,
   "description": "First victim of the Waning Sands serial killer: \"White Wash\" (the walls were painted the wrong colour). A member reports you must go alone, past midnight: look at the back gate.",
@@ -9864,12 +9984,13 @@
   "character": "Solo (go alone)",
   "timeOfDay": "Past midnight",
   "trigger": "A member reports you must go alone, past midnight: look at the back gate.",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-124",
   "name": "Serial Killer Victim 2 (Waning Sands)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": 100,
   "y": 3566,
   "description": "Second victim of the Waning Sands serial killer, inside the garage: \"Garden Waste\" (failed to keep the garden tidy).",
@@ -9877,12 +9998,13 @@
   "imageFull": "images/stores/easter-egg-124.webp",
   "district": "Waning Sands",
   "county": "Leonard",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-125",
   "name": "Serial Killer Victim 3 (Waning Sands)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": 11,
   "y": 3413,
   "description": "Third victim of the Waning Sands serial killer, at the back by the side of the pool: \"Filthy Fornicator\".",
@@ -9890,12 +10012,13 @@
   "imageFull": "images/stores/easter-egg-125.webp",
   "district": "Waning Sands",
   "county": "Leonard",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-126",
   "name": "Serial Killer Victim 4 (Waning Sands)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -121.2,
   "y": 3450.2,
   "description": "Fourth victim of the Waning Sands serial killer, inside the yellow shipping container once you break in: \"Noise Pollution\".",
@@ -9903,12 +10026,13 @@
   "imageFull": "images/stores/easter-egg-126.webp",
   "district": "Waning Sands",
   "county": "Leonard",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-127",
   "name": "Serial Killer's House (Waning Sands)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -71.6,
   "y": 3594.2,
   "description": "Enter the garage by the side door and examine the notepad on the counter: a cutscene starts and Karen pepper-sprays you and tries to kill you.",
@@ -9916,12 +10040,13 @@
   "imageFull": "images/stores/easter-egg-127.webp",
   "district": "Waning Sands",
   "county": "Leonard",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-128",
   "name": "Synthesizer Demo (music studio)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -7426,
   "y": 439,
   "description": "Second floor, in the music studio: press \"demo\" on the synthesizer to hear the Vice City theme and others.",
@@ -9929,12 +10054,13 @@
   "imageFull": "images/stores/easter-egg-128.webp",
   "district": "Capri",
   "county": "Kelly",
-  "intelType": "Game / Movie Reference"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-130",
   "name": "Dead Fish in the Toilet",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -4750,
   "y": 5474,
   "description": "",
@@ -9942,12 +10068,13 @@
   "imageFull": "images/stores/easter-egg-130.webp",
   "district": "Mount Kalaga National Park",
   "county": "Kelly",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-131",
   "name": "Jurassic Park Explorer",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -1180,
   "y": 6352,
   "description": "A yellow-and-green Explorer like the tour cars in the Jurassic Park movies, by the house at the end of the long road.",
@@ -9955,12 +10082,13 @@
   "imageFull": "images/stores/easter-egg-131.webp",
   "district": "Millport",
   "county": "Leonard",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-132",
   "name": "Crime Scene Trailer",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2350,
   "y": -5568,
   "description": "A crime scene in the living room of this trailer: tags, caution tape and blood.",
@@ -9968,12 +10096,13 @@
   "imageFull": "images/stores/easter-egg-132.webp",
   "district": "Key Lento",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-133",
   "name": "Ghost Cat Meow",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -5658,
   "y": 6735,
   "description": "Near this spot you hear a loud, echoing cat meow: a hint toward the Pet Cemetery nearby.",
@@ -9981,12 +10110,13 @@
   "imageFull": "images/stores/easter-egg-133.webp",
   "district": "Grayson",
   "county": "Lummox",
-  "intelType": "Ghost / Mystery"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-134",
   "name": "Ghost Bombay Cat",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -5685,
   "y": 6795,
   "description": "A black Bombay cat appears nearby. Follow it: it leads you to the Pet Cemetery, then vanishes.",
@@ -9994,12 +10124,13 @@
   "imageFull": "images/stores/easter-egg-134.webp",
   "district": "Grayson",
   "county": "Lummox",
-  "intelType": "Ghost / Mystery"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-135",
   "name": "Ghost Cat Encounter",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -5466,
   "y": 6975,
   "description": "A black cat appears in the middle of the street. Follow it (running): it vanishes after the motorcycle workshop.",
@@ -10007,7 +10138,8 @@
   "imageFull": "images/stores/easter-egg-135.webp",
   "district": "Grayson",
   "county": "Lummox",
-  "intelType": "Ghost / Mystery"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-136",
@@ -10020,7 +10152,9 @@
   "imageFull": "images/stores/easter-egg-136.webp",
   "district": "Watson Bay",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "Secret / Easter Egg",
+  "origCategory": "easter-egg",
+  "reward": "Wallet; reading the list reveals five new fishing spots on the map"
  },
  {
   "id": "easter-egg-137",
@@ -10033,12 +10167,14 @@
   "imageFull": "images/stores/easter-egg-137.webp",
   "district": "Capri",
   "county": "Kelly",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "Secret / Easter Egg",
+  "origCategory": "easter-egg",
+  "reward": "You can shoot the rope to drop the body and loot it"
  },
  {
   "id": "easter-egg-138",
   "name": "Piano Demo (GTA IV theme)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -6852,
   "y": 112.3,
   "description": "Play the piano demo to hear the GTA IV theme.",
@@ -10046,12 +10182,13 @@
   "imageFull": "images/stores/easter-egg-138.webp",
   "district": "Capri",
   "county": "Kelly",
-  "intelType": "Game / Movie Reference"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-139",
   "name": "Dead Biker (trail)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2037,
   "y": 7621,
   "description": "A biker who died riding the trail.",
@@ -10059,12 +10196,13 @@
   "imageFull": "images/stores/easter-egg-139.webp",
   "district": "Millport",
   "county": "Lummox",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-141",
   "name": "Marshland Gym",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -4613,
   "y": -3848,
   "description": "A makeshift gym: you cannot use it, but you can hit the punching bag hanging from the tree.",
@@ -10072,12 +10210,13 @@
   "imageFull": "images/stores/easter-egg-141.webp",
   "district": "Grassrivers",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-142",
-  "name": "Streetbeefs easter egg",
-  "category": "easter-egg",
+  "name": "Streetbeefs",
+  "category": "random-event",
   "x": -2348,
   "y": -5607,
   "description": "Classic Streetbeefs Fighter of the year cage panel",
@@ -10085,12 +10224,13 @@
   "imageFull": "images/stores/easter-egg-142.webp",
   "district": "Key Lento",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-143",
   "name": "Baby Bonnet Cat",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -1130.5,
   "y": 237.1,
   "description": "In an apartment in this complex in Little Cuba. (Same complex Tyrone gives for Acid robbery, different apartment number.)",
@@ -10098,12 +10238,13 @@
   "imageFull": "images/stores/easter-egg-143.webp",
   "district": "Little Cuba",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-144",
   "name": "Police Cat",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -5837,
   "y": 5267,
   "description": "It can be scanned for the compendium.",
@@ -10111,12 +10252,13 @@
   "imageFull": "images/stores/easter-egg-144.webp",
   "district": "Grayson",
   "county": "Kelly",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-145",
   "name": "The Freedom Raft",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -10728,
   "y": -6009,
   "description": "Just a raft adrift far out at sea, with nothing to scan or collect. The Freedom Raft tattoo comes from a tattoo magazine in the Permit Keys instead.",
@@ -10124,12 +10266,13 @@
   "imageFull": "images/stores/easter-egg-145.webp",
   "district": "Goose Key",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-146",
   "name": "Bird Cult Clue (Birdgate Hoax sign)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2957,
   "y": -4130,
   "description": "A \"Birdgate Hoax\" sign on the wall of this room.",
@@ -10137,12 +10280,13 @@
   "imageFull": "images/stores/easter-egg-146.webp",
   "district": "Grassrivers",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-147",
   "name": "Sex Robots (shipping container)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -4140,
   "y": 442,
   "description": "Use a bulldozer to move the shipping container.",
@@ -10150,12 +10294,13 @@
   "imageFull": "images/stores/easter-egg-147.webp",
   "district": "VC International Airport",
   "county": "Kelly",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-148",
   "name": "Four Cats in a Garage",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -7329,
   "y": 559,
   "description": "Four cats hang out in this garage.",
@@ -10163,12 +10308,13 @@
   "imageFull": "images/stores/easter-egg-148.webp",
   "district": "Capri",
   "county": "Kelly",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-149",
   "name": "President Russo's Bunkers: Jose Bermudez's Apartment",
-  "category": "easter-egg",
+  "category": "strangers-freaks",
   "x": -1163,
   "y": -220,
   "description": "Step 2 of the secret questline. After talking to Jose Bermudez, come to this motel: take the stairs on the right and open the second door. Search the room for the clues that lead to the bunker.",
@@ -10176,12 +10322,14 @@
   "imageFull": "images/stores/easter-egg-149.webp",
   "district": "Salton",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "Strangers & Freaks",
+  "origCategory": "easter-egg",
+  "mission": "Secret quest / side mission step"
  },
  {
   "id": "easter-egg-150",
   "name": "The Monsters Are Real (graffiti)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -6275,
   "y": -6840,
   "description": "\"The monsters are real\" written on the wall of the National Coast Guard station, next to the entrance.",
@@ -10189,12 +10337,13 @@
   "imageFull": "images/stores/easter-egg-150.webp",
   "district": "Southwind",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-151",
   "name": "President Russo's Bunkers: Sharktooth Island Bunker",
-  "category": "easter-egg",
+  "category": "strangers-freaks",
   "x": 134,
   "y": 5307,
   "description": "Step 3 of the secret questline. Hatch code 010317. Turn on the power, sit in the office chair and answer the phone, then follow the noise (Focus) to the radio and listen twice. Read the document in the office and open the safe with code 2975. It gives the code for the Big Pine bunker.",
@@ -10202,12 +10351,14 @@
   "imageFull": "images/stores/easter-egg-151.webp",
   "district": "North Beaches",
   "county": "Leonard",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "Strangers & Freaks",
+  "origCategory": "easter-egg",
+  "mission": "Secret quest / side mission step"
  },
  {
   "id": "easter-egg-152",
   "name": "Skydiving Accident",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -3339,
   "y": 6241,
   "description": "A skydiver hangs from a tree on the cliff, tangled in his parachute.",
@@ -10215,12 +10366,13 @@
   "imageFull": "images/stores/easter-egg-152.webp",
   "district": "Mount Kalaga",
   "county": "Lummox",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-153",
   "name": "Sea Monster Graffiti",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -5576,
   "y": -3020,
   "description": "Another message about a sea monster lurking in the ocean around Leonida, written on the wall.",
@@ -10228,12 +10380,13 @@
   "imageFull": "images/stores/easter-egg-153.webp",
   "district": "Watson Bay",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-154",
   "name": "Influencer Gym",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -979,
   "y": 5994,
   "description": "An influencer's makeshift gym, set up inside the building.",
@@ -10241,12 +10394,13 @@
   "imageFull": "images/stores/easter-egg-154.webp",
   "district": "Millport",
   "county": "Leonard",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-156",
   "name": "Arugula, Shirley's Dog",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2297.4,
   "y": -5538.2,
   "description": "Come back to Shirley's house later in the game: Shirley is gone, but her dog Arugula is still there, and it can't be killed.",
@@ -10254,12 +10408,13 @@
   "imageFull": "images/stores/easter-egg-156.webp",
   "district": "Key Lento",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-157",
   "name": "Simulation Message",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -5228,
   "y": -3560,
   "description": "A banner on the pier reads: \"The oceans are not supposed to sound like that - The monster is real.\"",
@@ -10267,12 +10422,13 @@
   "imageFull": "images/stores/easter-egg-157.webp",
   "district": "Watson Bay",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-158",
   "name": "Body on a Rescue Stretcher",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -1422,
   "y": -6009,
   "description": "A body strapped to a rescue stretcher floats in the water, near a sunken helicopter.",
@@ -10280,12 +10436,13 @@
   "imageFull": "images/stores/easter-egg-158.webp",
   "district": "Key Lento",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-159",
   "name": "Rottweiler House",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -3255,
   "y": 4069,
   "description": "Three Rottweilers locked in a house full of poop. Jason and Lucia comment on the smell. No loot.",
@@ -10293,12 +10450,13 @@
   "imageFull": "images/stores/easter-egg-159.webp",
   "district": "Ambrosia",
   "county": "Kelly",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-160",
   "name": "Mannequin Town",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -3806.7,
   "y": 7445.2,
   "description": "Crashed railroad cars with mannequins in strange positions. A member saw things moving around here.",
@@ -10306,12 +10464,13 @@
   "imageFull": "images/stores/easter-egg-160.webp",
   "district": "Mount Kalaga",
   "county": "Lummox",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-161",
   "name": "Kraken Airplane Sculpture",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": 1616,
   "y": -2323,
   "description": "Underwater sculpture of a kraken attacking a plane.",
@@ -10319,12 +10478,13 @@
   "imageFull": "images/stores/easter-egg-161.webp",
   "district": "Port Vice City",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-165",
   "name": "Naked Photoshoot",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2461.9,
   "y": -5592.5,
   "description": "A group taking naked pictures by the pier.",
@@ -10332,12 +10492,13 @@
   "imageFull": "images/stores/easter-egg-165.webp",
   "district": "Key Lento",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-167",
   "name": "Trailer Roof Mini Golf",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -6786,
   "y": 3816,
   "description": "A mini golf course on the roof of this trailer.",
@@ -10345,12 +10506,13 @@
   "imageFull": "images/stores/easter-egg-167.webp",
   "district": "Port Gellhorn",
   "county": "Kelly",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-169",
   "name": "#NoFlushers Sticker (locked men's room)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": 178,
   "y": 2912,
   "description": "On the wall of the locked men's room.",
@@ -10358,7 +10520,8 @@
   "imageFull": "images/stores/easter-egg-169.webp",
   "district": "Decor District",
   "county": "Leonard",
-  "intelType": "QR Code / NoFlushers"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-171",
@@ -10373,12 +10536,13 @@
   "county": "Leonard",
   "trigger": "Put together the covered letters on the signs in the photos: VLBELEIL, which unscrambles to BELVILLE. Go to the Peewees in Belville to collect the reward.",
   "reward": "Reward at the Peewees in Belville",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "Secret / Easter Egg",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-174",
   "name": "Inflatable Dangers",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -3564,
   "y": -3539,
   "description": "Inflatable crocodiles between the branches, and an inflatable duck surrounded by rubber ducks.",
@@ -10386,12 +10550,13 @@
   "imageFull": "images/stores/easter-egg-174.webp",
   "district": "Grassrivers",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-164",
   "name": "Dam Controls",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2888,
   "y": 6897,
   "description": "Climb in through the roof: the console raises or lowers the water level. It takes two in-game days, and the Kalaga Reservoir and Kalaga River really change level.",
@@ -10399,7 +10564,8 @@
   "imageFull": "images/stores/easter-egg-164.webp",
   "district": "Mount Kalaga",
   "county": "Lummox",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-166",
@@ -10412,12 +10578,14 @@
   "imageFull": "images/stores/easter-egg-166.webp",
   "district": "Washington Beach",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "Secret / Easter Egg",
+  "origCategory": "easter-egg",
+  "reward": "You can pick up the hat on the globe on the desk"
  },
  {
   "id": "easter-egg-163",
   "name": "Ragdoll the Cat",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -847,
   "y": 1392,
   "description": "A cute cat named Ragdoll, lying on the bed in the first-floor apartment.",
@@ -10425,12 +10593,13 @@
   "imageFull": "images/stores/easter-egg-163.webp",
   "district": "La Perle",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-170",
   "name": "Microwave Mailbox",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -6572,
   "y": 4144,
   "description": "A Tenshun microwave on a wooden post, used as a mailbox. It's at the corner of the dirt road, in front of the white metal shed.",
@@ -10438,12 +10607,13 @@
   "imageFull": "images/stores/easter-egg-170.webp",
   "district": "Port Gellhorn",
   "county": "Kelly",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-173",
   "name": "Photo of Ulfsstaðr",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -5166,
   "y": 459,
   "description": "An empty abandoned house with one room holding a mysterious photo of the Ulfsstaðr watchtower (about a mile to the northwest).",
@@ -10451,12 +10621,13 @@
   "imageFull": "images/stores/easter-egg-173.webp",
   "district": "Capri",
   "county": "Kelly",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-175",
   "name": "\"I Knew You Would Do This\" Note",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2948,
   "y": -6524,
   "description": "In the back room of the hippie shop, a black box holds a note pad that reads \"I knew you would do this\".",
@@ -10464,12 +10635,13 @@
   "imageFull": "images/stores/easter-egg-175.webp",
   "district": "Key Lento",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "random-event-728",
   "name": "Gator Ritual",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -4909,
   "y": -4045,
   "description": "A sacrificial alligator ritual, with a shrine and candles.",
@@ -10477,12 +10649,13 @@
   "imageFull": "images/stores/random-event-728.webp",
   "district": "Watson Bay",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-176",
   "name": "Big Ball in a Tree",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2748,
   "y": 6463,
   "description": "A big ball stuck in the tree.",
@@ -10490,12 +10663,13 @@
   "imageFull": "images/stores/easter-egg-176.webp",
   "district": "Mount Kalaga",
   "county": "Lummox",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-178",
   "name": "Kidnap Torture Chair",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2656,
   "y": 4399,
   "description": "A chair on a tarp in the garage, with ropes and blood.",
@@ -10503,7 +10677,8 @@
   "imageFull": "images/stores/easter-egg-178.webp",
   "district": "Ambrosia",
   "county": "Leonard",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-177",
@@ -10516,7 +10691,9 @@
   "imageFull": "images/stores/easter-egg-177.webp",
   "district": "Capri",
   "county": "Kelly",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "Secret / Easter Egg",
+  "origCategory": "easter-egg",
+  "reward": "Protein bars and a wallet inside"
  },
  {
   "id": "easter-egg-179",
@@ -10530,12 +10707,13 @@
   "district": "Washington Beach",
   "county": "Vice-Dale",
   "reward": "Luxury watch; the dog gives you a wallet with money",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "Secret / Easter Egg",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-180",
   "name": "Caged Puma (garage)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": 485,
   "y": 1298,
   "description": "A live puma in a cage in the garage.",
@@ -10543,12 +10721,13 @@
   "imageFull": "images/stores/easter-egg-180.webp",
   "district": "Vice City",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-182",
   "name": "Pet Gopher Tortoise",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": 478,
   "y": 1207,
   "description": "A huge colourful Leonida gopher tortoise kept as a pet on this property.",
@@ -10556,12 +10735,13 @@
   "imageFull": "images/stores/easter-egg-182.webp",
   "district": "Vice City",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-181",
   "name": "Old Lady Phone Sex",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": 338,
   "y": 4414,
   "description": "Go to the door at the end of the hallway near the office to overhear the conversation.",
@@ -10569,12 +10749,13 @@
   "imageFull": "images/stores/easter-egg-181.webp",
   "district": "North Beaches",
   "county": "Leonard",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-183",
   "name": "Scam Call Center",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": 854,
   "y": 3412,
   "description": "In the garage: people at desks with computers and lots of phones.",
@@ -10582,12 +10763,13 @@
   "imageFull": "images/stores/easter-egg-183.webp",
   "district": "Waning Sands",
   "county": "Leonard",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-184",
   "name": "Torture Room (hammer and saw)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -162,
   "y": 3099,
   "description": "A tiny torture room with a hammer and a saw.",
@@ -10595,12 +10777,13 @@
   "imageFull": "images/stores/easter-egg-184.webp",
   "district": "Waning Sands",
   "county": "Leonard",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-185",
   "name": "Tenebrae Lux: Break the Fourth Wall",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -6052,
   "y": -4910,
   "description": "Climb to the top of this lighthouse to tick the optional objective \"Break the fourth wall\" (Activities > Games > Tenebrae Lux). A member reports it only works from 12 AM to 4 AM, in the rain.",
@@ -10610,12 +10793,13 @@
   "county": "Mariana",
   "timeOfDay": "A member reports 12 AM – 4 AM, in the rain",
   "trigger": "Climb to the top of this lighthouse to tick the optional objective “Break the fourth wall” (Activities > Games > Tenebrae Lux).",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-188",
   "name": "Arthur Morgan Plushie",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -288,
   "y": 3738,
   "description": "Arthur Morgan rides again: a little plushie on the back of a dog statue at Frontier Adventure Golf.",
@@ -10623,12 +10807,13 @@
   "imageFull": "images/stores/easter-egg-188.webp",
   "district": "Waning Sands",
   "county": "Leonard",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-189",
   "name": "Nude Party Beach House",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -16,
   "y": 676,
   "description": "A beach house hosting a nude party.",
@@ -10636,12 +10821,13 @@
   "imageFull": "images/stores/easter-egg-189.webp",
   "district": "Vice City",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-217",
   "name": "QR Code (Antichasse)",
-  "category": "easter-egg",
+  "category": "strangers-freaks",
   "x": -2823,
   "y": -3433,
   "description": "QR code for the \"Antichasse\" quest (protect the DNA).",
@@ -10649,12 +10835,14 @@
   "imageFull": "images/stores/easter-egg-217.webp",
   "district": "Hamlet",
   "county": "Mariana",
-  "intelType": "QR Code / NoFlushers"
+  "intelType": "Strangers & Freaks",
+  "origCategory": "easter-egg",
+  "mission": "Secret quest / side mission step"
  },
  {
   "id": "easter-egg-190",
   "name": "Aliens Took My Dad",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -3999,
   "y": -2431,
   "description": "Graffiti on the back of the bathrooms.",
@@ -10662,12 +10850,13 @@
   "imageFull": "images/stores/easter-egg-190.webp",
   "district": "Grassrivers",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-191",
   "name": "Makeshift Rooftop Mini Golf",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -7146,
   "y": 76,
   "description": "A makeshift mini golf hole on a Capri hotel rooftop, built from books, boards, cardboard tubes and a box. You can place a golf ball and try to putt it into the target.",
@@ -10675,12 +10864,13 @@
   "imageFull": "images/stores/easter-egg-191.webp",
   "district": "Capri",
   "county": "Kelly",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-186",
   "name": "Gunther Griffin Paper Company",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -623,
   "y": 675,
   "description": "A reference to the Dunder Mifflin Paper Company from the TV series The Office.",
@@ -10688,12 +10878,13 @@
   "imageFull": "images/stores/easter-egg-186.webp",
   "district": "Downtown",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-192",
-  "name": "Easter Egg: QR Code (NoFlushers)",
-  "category": "easter-egg",
+  "name": "QR Code (NoFlushers)",
+  "category": "random-event",
   "x": -4599,
   "y": 2632,
   "description": "A \"Stop! Don't flush\" poster with a QR code by the toilet. Scanning it sends you a message.",
@@ -10701,12 +10892,13 @@
   "imageFull": "images/stores/easter-egg-192.webp",
   "district": "Emerald Springs",
   "county": "Kelly",
-  "intelType": "QR Code / NoFlushers"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-193",
   "name": "Prosthetic Leg (radio tower)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -5208,
   "y": 296,
   "description": "A prosthetic leg at the top of the radio tower.",
@@ -10714,12 +10906,13 @@
   "imageFull": "images/stores/easter-egg-193.webp",
   "district": "Capri",
   "county": "Kelly",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-194",
   "name": "Firework Box (under the bridge)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -5267,
   "y": 4295,
   "description": "Under the bridge there is a small box glowing red: shoot it and see what happens.",
@@ -10727,12 +10920,13 @@
   "imageFull": "images/stores/easter-egg-194.webp",
   "district": "Port Gellhorn",
   "county": "Kelly",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-196",
   "name": "Terrible Tim",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -6171,
   "y": -5084,
   "description": "A man far out at sea on an inflatable float, a nod to a real viral story. Only appears during Kenton's rescue mission.",
@@ -10740,12 +10934,13 @@
   "imageFull": "images/stores/easter-egg-196.webp",
   "district": "Southwind",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-197",
   "name": "Rad Dads Redemption Tour Poster",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2481.6,
   "y": -5970.2,
   "description": "A Rad Dads Redemption Tour poster.",
@@ -10753,12 +10948,13 @@
   "imageFull": "images/stores/easter-egg-197.webp",
   "district": "Key Lento",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-199",
   "name": "Cocaine Flamingo Bonfire",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -8647,
   "y": -343,
   "description": "A big bonfire of cocaine flamingos, seen both by day and at night. Getting close makes Jason/Lucia woozy. It may be gone the next day.",
@@ -10767,12 +10963,13 @@
   "district": "Capri",
   "county": "Mariana",
   "timeOfDay": "Seen both by day and at night",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-200",
   "name": "Diva Dog",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -169,
   "y": 2187,
   "description": "Seen at the pet salon after changing hairstyle at Onyx Salon.",
@@ -10780,12 +10977,13 @@
   "imageFull": "images/stores/easter-egg-200.webp",
   "district": "Decor District",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-201",
   "name": "Wishing Well",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -4982,
   "y": 5966,
   "description": "At Lovers Lookout both characters can throw a coin in. Later Lucia says her wish came true.",
@@ -10795,12 +10993,13 @@
   "county": "Lummox",
   "character": "Either (both characters can)",
   "trigger": "At Lovers Lookout both characters can throw a coin in. Later Lucia says her wish came true.",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-202",
   "name": "BMX Stunt Video",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2591,
   "y": -3124,
   "description": "A phone on the floor in front of the pool with murky water, in a backyard. Watch the video on it to see a BMX jump.",
@@ -10808,12 +11007,13 @@
   "imageFull": "images/stores/easter-egg-202.webp",
   "district": "Hamlet",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-203",
   "name": "Camp with Dead Bodies",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -7985,
   "y": -506,
   "description": "Several dead, mangled bodies spread around the camp.",
@@ -10821,12 +11021,13 @@
   "imageFull": "images/stores/easter-egg-203.webp",
   "district": "Capri",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-218",
   "name": "Leonida Gay Guide Farmer",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -5869,
   "y": 5234,
   "description": "Read the magazine in the barn first, then go to the farmhouse: the farmer shouts that his farm is a heterosexual farm and asks if you're from the Leonida Gay Guide.",
@@ -10834,12 +11035,13 @@
   "imageFull": "images/stores/easter-egg-218.webp",
   "district": "Grayson",
   "county": "Kelly",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-204",
   "name": "Toy Versions of 3D Universe Vehicles",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2162,
   "y": -5766,
   "description": "In the back of Key Lento Surf and Souvenir: toys of classic vehicles like the GTA III Taxi, Mr Whoopee from Vice City and a San Andreas lowrider.",
@@ -10847,12 +11049,13 @@
   "imageFull": "images/stores/easter-egg-204.webp",
   "district": "Key Lento",
   "county": "Mariana",
-  "intelType": "Game / Movie Reference"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-205",
   "name": "Mine Entrance",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2987,
   "y": 7009,
   "description": "An empty mine with deep holes: falling in kills you.",
@@ -10860,7 +11063,8 @@
   "imageFull": "images/stores/easter-egg-205.webp",
   "district": "Mount Kalaga",
   "county": "Lummox",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-206",
@@ -10894,12 +11098,13 @@
     "caption": "Inside: the card on the shelf by the washing machines"
    }
   ],
-  "reward": "Delord Nathan Alford card (Vice City Manatees set) in the laundry room, plus a safe (member-reported code 62412)."
+  "reward": "Delord Nathan Alford card (Vice City Manatees set) in the laundry room, plus a safe (member-reported code 62412).",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-207",
   "name": "Martha's Letter",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -3161,
   "y": 6950,
   "description": "Part of a hidden Bonnie-and-Clyde style story about the outlaws Martha Washington and Lyle McKenzie.",
@@ -10907,12 +11112,13 @@
   "imageFull": "images/stores/easter-egg-207.webp",
   "district": "Mount Kalaga",
   "county": "Lummox",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-208",
   "name": "Murder House",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -1877,
   "y": -1920,
   "description": "Signs of a murder inside the house.",
@@ -10920,12 +11126,13 @@
   "imageFull": "images/stores/easter-egg-208.webp",
   "district": "Southside",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-209",
   "name": "Dead Brother",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2609,
   "y": 6878,
   "description": "The man from the phone video nearby (he shot his brother by accident) crashed and died here. His hat hangs from a tree.",
@@ -10933,12 +11140,13 @@
   "imageFull": "images/stores/easter-egg-209.webp",
   "district": "Mount Kalaga",
   "county": "Lummox",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-211",
   "name": "Grandma's BDSM Room",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -7422.4,
   "y": 541.3,
   "description": "",
@@ -10946,12 +11154,13 @@
   "imageFull": "images/stores/easter-egg-211.webp",
   "district": "Capri",
   "county": "Kelly",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-212",
   "name": "Platypus Sister Ship",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -720,
   "y": 6932,
   "description": "The sister ship of the Platypus, the ship Niko Bellic took to Liberty City in the GTA IV intro.",
@@ -10959,12 +11168,13 @@
   "imageFull": "images/stores/easter-egg-212.webp",
   "district": "Millport",
   "county": "Leonard",
-  "intelType": "Game / Movie Reference"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-213",
   "name": "Ride 'Em Chihuahua",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -309,
   "y": 3752,
   "description": "A chihuahua with a tiny cowboy on its back. Study it for a compendium entry. Approximate spot.",
@@ -10972,12 +11182,13 @@
   "imageFull": "images/stores/easter-egg-213.webp",
   "district": "Waning Sands",
   "county": "Leonard",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-214",
   "name": "Pool Slide",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -6752,
   "y": 841,
   "description": "A ladder on the right side of the house leads to a slide into the pool.",
@@ -10985,12 +11196,13 @@
   "imageFull": "images/stores/easter-egg-214.webp",
   "district": "Capri",
   "county": "Kelly",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-210",
   "name": "President Russo Memorial",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": 2051,
   "y": 1944,
   "description": "A placard by the pool where President Russo was killed by Cubans dressed as a rumba band. Come here drunk and everything goes quiet except for rumba music (maybe only after Jose's missions).",
@@ -10998,12 +11210,13 @@
   "imageFull": "images/stores/easter-egg-210.webp",
   "district": "Washington Beach",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-215",
   "name": "Cat House",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -684,
   "y": 1614,
   "description": "A trashed house full of cats.",
@@ -11011,12 +11224,13 @@
   "imageFull": "images/stores/easter-egg-215.webp",
   "district": "La Perle",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-216",
   "name": "Donut Dick (pool floats)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2296,
   "y": -5447,
   "description": "Pool floats arranged as a joke shape.",
@@ -11024,12 +11238,13 @@
   "imageFull": "images/stores/easter-egg-216.webp",
   "district": "Key Lento",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-219",
   "name": "Glory Souls II Poster",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -827.5,
   "y": 1402,
   "description": "On the 4th floor of the complex, one apartment has a \"Glory Souls II\" poster, a parody of Dark Souls II.",
@@ -11037,12 +11252,13 @@
   "imageFull": "images/stores/easter-egg-219.webp",
   "district": "La Perle",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-220",
   "name": "QR Code (#NoFlushers, Adventure Golf bathroom)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -3867.2,
   "y": 711.4,
   "description": "The #NoFlushers QR code is in the bathroom of King Gator Adventure Golf.",
@@ -11050,12 +11266,13 @@
   "imageFull": "images/stores/easter-egg-220.webp",
   "district": "Balsero",
   "county": "Kelly",
-  "intelType": "QR Code / NoFlushers"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-221",
   "name": "Arcade Machine Colours",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -388,
   "y": 1830,
   "description": "Play the arcade machine in the shop: the black and white walls turn very colourful for a while. The room lights up under blacklight, with street-art posters, a man in a wolf mask and a woman in a pyramid mask.",
@@ -11063,12 +11280,13 @@
   "imageFull": "images/stores/easter-egg-221.webp",
   "district": "Stockyard",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-223",
   "name": "President Russo Connection",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -1894,
   "y": 7983,
   "description": "Someone close to the assassinated President Russo can be found at the bar.",
@@ -11076,12 +11294,13 @@
   "imageFull": "images/stores/easter-egg-223.webp",
   "district": "Millport",
   "county": "Lummox",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-224",
   "name": "Nudist Gym",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": 1911,
   "y": 824,
   "description": "Opposite the pool bar: a gym used by nudists, which you can use too.",
@@ -11089,12 +11308,13 @@
   "imageFull": "images/stores/easter-egg-224.webp",
   "district": "Ocean Beach",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-225",
   "name": "Secret Foot Pics Room",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -422,
   "y": 1284,
   "description": "A secret room with foot pictures on the walls and a password-protected computer.",
@@ -11102,12 +11322,13 @@
   "imageFull": "images/stores/easter-egg-225.webp",
   "district": "Bayside",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-226",
   "name": "Captive Flamingo",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": 1440,
   "y": 1985,
   "description": "A flamingo locked in a cage on the roof, with some food and water.",
@@ -11115,12 +11336,13 @@
   "imageFull": "images/stores/easter-egg-226.webp",
   "district": "Washington Beach",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-227",
   "name": "Flowers in the Parking Lot",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -1163,
   "y": 1487,
   "description": "Something to see here late in the story.",
@@ -11128,12 +11350,13 @@
   "imageFull": "images/stores/easter-egg-227.webp",
   "district": "La Perle",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-228",
   "name": "LISTEN + LOOK UP Graffiti",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -7962,
   "y": -6738,
   "description": "Spray paint on the side of a security booth beside a locked gate (shoot the lock to open it). Possibly connected to the bird cult clues.",
@@ -11141,12 +11364,13 @@
   "imageFull": "images/stores/easter-egg-228.webp",
   "district": "Goose Key",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-229",
   "name": "Pole Dance Studio (garage)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -7318,
   "y": 738,
   "description": "Go into the garage through the door to find a pole dance studio with mirrors and a camera.",
@@ -11154,7 +11378,8 @@
   "imageFull": "images/stores/easter-egg-229.webp",
   "district": "Capri",
   "county": "Kelly",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-230",
@@ -11168,12 +11393,13 @@
   "district": "Watson Bay",
   "county": "Mariana",
   "reward": "Permanent maximum health upgrade",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "Secret / Easter Egg",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-231",
   "name": "Serial Killer Victim (pink car, junkyard)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -6540,
   "y": 3927,
   "description": "A body in the back of the pink car in the junkyard.",
@@ -11181,12 +11407,13 @@
   "imageFull": "images/stores/easter-egg-231.webp",
   "district": "Port Gellhorn",
   "county": "Kelly",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-232",
   "name": "Scott Storch at the Piano",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": 1959,
   "y": 1136,
   "description": "Record producer Scott Storch plays the piano here.",
@@ -11194,12 +11421,13 @@
   "imageFull": "images/stores/easter-egg-232.webp",
   "district": "Vice Beach",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-235",
   "name": "Musical Road",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -1231,
   "y": 6166,
   "description": "Drive against the traffic on the inner lane: the rumble strips play the GTA III pager theme (the Rockstar North / Da Shootaz theme).",
@@ -11207,12 +11435,13 @@
   "imageFull": "images/stores/easter-egg-235.webp",
   "district": "Millport",
   "county": "Leonard",
-  "intelType": "Game / Movie Reference"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-236",
   "name": "Skunk Ape Graffiti",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -5725,
   "y": -2680,
   "description": "\"Skunk Ape is real\" written on the wall of this building.",
@@ -11220,12 +11449,13 @@
   "imageFull": "images/stores/easter-egg-236.webp",
   "district": "Watson Bay",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-237",
   "name": "Dexter's Boat (Slice of Life)",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": 1381,
   "y": 2179,
   "description": "A replica of Dexter's boat Slice of Life from the TV series, here named Lure Predator L35P. Near Dexter's apartment.",
@@ -11233,12 +11463,13 @@
   "imageFull": "images/stores/easter-egg-237.webp",
   "district": "Washington Beach",
   "county": "Vice-Dale",
-  "intelType": "Game / Movie Reference"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-239",
   "name": "Toad Infestation",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2237,
   "y": -2537,
   "description": "The only room you can enter in this building: when you open it, a bunch of toads burst out and hop away. A note on the board inside says \"the toad infestation problem is mostly resolved\".",
@@ -11246,12 +11477,13 @@
   "imageFull": "images/stores/easter-egg-239.webp",
   "district": "Southside",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-240",
   "name": "Bud's Home",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -6758,
   "y": 3805,
   "description": "After finishing the mission, you can find Bud here.",
@@ -11259,12 +11491,13 @@
   "imageFull": "images/stores/easter-egg-240.webp",
   "district": "Port Gellhorn",
   "county": "Kelly",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-242",
   "name": "Garage Server Farm",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": 300,
   "y": 4673,
   "description": "In the garage of this Waning Hills house there is a small private server farm, with fans trying to cool it down. Most likely a hacker's setup.",
@@ -11272,12 +11505,13 @@
   "imageFull": "images/stores/easter-egg-242.webp",
   "district": "North Beaches",
   "county": "Leonard",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-243",
   "name": "Flamingo House",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": 841,
   "y": 3513,
   "description": "A pink house with lots of flamingo statues, inflatable flamingos and a pink car.",
@@ -11285,12 +11519,13 @@
   "imageFull": "images/stores/easter-egg-243.webp",
   "district": "Waning Sands",
   "county": "Leonard",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-244",
   "name": "Cellphone Playing a Memories Video",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -5615.9,
   "y": 1082.3,
   "description": "A cellphone in the hall, over a coffee table, plays a Memories video.",
@@ -11298,12 +11533,13 @@
   "imageFull": "images/stores/easter-egg-244.webp",
   "district": "Capri",
   "county": "Kelly",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-245",
   "name": "Body on the Pier",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -7876,
   "y": -498,
   "description": "On the wooden pier near the lighthouse: a man's body lies face down near the black banner that reads \"hard\".",
@@ -11311,12 +11547,13 @@
   "imageFull": "images/stores/easter-egg-245.webp",
   "district": "Capri",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-246",
   "name": "Writing in Blood",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -6882,
   "y": 150,
   "description": "\"Don't go in the massage room\" written in blood next to the ladder.",
@@ -11324,12 +11561,13 @@
   "imageFull": "images/stores/easter-egg-246.webp",
   "district": "Capri",
   "county": "Kelly",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-247",
   "name": "Fish Roof",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": 1706,
   "y": 951,
   "description": "An apartment rooftop covered with dead fish, with a table with knives and a cleaver, and a cooler of eCola soda.",
@@ -11337,12 +11575,13 @@
   "imageFull": "images/stores/easter-egg-247.webp",
   "district": "Vice Beach",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-248",
   "name": "Protest in Chalk",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -1359,
   "y": 6320,
   "description": "Protest phrases written in chalk in the middle of the road.",
@@ -11350,12 +11589,13 @@
   "imageFull": "images/stores/easter-egg-248.webp",
   "district": "Millport",
   "county": "Leonard",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "random-event-942",
   "name": "Rocks on Fire",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2332,
   "y": 1833,
   "description": "At night, the rocks here catch fire.",
@@ -11365,12 +11605,13 @@
   "county": "Leonard",
   "timeOfDay": "Night",
   "trigger": "At night, the rocks here catch fire.",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-249",
   "name": "A Cheater's Apartment",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -996,
   "y": 1066,
   "description": "On the 3rd floor, a \"cheater\" has abandoned his apartment, with insults sprayed all over the walls.",
@@ -11378,12 +11619,13 @@
   "imageFull": "images/stores/easter-egg-249.webp",
   "district": "Rockridge",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-250",
   "name": "Nancy Buchanan's House",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -4552,
   "y": 7512,
   "description": "Nancy Buchanan's house: she was assaulted by a government agency. Her body lies on the floor next to a phone with a video of what happened. Garage code: 6156. Members report that she isn't always there.",
@@ -11391,12 +11633,13 @@
   "imageFull": "images/stores/easter-egg-250.webp",
   "district": "Bonanza",
   "county": "Lummox",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-251",
   "name": "Sex Toys by the Dumpsters",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2000,
   "y": 5498,
   "description": "Sex toys lying next to the dumpsters.",
@@ -11404,12 +11647,13 @@
   "imageFull": "images/stores/easter-egg-251.webp",
   "district": "Lake Leonida",
   "county": "Leonard",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-252",
   "name": "Bodies at the Green Screen",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -8002,
   "y": -523,
   "description": "Look for a camera facing a green screen: two bodies lie in front of it, and one of them has been decapitated.",
@@ -11417,12 +11661,13 @@
   "imageFull": "images/stores/easter-egg-252.webp",
   "district": "Capri",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-254",
   "name": "Wall of Death",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": 631,
   "y": -1357,
   "description": "Inside this tank there is a Sanchez and ramps: try the wall of death by riding around the inside wall.",
@@ -11430,12 +11675,13 @@
   "imageFull": "images/stores/easter-egg-254.webp",
   "district": "Port Vice City",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-255",
   "name": "Bigfoot Flyer",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2448,
   "y": -5652,
   "description": "A flyer on the wall next to the stairs, about Bigfoot's cousin.",
@@ -11443,12 +11689,13 @@
   "imageFull": "images/stores/easter-egg-255.webp",
   "district": "Key Lento",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-256",
   "name": "\"Jerk Off\" Lawn Markings",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -1328,
   "y": 2986,
   "description": "Markings on the ground that read \"Jerk Off\".",
@@ -11456,12 +11703,13 @@
   "imageFull": "images/stores/easter-egg-256.webp",
   "district": "Belville",
   "county": "Leonard",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-257",
   "name": "Black Cat Ritual",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -5606,
   "y": 6621,
   "description": "After you enter the zombie deer tattoo workshop and read the note on the table, follow the black cat to the pet cemetery and light the candle.",
@@ -11469,12 +11717,13 @@
   "imageFull": "images/stores/easter-egg-257.webp",
   "district": "Grayson",
   "county": "Lummox",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-259",
   "name": "\"The Wizards Ruin\" Arcade Machine",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": 1675,
   "y": -2465,
   "description": "Deep underwater, behind the kraken holding a plane: a sunken \"The Wizards Ruin\" arcade machine, a reference to a playable arcade game in GTA Online.",
@@ -11482,12 +11731,13 @@
   "imageFull": "images/stores/easter-egg-259.webp",
   "district": "Port Vice City",
   "county": "Vice-Dale",
-  "intelType": "Game / Movie Reference"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-260",
   "name": "Kraken with a Boat",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": 1029,
   "y": -2649,
   "description": "A giant kraken holding a boat, underwater.",
@@ -11495,12 +11745,13 @@
   "imageFull": "images/stores/easter-egg-260.webp",
   "district": "Port Vice City",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-262",
   "name": "Luchadora Picture",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2828.3,
   "y": -3355,
   "description": "Inside the trailer, a picture of a luchadora, a character from GTA Online.",
@@ -11508,12 +11759,13 @@
   "imageFull": "images/stores/easter-egg-262.webp",
   "district": "Hamlet",
   "county": "Mariana",
-  "intelType": "Game / Movie Reference"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-263",
   "name": "Flipped Boat with Scratch Marks",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -1101,
   "y": -4213,
   "description": "In Corsair Key, a boat almost fully buried in the shore, with large scratch marks as if something attacked it.",
@@ -11521,12 +11773,13 @@
   "imageFull": "images/stores/easter-egg-263.webp",
   "district": "Hamlet",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "random-event-1002",
   "name": "Dog Garage",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -2682,
   "y": 4298,
   "description": "Open the garage to find 3 barking dogs.",
@@ -11534,12 +11787,13 @@
   "imageFull": "images/stores/random-event-1002.webp",
   "district": "Ambrosia",
   "county": "Leonard",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-265",
   "name": "Shark Attack Victim",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": 2108,
   "y": -1661,
   "description": "A tiger shark swims where you find a man with his legs cut off.",
@@ -11547,12 +11801,13 @@
   "imageFull": "images/stores/easter-egg-265.webp",
   "district": "Port Vice City",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-267",
   "name": "Dodos Rising Camp",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -5113,
   "y": -2997,
   "description": "A small camp of the Dodos Rising movement in Watson Bay.",
@@ -11560,12 +11815,13 @@
   "imageFull": "images/stores/easter-egg-267.webp",
   "district": "Watson Bay",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-268",
   "name": "Dr. Merle Returns",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -681,
   "y": 494,
   "description": "Come back to the Nine1Nine club bathroom after the No Flush mission and you will find Dr. Merle again, though he doesn't remember getting flushed.",
@@ -11573,12 +11829,13 @@
   "imageFull": "images/stores/easter-egg-268.webp",
   "district": "Downtown",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-273",
   "name": "Ledger on Mattia's Yacht",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": 361,
   "y": 1716,
   "description": "A ledger on the yacht: Jason takes a photo of it to send to Cal. Maybe it matters later.",
@@ -11586,12 +11843,13 @@
   "imageFull": "images/stores/easter-egg-273.webp",
   "district": "Stockyard",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-270",
   "name": "\"Content\" Filming Room",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -1204,
   "y": -1726,
   "description": "A small room next to the back entrance of the jewellery store next door. It seems to have been used to film content.",
@@ -11599,12 +11857,13 @@
   "imageFull": "images/stores/easter-egg-270.webp",
   "district": "Peacock Bay",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-272",
   "name": "Party Porta Potty",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -4587,
   "y": -1946,
   "description": "A porta potty with drinks, music, a disco ball and a \"death on the beach\" poster.",
@@ -11612,12 +11871,13 @@
   "imageFull": "images/stores/easter-egg-272.webp",
   "district": "Watson Bay",
   "county": "Mariana",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-274",
   "name": "Strange Twerking Dancer",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": -1252.5,
   "y": 1,
   "description": "In the bedroom, a woman twerks in front of a man while repeating \"you should probably go\" on a loop. In the morning she says \"Wait, who are you?\" on a loop instead.",
@@ -11625,12 +11885,13 @@
   "imageFull": "images/stores/easter-egg-274.webp",
   "district": "Little Cuba",
   "county": "Vice-Dale",
-  "intelType": "Secret / Easter Egg"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "easter-egg-275",
   "name": "Red Dead Redemption: Undead Nightmare Paintings",
-  "category": "easter-egg",
+  "category": "random-event",
   "x": 528,
   "y": 1453,
   "description": "Paintings in the garage art studio show the jade mask from Red Dead Redemption: Undead Nightmare.",
@@ -11638,7 +11899,8 @@
   "imageFull": "images/stores/easter-egg-275.webp",
   "district": "Vice City",
   "county": "Vice-Dale",
-  "intelType": "Game / Movie Reference"
+  "intelType": "NPC Interaction / Random Event",
+  "origCategory": "easter-egg"
  },
  {
   "id": "random-event-006",

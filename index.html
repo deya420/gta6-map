@@ -15,7 +15,7 @@
   <link rel="icon" type="image/png" sizes="64x64" href="icons/favicon-64.png?v=3" />
   <link rel="manifest" href="manifest.json" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
-  <link rel="stylesheet" href="styles.css?v=7" />
+  <link rel="stylesheet" href="styles.css?v=8" />
 </head>
 <body>
   <div id="app">
@@ -43,7 +43,7 @@
       <!-- Global Search -->
       <div class="global-search-wrap">
         <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-        <input id="globalSearch" type="search" placeholder="Search stores, guns, story spots, bars..." autocomplete="off" />
+        <input id="globalSearch" type="search" placeholder="Search Easter Eggs, missions, stores, towns..." autocomplete="off" />
         <button id="globalSearchClear" class="clear-btn hidden" aria-label="Clear">&times;</button>
       </div>
       <div id="globalSearchResults" class="search-dropdown hidden"></div>
@@ -120,9 +120,9 @@
                 <button class="chip" data-val="gas-station">Gas (57)</button>
                 <button class="chip" data-val="robbery">Robberies (159)</button>
                 <button class="chip" data-val="gang-hideout">Gang Hideouts (40)</button>
-                <button class="chip" data-val="easter-egg">🥚 Easter Eggs (247)</button>
-                <button class="chip" data-val="strangers-freaks">❓ Strangers &amp; Freaks (56)</button>
-                <button class="chip" data-val="random-event">❗ NPC Interactions & Random Events (940)</button>
+                <button class="chip" data-val="easter-egg">🥚 Easter Eggs (23)</button>
+                <button class="chip" data-val="strangers-freaks">❓ Strangers &amp; Freaks (62)</button>
+                <button class="chip" data-val="random-event">❗ NPC Interactions & Random Events (1158)</button>
                 <button class="chip chip-coll" data-val="collectibles">🃏 Collectibles (3182)</button>
                 <button class="chip" data-val="haircut">Salons (18)</button>
                 <button class="chip" data-val="clothing">Clothing (67)</button>
@@ -274,6 +274,20 @@
     <main class="map-stage">
       <div id="map"></div>
 
+      <!-- On-map global search -->
+      <button id="mapSearchBtn" class="map-search-btn" aria-label="Search the map" aria-expanded="false" title="Search (press /)">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span>Search</span>
+      </button>
+      <div id="mapSearch" class="map-search" role="search">
+        <div class="map-search-bar">
+          <svg class="search-icon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="mapSearchInput" type="search" placeholder="Search Easter Eggs, missions, stores, towns..." autocomplete="off" enterkeyhint="search" aria-label="Search all map locations" />
+          <button id="mapSearchClose" class="map-search-close" aria-label="Close search">&times;</button>
+        </div>
+        <div id="mapSearchResults" class="map-search-results hidden" role="listbox"></div>
+      </div>
+
       <!-- Top-Right Map HUD -->
       <div class="map-hud-top">
         <div class="hud-pill theme-switch" role="group" aria-label="Map theme">
@@ -374,6 +388,6 @@
   </div>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-  <script src="app.js?v=7"></script>
+  <script src="app.js?v=8"></script>
 </body>
 </html>

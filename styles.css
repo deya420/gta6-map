@@ -1481,3 +1481,80 @@ html, body {
 .pin-needle { z-index: 0 !important; }
 .gta-pin { z-index: 2 !important; }
 .gta-pin > svg { position: relative; z-index: 2; }
+
+/* ===== CANVAS PIN LAYER ===== */
+.pin-canvas { will-change: transform; }
+.pin-canvas-tip { opacity: 0.95; pointer-events: none; }
+
+
+/* ===== STEPS ===== */
+.steps-card { margin-top: 10px; padding: 10px 12px; border-radius: 10px; background: rgba(255,255,255,0.035); border: 1px solid rgba(255,255,255,0.12); }
+.steps-head { display: flex; justify-content: space-between; align-items: center; font-weight: 800; letter-spacing: 0.08em; font-size: 12px; color: #fff; margin-bottom: 6px; }
+.steps-count { font-weight: 600; letter-spacing: 0; font-size: 11px; color: #98a2bf; }
+.steps-list { margin: 0; padding-left: 22px; display: flex; flex-direction: column; gap: 6px; }
+.steps-list li { font-size: 12.5px; line-height: 1.45; color: #e6e9f5; padding-left: 2px; }
+.steps-list li::marker { color: #ffd166; font-weight: 800; }
+
+/* ===== ON-MAP GLOBAL SEARCH ===== */
+.map-search-btn {
+  position: absolute; top: calc(14px + env(safe-area-inset-top, 0px)); left: 14px;
+  z-index: 560; display: inline-flex; align-items: center; gap: 7px;
+  height: 40px; padding: 0 13px; border-radius: 10px;
+  background: var(--panel); border: 1px solid var(--border-strong); color: var(--text);
+  font-weight: 700; font-size: 13px; box-shadow: var(--shadow); cursor: pointer;
+}
+.map-search-btn:hover, .map-search-btn.active { border-color: var(--cyan); color: var(--cyan); }
+.map-search {
+  position: absolute; top: calc(14px + env(safe-area-inset-top, 0px)); left: 14px;
+  width: min(440px, calc(100% - 28px)); z-index: 570;
+  display: none; flex-direction: column; gap: 6px;
+}
+.map-search.open { display: flex; }
+.map-search-bar {
+  position: relative; display: flex; align-items: center; height: 44px;
+  background: #12162a; border: 1px solid var(--cyan); border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.45);
+}
+.map-search-bar .search-icon { position: absolute; left: 13px; color: var(--cyan); pointer-events: none; }
+.map-search-bar input {
+  flex: 1; min-width: 0; height: 100%; padding: 0 44px 0 40px; background: transparent; border: none; outline: none;
+  color: var(--text); font-size: 15px;
+}
+.map-search-bar input::-webkit-search-cancel-button { display: none; }
+.map-search-close {
+  position: absolute; right: 6px; width: 34px; height: 34px; border-radius: 9px;
+  background: rgba(255,255,255,0.06); border: none; color: var(--text); font-size: 22px; line-height: 1; cursor: pointer;
+}
+.map-search-results {
+  max-height: min(60vh, 460px); overflow-y: auto; -webkit-overflow-scrolling: touch;
+  background: #14192e; border: 1px solid var(--border-strong); border-radius: 12px;
+  box-shadow: 0 10px 28px rgba(0,0,0,0.5);
+}
+.gsearch-count { padding: 6px 12px 4px; font-size: 10.5px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+.gsearch-hit { gap: 10px; padding: 8px 10px; }
+.gsearch-ico {
+  flex: 0 0 30px; width: 30px; height: 30px; border-radius: 50%; display: inline-flex; align-items: center; justify-content: center;
+  border: 1.5px solid rgba(255,255,255,0.85); color: #fff; overflow: hidden;
+}
+.gsearch-ico svg { width: 17px; height: 17px; }
+.gsearch-emoji { font-size: 15px; }
+.gsearch-text { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.gsearch-text .search-hit-name { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.gsearch-text .search-hit-meta { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.gsearch-badge {
+  flex: 0 0 auto; max-width: 120px; padding: 2px 7px; border-radius: 999px; border: 1px solid;
+  font-size: 10px; font-weight: 700; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+#globalSearchResults .gsearch-badge { max-width: 96px; }
+@media (max-width: 820px) {
+  .map-search-btn { top: calc(12px + env(safe-area-inset-top, 0px)); left: 107px; height: 40px; padding: 0 11px; }
+  .map-search-btn span { display: none; }
+  .map-search { top: calc(12px + env(safe-area-inset-top, 0px)); left: 10px; width: calc(100% - 20px); }
+  .map-search-results { max-height: 52vh; }
+  .gsearch-badge { max-width: 104px; }
+}
+@media (max-width: 360px) {
+  .map-search-btn { left: 104px; }
+}
+
+@media (min-width: 821px) { body.sidebar-collapsed .map-search-btn { left: 118px; } body.sidebar-collapsed .map-search { left: 118px; width: min(440px, calc(100% - 132px)); } }
