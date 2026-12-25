@@ -1257,6 +1257,48 @@
     );
   }
 
+
+  // ===== GTAFITS-STYLE SAMPLE CARDS (hairstyles, hair colors) =====
+  function fitStyleCardHtml(s, opts) {
+    opts = opts || {};
+    const saved = state.savedHair.includes(s.id);
+    const whereText = s.salons.length ? s.salons.join(', ') : 'Every salon (18)';
+    const salonCount = s.salons.length ? s.salons.length + (s.salons.length === 1 ? ' salon' : ' salons') : 'All 18 salons';
+    return (
+      '<div class="fit-card">' +
+        '<div class="fit-preview" data-lightbox="' + esc(s.thumb) + '" data-lb-title="' + esc(s.name) + '" data-lb-kind="hair" title="Click to zoom in">' +
+          '<img class="fit-img" src="' + esc(s.thumb) + '" alt="' + esc(s.name) + '" loading="lazy" decoding="async" onerror="this.hidden=true">' +
+          '<button class="fit-save heart-btn ' + (saved ? 'active' : '') + '" data-save-hair="' + s.id + '" title="Favorite hairstyle">' + (saved ? '&#9829;' : '&#9825;') + '</button>' +
+        '</div>' +
+        '<div class="fit-name">' + esc(s.name) + '</div>' +
+        '<div class="fit-meta"><span class="fit-stores">&#9678; ' + esc(salonCount) + '</span><span class="price-tag">$' + s.price + '</span></div>' +
+        '<div class="fit-tags"><span class="tag ' + s.character + '">' + esc(s.character) + '</span><span class="tag">' + esc(s.type) + '</span></div>' +
+        (opts.showWhere ? '<div class="fit-where">' + esc(whereText) + (s.photoVariant ? ' · Photo: ' + esc(s.photoVariant) : '') + '</div>' : '') +
+        (opts.showMap ? '<div class="fit-actions"><button class="sm-btn primary" data-locate-hair="' + s.id + '">Show on Map</button></div>' : '') +
+      '</div>'
+    );
+  }
+
+  function fitColorCardHtml(c, opts) {
+    opts = opts || {};
+    const saved = state.savedColors.includes(c.id);
+    const img = c.thumb
+      ? '<img class="fit-img fit-swatch-img" src="' + esc(c.thumb) + '" alt="' + esc(c.name) + ' swatch" loading="lazy" decoding="async" onerror="this.hidden=true">'
+      : '<div class="fit-swatch-fallback" style="background:' + c.swatch + '"></div>';
+    return (
+      '<div class="fit-card fit-color-card">' +
+        '<div class="fit-preview"' + (c.thumb ? ' data-lightbox="' + esc(c.thumb) + '" data-lb-title="' + esc(c.name) + '" data-lb-kind="hair" title="Click to zoom in"' : '') + '>' +
+          img +
+          '<button class="fit-save heart-btn ' + (saved ? 'active' : '') + '" data-save-color="' + c.id + '" title="Favorite hair color">' + (saved ? '&#9829;' : '&#9825;') + '</button>' +
+        '</div>' +
+        '<div class="fit-name">' + esc(c.name) + '</div>' +
+        '<div class="fit-meta"><span class="fit-stores">&#9678; ' + esc(c.salon === 'Every salon' ? 'All 18 salons' : c.salon) + '</span><span class="price-tag">$' + c.price + '</span></div>' +
+        '<div class="fit-tags"><span class="tag ' + c.character.toLowerCase() + '">' + esc(c.character) + '</span><span>' + (c.salon === 'Every salon' ? 'Standard' : 'Salon Exclusive') + '</span></div>' +
+        (opts.showMap ? '<div class="fit-actions"><button class="sm-btn primary" data-locate-color="' + c.id + '">Show Salon on Map</button></div>' : '') +
+      '</div>'
+    );
+  }
+
   function buildSalonDrawerSection(salon) {
     const styles = HAIR_STYLES.filter(s => s.salons.length === 0 || s.salons.includes(salon.name));
     const colors = HAIR_COLORS.filter(c => c.salon === 'Every salon' || c.salon === salon.name);
@@ -1296,6 +1338,8 @@
 
     const renderList = () => {
       const box = $('drawerSalonList');
+      box.classList.toggle('fit-grid', dsub !== 'magazines');
+      box.classList.toggle('card-list', dsub === 'magazines');
       if (dsub === 'magazines') {
         box.innerHTML = MAG_INTRO + magFilterChipsHtml('drawerMagChips') + renderMagazineListHtml(charF, q, true);
         wireMagFilterChips(box, renderList);
@@ -1312,16 +1356,7 @@
         list.sort((a, b) => (b.thumb ? 1 : 0) - (a.thumb ? 1 : 0) || (a.type === 'standard' ? 1 : 0) - (b.type === 'standard' ? 1 : 0));
         box.innerHTML = list.length ? list.map(s => {
           const saved = state.savedHair.includes(s.id);
-          return (
-            '<div class="item-card"><div class="item-card-top">' +
-              (s.thumb ? '<span class="hair-thumb-frame" data-lightbox="' + esc(s.thumb) + '" data-lb-title="' + esc(s.name) + '" data-lb-kind="hair" title="Click to zoom in"><img class="hair-thumb" src="' + esc(s.thumb) + '" alt="' + esc(s.name) + '" loading="lazy" onerror="this.parentNode.hidden=true"></span>' : '') +
-              '<div class="item-info">' +
-                '<div class="item-title">' + esc(s.name) + '</div>' +
-                '<div class="item-sub"><span class="tag ' + s.character + '">' + s.character + '</span><span class="tag">' + s.type + '</span><span class="price-tag">$' + s.price + '</span></div>' +
-              '</div>' +
-              '<button class="heart-btn ' + (saved ? 'active' : '') + '" data-save-hair="' + s.id + '" title="Favorite hairstyle">' + (saved ? '♥' : '♡') + '</button>' +
-            '</div></div>'
-          );
+          return fitStyleCardHtml(s, { salonPanel: true });
         }).join('') : '<div class="empty-state">No hairstyles match that filter.</div>';
       } else {
         const list = HAIR_COLORS.filter(c => {
@@ -1332,16 +1367,7 @@
         });
         box.innerHTML = list.map(c => {
           const saved = state.savedColors.includes(c.id);
-          return (
-            '<div class="item-card"><div class="item-card-top">' +
-              '<div class="color-swatch-lg" style="background:' + c.swatch + '"></div>' +
-              '<div class="item-info">' +
-                '<div class="item-title">' + esc(c.name) + '</div>' +
-                '<div class="item-sub"><span class="tag ' + c.character.toLowerCase() + '">' + c.character + '</span><span class="price-tag">$' + c.price + '</span><span>' + (c.salon === 'Every salon' ? 'Standard' : 'Salon Exclusive') + '</span></div>' +
-              '</div>' +
-              '<button class="heart-btn ' + (saved ? 'active' : '') + '" data-save-color="' + c.id + '" title="Favorite hair color">' + (saved ? '♥' : '♡') + '</button>' +
-            '</div></div>'
-          );
+          return fitColorCardHtml(c);
         }).join('');
       }
 
@@ -1661,6 +1687,8 @@
     const q = ($('hairSearch').value || '').trim().toLowerCase();
     const box = $('hairList');
     $('hairCharChips').classList.toggle('hidden', activeHairSub === 'colors' || activeHairSub === 'magazines');
+    box.classList.toggle('fit-grid', activeHairSub !== 'magazines');
+    box.classList.toggle('card-list', activeHairSub === 'magazines');
     $('hairTypeChips').classList.toggle('hidden', activeHairSub !== 'styles');
 
     if (activeHairSub === 'magazines') {
@@ -1685,20 +1713,7 @@
       const styleHtml = styles.map(s => {
         const saved = state.savedHair.includes(s.id);
         const whereText = s.salons.length ? s.salons.join(', ') : 'Every salon (18)';
-        return (
-          '<div class="item-card">' +
-            '<div class="item-card-top">' +
-              (s.thumb ? '<span class="hair-thumb-frame" data-lightbox="' + esc(s.thumb) + '" data-lb-title="' + esc(s.name) + '" data-lb-kind="hair" title="Click to zoom in"><img class="hair-thumb" src="' + esc(s.thumb) + '" alt="' + esc(s.name) + '" loading="lazy" onerror="this.parentNode.hidden=true"></span>' : '') +
-              '<div class="item-info">' +
-                '<div class="item-title">' + esc(s.name) + '</div>' +
-                '<div class="item-sub"><span class="tag ' + s.character + '">' + s.character + '</span><span class="tag">' + s.type + '</span><span class="price-tag">$' + s.price + '</span></div>' +
-                '<div class="item-sub" style="margin-top:4px">' + esc(whereText) + '</div>' +
-              '</div>' +
-              '<button class="heart-btn ' + (saved ? 'active' : '') + '" data-save-hair="' + s.id + '">' + (saved ? '♥' : '♡') + '</button>' +
-            '</div>' +
-            '<div class="item-actions"><button class="sm-btn primary" data-locate-hair="' + s.id + '">Show on Map</button></div>' +
-          '</div>'
-        );
+        return fitStyleCardHtml(s, { showWhere: true, showMap: true });
       }).join('');
 
       box.innerHTML = (colorHtml + styleHtml) || '<div class="empty-state">No hairstyles found. Tap ♡ on any hairstyle or color to favorite it.</div>';
@@ -1732,21 +1747,9 @@
   }
 
   function renderHairColorCard(c) {
-    const saved = state.savedColors.includes(c.id);
-    return (
-      '<div class="item-card">' +
-        '<div class="item-card-top">' +
-          '<div class="color-swatch-lg" style="background:' + c.swatch + '"></div>' +
-          '<div class="item-info">' +
-            '<div class="item-title">' + esc(c.name) + '</div>' +
-            '<div class="item-sub"><span class="tag ' + c.character.toLowerCase() + '">' + c.character + '</span><span class="price-tag">$' + c.price + '</span><span>' + esc(c.salon) + '</span></div>' +
-          '</div>' +
-          '<button class="heart-btn ' + (saved ? 'active' : '') + '" data-save-color="' + c.id + '">' + (saved ? '♥' : '♡') + '</button>' +
-        '</div>' +
-        '<div class="item-actions"><button class="sm-btn primary" data-locate-color="' + c.id + '">Show Salon on Map</button></div>' +
-      '</div>'
-    );
+    return fitColorCardHtml(c, { showMap: true });
   }
+
 
   // ===== CLOTHES CATALOG =====
   function renderClothCardHtml(it, compactStoreMode) {
@@ -2456,6 +2459,7 @@
   }
   function closeLightbox() { const b = $('lightbox'); if (b) b.classList.add('hidden'); }
   document.addEventListener('click', e => {
+    if (e.target.closest('.fit-save')) return; // favorite button sits on top of the sample photo
     const t = e.target.closest('[data-lightbox]');
     if (!t) return;
     e.preventDefault(); e.stopPropagation();

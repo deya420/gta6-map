@@ -663,7 +663,7 @@
   "description": "",
   "image": "images/stores/clothing-047-thumb.webp",
   "imageFull": "images/stores/clothing-047.webp",
-  "brandSlug": null,
+  "brandSlug": "clothing-047",
   "brand": "Souvenir Shop",
   "district": "",
   "hasDressingRoom": false
@@ -677,7 +677,7 @@
   "description": "",
   "image": "images/stores/clothing-048-thumb.webp",
   "imageFull": "images/stores/clothing-048.webp",
-  "brandSlug": null,
+  "brandSlug": "clothing-048",
   "brand": "Dollar Domain",
   "district": "",
   "hasDressingRoom": false
@@ -691,7 +691,7 @@
   "description": "Neighborhood souvenir store selling accessories, summer wear, and Cuban apparel. · Style: Souvenir",
   "image": "images/stores/clothing-049-thumb.webp",
   "imageFull": "images/stores/clothing-049.webp",
-  "brandSlug": null,
+  "brandSlug": "clothing-049",
   "brand": "Little Cuba Souvenir Store",
   "district": "",
   "hasDressingRoom": false
@@ -705,7 +705,7 @@
   "description": "Souvenir store in a mall, selling accessories and summer wear. · Style: Souvenir",
   "image": "images/stores/clothing-050-thumb.webp",
   "imageFull": "images/stores/clothing-050.webp",
-  "brandSlug": null,
+  "brandSlug": "clothing-050",
   "brand": "Telegraphe",
   "district": "",
   "hasDressingRoom": false
@@ -719,7 +719,7 @@
   "description": "",
   "image": "images/stores/clothing-051-thumb.webp",
   "imageFull": "images/stores/clothing-051.webp",
-  "brandSlug": null,
+  "brandSlug": "clothing-051",
   "brand": "Sea Swell Gifts",
   "district": "",
   "hasDressingRoom": false
@@ -733,7 +733,7 @@
   "description": "",
   "image": "images/stores/clothing-052-thumb.webp",
   "imageFull": "images/stores/clothing-052.webp",
-  "brandSlug": null,
+  "brandSlug": "clothing-052",
   "brand": "Starboard Souvenirs",
   "district": "",
   "hasDressingRoom": false
@@ -761,7 +761,7 @@
   "description": "",
   "image": "images/stores/clothing-054-thumb.webp",
   "imageFull": "images/stores/clothing-054.webp",
-  "brandSlug": null,
+  "brandSlug": "clothing-054",
   "brand": "Sunshine Sally’s",
   "district": "",
   "hasDressingRoom": false
@@ -775,7 +775,7 @@
   "description": "",
   "image": "images/stores/clothing-055-thumb.webp",
   "imageFull": "images/stores/clothing-055.webp",
-  "brandSlug": null,
+  "brandSlug": "clothing-055",
   "brand": "Dock Ring Souvenirs",
   "district": "",
   "hasDressingRoom": false
@@ -789,7 +789,7 @@
   "description": "",
   "image": "images/stores/clothing-056-thumb.webp",
   "imageFull": "images/stores/clothing-056.webp",
-  "brandSlug": null,
+  "brandSlug": "clothing-056",
   "brand": "Coquina Box",
   "district": "",
   "hasDressingRoom": false
@@ -803,7 +803,7 @@
   "description": "",
   "image": "images/stores/clothing-057-thumb.webp",
   "imageFull": "images/stores/clothing-057.webp",
-  "brandSlug": null,
+  "brandSlug": "clothing-057",
   "brand": "Knick Knack Paddle Shack",
   "district": "",
   "hasDressingRoom": false
@@ -817,7 +817,7 @@
   "description": "",
   "image": "images/stores/clothing-058-thumb.webp",
   "imageFull": "images/stores/clothing-058.webp",
-  "brandSlug": null,
+  "brandSlug": "clothing-058",
   "brand": "Island Gifts",
   "district": "",
   "hasDressingRoom": false
@@ -831,7 +831,7 @@
   "description": "Souvenir store in a mall, selling accessories and summer wear. · Style: Souvenir",
   "image": "images/stores/clothing-059-thumb.webp",
   "imageFull": "images/stores/clothing-059.webp",
-  "brandSlug": null,
+  "brandSlug": "clothing-059",
   "brand": "Washed Ashore Souvenirs",
   "district": "",
   "hasDressingRoom": false
@@ -845,7 +845,7 @@
   "description": "Low-end souvenir store selling accessories and summer wear. · Style: Souvenir",
   "image": "images/stores/clothing-060-thumb.webp",
   "imageFull": "images/stores/clothing-060.webp",
-  "brandSlug": null,
+  "brandSlug": "clothing-060",
   "brand": "Coastal Souvenirs",
   "district": "",
   "hasDressingRoom": false
@@ -901,7 +901,7 @@
   "description": "Low-end souvenir store selling accessories and summer wear. · Style: Souvenir",
   "image": "images/stores/clothing-064-thumb.webp",
   "imageFull": "images/stores/clothing-064.webp",
-  "brandSlug": null,
+  "brandSlug": "clothing-064",
   "brand": "Gifts A GoGo",
   "district": "",
   "hasDressingRoom": false
