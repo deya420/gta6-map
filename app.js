@@ -125,6 +125,15 @@
   let PLACES = [];
   let HAIR_STYLES = [];
   let HAIR_COLORS = [];
+  let MAKEUP = [];
+  let MAKEUP_SALONS = [];
+  const MAKEUP_SALON_MAP = new Map();
+  let makeupFilter = 'all';
+  let drawerMakeupFilter = 'all';
+  let NAILS = [];
+  let NAIL_SALONS = [];
+  let nailsFilter = 'all';
+  let drawerNailsFilter = 'all';
   let CLOTHING_ITEMS = [];
   let CLOTHING_STORES = {};
   const MARKER_MAP = new Map();
@@ -136,6 +145,8 @@
     favMarkers: [],
     savedHair: [],
     savedColors: [],
+    savedMakeup: [],
+    savedNails: [],
     favClothes: [],
     fits: [],
     customPins: [],
@@ -1302,16 +1313,22 @@
   function buildSalonDrawerSection(salon) {
     const styles = HAIR_STYLES.filter(s => s.salons.length === 0 || s.salons.includes(salon.name));
     const colors = HAIR_COLORS.filter(c => c.salon === 'Every salon' || c.salon === salon.name);
+    const makeup = MAKEUP.filter(mk => mk.salons.includes(salon.id));
+    const nails = NAILS.filter(nl => nl.salons.includes(salon.id));
     return (
       '<div class="divider"></div>' +
       '<div class="sub-tabs" id="drawerSalonTabs">' +
         '<button class="sub-tab active" data-dsub="styles">Hairstyles (' + styles.length + ')</button>' +
         '<button class="sub-tab" data-dsub="colors">Hair Colors (' + colors.length + ')</button>' +
         '<button class="sub-tab" data-dsub="magazines">📖 Magazines (' + MAG_STYLES.length + ')</button>' +
+        '<button class="sub-tab" data-dsub="makeup">💄 Makeup (' + makeup.length + ')</button>' +
+        '<button class="sub-tab" data-dsub="nails">💅 Nails (' + nails.length + ')</button>' +
       '</div>' +
       '<button class="mag-section-link" data-salon-mag-link="1"><span>📖 Style Magazines (Unlockable Styles) — ' + MAG_STYLES.length + ' looks unlocked by scanning magazines</span><span>›</span></button>' +
       '<div id="drawerSalonFilter" class="filter-bar">' +
         '<input id="drawerHairSearch" type="search" placeholder="Filter styles at ' + esc(salon.name) + '..." />' +
+        '<div class="chip-row hidden" id="drawerMakeupChips"></div>' +
+        '<div class="chip-row hidden" id="drawerNailsChips"></div>' +
         '<div class="chip-row" id="drawerHairChar">' +
           '<button class="chip active" data-val="all">All</button>' +
           '<button class="chip" data-val="jason">Jason</button>' +
@@ -1326,14 +1343,20 @@
     let dsub = 'styles';
     let charF = 'all';
     let q = '';
+    drawerMakeupFilter = 'all';
+    drawerNailsFilter = 'all';
 
     const magLink = $('detailDrawer').querySelector('[data-salon-mag-link]');
     if (magLink) magLink.onclick = () => { dsub = 'magazines'; syncSalonTabs(); renderList(); };
     const syncSalonTabs = () => {
       $('drawerSalonTabs').querySelectorAll('.sub-tab').forEach(b => b.classList.toggle('active', b.dataset.dsub === dsub));
-      $('drawerHairChar').classList.toggle('hidden', dsub === 'colors');
-      $('drawerHairSearch').placeholder = dsub === 'magazines' ? 'Search magazine styles or locations...' : 'Filter styles at ' + salon.name + '...';
-      if (magLink) magLink.classList.toggle('hidden', dsub === 'magazines');
+      $('drawerHairChar').classList.toggle('hidden', dsub === 'colors' || dsub === 'makeup' || dsub === 'nails');
+      $('drawerMakeupChips').classList.toggle('hidden', dsub !== 'makeup');
+      if (dsub === 'makeup') $('drawerMakeupChips').innerHTML = makeupChipsHtml(drawerMakeupFilter, 'data-mkf');
+      $('drawerNailsChips').classList.toggle('hidden', dsub !== 'nails');
+      if (dsub === 'nails') $('drawerNailsChips').innerHTML = nailsChipsHtml(drawerNailsFilter, 'data-nlf');
+      $('drawerHairSearch').placeholder = dsub === 'magazines' ? 'Search magazine styles or locations...' : (dsub === 'makeup' ? 'Search makeup at ' + salon.name + '...' : (dsub === 'nails' ? 'Search nails at ' + salon.name + '...' : 'Filter styles at ' + salon.name + '...'));
+      if (magLink) magLink.classList.toggle('hidden', dsub === 'magazines' || dsub === 'makeup' || dsub === 'nails');
     };
 
     const renderList = () => {
@@ -1345,6 +1368,28 @@
         wireMagFilterChips(box, renderList);
         wireJumpButtons(box);
         wireTrackedButtons(box);
+      } else if (dsub === 'nails') {
+        const all = NAILS.filter(nl => nl.salons.includes(salon.id));
+        const list = all.filter(nl => nailsMatchesFilter(nl, drawerNailsFilter) && nailsMatchesQuery(nl, q));
+        box.innerHTML = all.length
+          ? '<div class="makeup-note">💅 ' + list.length + ' of ' + all.length + ' manicures at ' + esc(salon.name) + '</div>' +
+            (list.map(nl => fitNailCardHtml(nl, { showWhere: false })).join('') || '<div class="empty-state">No manicures match that filter.</div>')
+          : '<div class="empty-state">No manicures listed for ' + esc(salon.name) + '.</div>';
+        wireNailCards(box, renderList);
+        $('drawerNailsChips').querySelectorAll('[data-nlf]').forEach(btn => {
+          btn.onclick = () => { drawerNailsFilter = btn.dataset.nlf; syncSalonTabs(); renderList(); };
+        });
+      } else if (dsub === 'makeup') {
+        const all = MAKEUP.filter(mk => mk.salons.includes(salon.id));
+        const list = all.filter(mk => makeupMatchesFilter(mk, drawerMakeupFilter) && makeupMatchesQuery(mk, q));
+        box.innerHTML = all.length
+          ? '<div class="makeup-note">💄 ' + list.length + ' of ' + all.length + ' makeup looks at ' + esc(salon.name) + '</div>' +
+            (list.map(mk => fitMakeupCardHtml(mk, { showWhere: false })).join('') || '<div class="empty-state">No makeup looks match that filter.</div>')
+          : '<div class="empty-state">No makeup listed for ' + esc(salon.name) + '.</div>';
+        wireMakeupCards(box, renderList);
+        $('drawerMakeupChips').querySelectorAll('[data-mkf]').forEach(btn => {
+          btn.onclick = () => { drawerMakeupFilter = btn.dataset.mkf; syncSalonTabs(); renderList(); };
+        });
       } else if (dsub === 'styles') {
         const list = HAIR_STYLES.filter(s => {
           const sold = s.salons.length === 0 || s.salons.includes(salon.name);
@@ -1686,10 +1731,30 @@
   function renderHairPanel() {
     const q = ($('hairSearch').value || '').trim().toLowerCase();
     const box = $('hairList');
-    $('hairCharChips').classList.toggle('hidden', activeHairSub === 'colors' || activeHairSub === 'magazines');
+    $('hairCharChips').classList.toggle('hidden', activeHairSub === 'colors' || activeHairSub === 'magazines' || activeHairSub === 'makeup' || activeHairSub === 'nails');
     box.classList.toggle('fit-grid', activeHairSub !== 'magazines');
     box.classList.toggle('card-list', activeHairSub === 'magazines');
     $('hairTypeChips').classList.toggle('hidden', activeHairSub !== 'styles');
+    $('makeupChips').classList.toggle('hidden', activeHairSub !== 'makeup');
+    $('nailsChips').classList.toggle('hidden', activeHairSub !== 'nails');
+    $('hairSearch').placeholder = activeHairSub === 'makeup' ? 'Search makeup looks or salons...' : (activeHairSub === 'nails' ? 'Search nails, manicures or salons...' : 'Search hairstyles or colors...');
+
+    if (activeHairSub === 'nails') {
+      const list = NAILS.filter(nl => nailsMatchesFilter(nl, nailsFilter) && nailsMatchesQuery(nl, q));
+      const hands = NAILS.filter(nl => nl.imageKind === 'hand close-up').length;
+      box.innerHTML = (list.length ? '<div class="makeup-note">💅 ' + list.length + ' of ' + NAILS.length + ' manicures (Lucia). ' + hands + ' show a close-up of Lucia\'s nails on her hands; the rest show the design swatch from gtafits.com because no public hand photo exists for them yet.</div>' : '') +
+        (list.map(nl => fitNailCardHtml(nl, { showWhere: true, showMap: true })).join('') || '<div class="empty-state">No manicures match that filter.</div>');
+      wireNailCards(box, renderHairPanel);
+      return;
+    }
+
+    if (activeHairSub === 'makeup') {
+      const list = MAKEUP.filter(mk => makeupMatchesFilter(mk, makeupFilter) && makeupMatchesQuery(mk, q));
+      box.innerHTML = (list.length ? '<div class="makeup-note">💄 ' + list.length + ' of ' + MAKEUP.length + ' salon makeup looks (Lucia). ' + MAKEUP.filter(m => m.face).length + ' show a close-up of Lucia\'s face with the color palette in the corner; the rest show the palette only because no public face photo exists for them yet.</div>' : '') +
+        (list.map(mk => fitMakeupCardHtml(mk, { showWhere: true, showMap: true })).join('') || '<div class="empty-state">No makeup looks match that filter.</div>');
+      wireMakeupCards(box, renderHairPanel);
+      return;
+    }
 
     if (activeHairSub === 'magazines') {
       box.innerHTML = MAG_INTRO + magFilterChipsHtml('hairMagChips') + renderMagazineListHtml(hairCharFilter, q, false);
@@ -1706,8 +1771,12 @@
       });
 
       let colorHtml = '';
+      let savedMakeupHtml = '';
       if (activeHairSub === 'saved') {
         colorHtml = HAIR_COLORS.filter(c => state.savedColors.includes(c.id)).map(renderHairColorCard).join('');
+        const savedMk = MAKEUP.filter(mk => (state.savedMakeup || []).includes(mk.id) && makeupMatchesQuery(mk, q) && (hairCharFilter === 'all' || String(mk.character).toLowerCase() === hairCharFilter));
+        if (savedMk.length && colorHtml) colorHtml = '<div class="saved-colors-label">Hair Colors</div>' + colorHtml;
+        savedMakeupHtml = savedMk.length ? '<div class="saved-colors-label">💄 Saved Makeup (' + savedMk.length + ')</div>' + savedMk.map(mk => fitMakeupCardHtml(mk, { showWhere: true, showMap: true })).join('') : '';
       }
 
       const styleHtml = styles.map(s => {
@@ -1716,7 +1785,14 @@
         return fitStyleCardHtml(s, { showWhere: true, showMap: true });
       }).join('');
 
-      box.innerHTML = (colorHtml + styleHtml) || '<div class="empty-state">No hairstyles found. Tap ♡ on any hairstyle or color to favorite it.</div>';
+      let savedNailsHtml = '';
+      if (activeHairSub === 'saved') {
+        const savedNl = NAILS.filter(nl => (state.savedNails || []).includes(nl.id) && nailsMatchesQuery(nl, q) && (hairCharFilter === 'all' || String(nl.character).toLowerCase() === hairCharFilter));
+        savedNailsHtml = savedNl.length ? '<div class="saved-colors-label">💅 Saved Nails (' + savedNl.length + ')</div>' + savedNl.map(nl => fitNailCardHtml(nl, { showWhere: true, showMap: true })).join('') : '';
+      }
+      box.innerHTML = (colorHtml + styleHtml + savedMakeupHtml + savedNailsHtml) || '<div class="empty-state">Nothing saved yet. Tap ♡ on any hairstyle, color, makeup look or nails to favorite it.</div>';
+      wireNailCards(box, renderHairPanel);
+      wireMakeupCards(box, renderHairPanel);
     } else {
       const cols = HAIR_COLORS.filter(c => !q || c.name.toLowerCase().includes(q) || c.salon.toLowerCase().includes(q));
       box.innerHTML = cols.map(renderHairColorCard).join('');
@@ -1750,6 +1826,170 @@
     return fitColorCardHtml(c, { showMap: true });
   }
 
+
+  // ===== MAKEUP (salon makeup looks) =====
+  function makeupSalonCountText(mk) {
+    if (mk.allMakeupSalons) return 'All 13 salons';
+    return mk.salonCount + (mk.salonCount === 1 ? ' salon' : ' salons');
+  }
+  function fitMakeupCardHtml(mk, opts) {
+    opts = opts || {};
+    const saved = (state.savedMakeup || []).includes(mk.id);
+    return (
+      '<div class="fit-card fit-makeup-card" data-makeup-id="' + mk.id + '">' +
+        (mk.face
+          ? '<div class="fit-preview" data-lightbox="' + esc(mk.face) + '" data-lb-title="' + esc(mk.name) + ' — Lucia wearing it" data-lb-kind="closeup" data-lb-palette="' + esc(mk.thumb) + '" title="Click to zoom in">' +
+              '<img class="fit-img fit-face-img" src="' + esc(mk.face) + '" alt="' + esc(mk.name) + ' on Lucia" loading="lazy" decoding="async" onerror="this.hidden=true">' +
+              '<span class="palette-badge" title="Color palette"><img src="' + esc(mk.thumb) + '" alt="' + esc(mk.name) + ' makeup palette" loading="lazy" decoding="async"></span>' +
+              '<button class="fit-save heart-btn ' + (saved ? 'active' : '') + '" data-save-makeup="' + mk.id + '" title="Save makeup look">' + (saved ? '&#9829;' : '&#9825;') + '</button>' +
+            '</div>'
+          : '<div class="fit-preview" data-lightbox="' + esc(mk.thumb) + '" data-lb-title="' + esc(mk.name) + ' (makeup palette)" data-lb-kind="closeup" title="Click to zoom in">' +
+              '<img class="fit-img fit-swatch-img" src="' + esc(mk.thumb) + '" alt="' + esc(mk.name) + ' makeup palette" loading="lazy" decoding="async" onerror="this.hidden=true">' +
+              '<button class="fit-save heart-btn ' + (saved ? 'active' : '') + '" data-save-makeup="' + mk.id + '" title="Save makeup look">' + (saved ? '&#9829;' : '&#9825;') + '</button>' +
+            '</div>') +
+        '<div class="fit-name">' + esc(mk.name) + '</div>' +
+        '<div class="fit-meta"><span class="fit-stores">&#9678; ' + esc(makeupSalonCountText(mk)) + '</span><span class="price-tag">' + (mk.price == null ? 'Price n/a' : '$' + mk.price) + '</span></div>' +
+        '<div class="fit-tags"><span class="tag ' + String(mk.character || '').toLowerCase() + '">' + esc(mk.character) + '</span><span class="tag makeup-tag">Makeup</span>' +
+          (mk.unlock ? '<span class="tag gold">📖 Magazine</span>' : '') + (mk.exclusive ? '<span class="tag">Exclusive</span>' : '') + '</div>' +
+        (opts.showWhere ? '<div class="fit-where">' + esc(mk.salonNames.join(', ')) + '</div>' : '') +
+        (mk.unlock && opts.showWhere ? '<div class="fit-where makeup-unlock">📖 ' + esc(mk.unlock.text) + (mk.unlock.where ? ' Magazine: ' + esc(mk.unlock.where) + '.' : '') + '</div>' : '') +
+        (opts.showMap ? '<div class="fit-actions"><button class="sm-btn primary" data-locate-makeup="' + mk.id + '">Show Salons on Map</button></div>' : '') +
+      '</div>'
+    );
+  }
+  function makeupMatchesFilter(mk, f) {
+    if (f === 'magazine') return !!mk.unlock;
+    if (f === 'allsalons') return !!mk.allMakeupSalons;
+    if (f === 'exclusive') return !!mk.exclusive;
+    return true;
+  }
+  function makeupMatchesQuery(mk, q) {
+    if (!q) return true;
+    const hay = (mk.name + ' ' + mk.salonNames.join(' ') + ' makeup' + (mk.unlock ? ' magazine unlock pout' : '')).toLowerCase();
+    return q.split(/\s+/).every(t => hay.includes(t));
+  }
+  function makeupChipsHtml(active, attr) {
+    const opts = [['all', 'All'], ['magazine', '📖 Magazine Unlocks'], ['allsalons', 'At All 13 Makeup Salons'], ['exclusive', 'Salon Exclusive']];
+    return opts.map(([v, l]) => '<button class="chip ' + (active === v ? 'active' : '') + '" ' + attr + '="' + v + '">' + l + '</button>').join('');
+  }
+  function toggleSavedMakeup(id) {
+    if (!Array.isArray(state.savedMakeup)) state.savedMakeup = [];
+    const idx = state.savedMakeup.indexOf(id);
+    if (idx === -1) { state.savedMakeup.push(id); showToast('Saved to Makeup Favorites ♥'); }
+    else { state.savedMakeup.splice(idx, 1); showToast('Removed from Makeup Favorites'); }
+    saveState();
+  }
+  function locateMakeup(id) {
+    const mk = MAKEUP.find(x => x.id === id);
+    if (!mk) return;
+    if (!activeLayers.has('haircut')) { activeLayers.add('haircut'); renderLayerList(); }
+    highlightMarkers(mk.salons.slice(), mk.name + ' makeup');
+    if (window.innerWidth <= 820) setSidebarCollapsed(true);
+  }
+  function wireMakeupCards(box, rerender) {
+    box.querySelectorAll('[data-save-makeup]').forEach(btn => {
+      btn.onclick = e => { e.stopPropagation(); toggleSavedMakeup(btn.dataset.saveMakeup); rerender(); if (rerender !== renderHairPanel) renderHairPanel(); };
+    });
+    box.querySelectorAll('[data-locate-makeup]').forEach(btn => {
+      btn.onclick = () => locateMakeup(btn.dataset.locateMakeup);
+    });
+  }
+  function openMakeupFromSearch(id) {
+    const mk = MAKEUP.find(x => x.id === id);
+    if (!mk) return;
+    closeDetailDrawer();
+    switchTab('hair');
+    $('hairSearch').value = mk.name;
+    makeupFilter = 'all';
+    $('makeupChips').querySelectorAll('.chip').forEach(b => b.classList.toggle('active', b.dataset.val === 'all'));
+    setHairSub('makeup');
+    setSidebarCollapsed(false);
+    if (!activeLayers.has('haircut')) { activeLayers.add('haircut'); renderLayerList(); }
+    highlightMarkers(mk.salons.slice(), mk.name + ' makeup');
+    const card = $('hairList').querySelector('[data-makeup-id="' + mk.id + '"]');
+    if (card) { card.classList.add('makeup-focus'); card.scrollIntoView({ block: 'center' }); }
+  }
+
+
+  // ===== NAILS (salon manicures) =====
+  function nailSalonCountText(nl) {
+    if (nl.allNailSalons) return 'All 8 nail salons';
+    return nl.salonCount + (nl.salonCount === 1 ? ' salon' : ' salons');
+  }
+  function fitNailCardHtml(nl, opts) {
+    opts = opts || {};
+    const saved = (state.savedNails || []).includes(nl.id);
+    const hand = nl.imageKind === 'hand close-up';
+    const photoNote = hand && nl.photo && !nl.photo.sameLength ? '<span class="tag">Photo: ' + esc(nl.photo.shows.replace(' Nails', '')) + '</span>' : '';
+    return (
+      '<div class="fit-card fit-nail-card" data-nail-id="' + nl.id + '">' +
+        '<div class="fit-preview" data-lightbox="' + esc(nl.thumb) + '" data-lb-title="' + esc(nl.name + ' (' + nl.type + ')') + '" data-lb-kind="closeup" title="Click to zoom in">' +
+          '<img class="fit-img' + (hand ? ' fit-nail-hand' : ' fit-swatch-img') + '" src="' + esc(nl.thumb) + '" alt="' + esc(nl.name + ' ' + nl.type) + '" loading="lazy" decoding="async" onerror="this.hidden=true">' +
+          '<button class="fit-save heart-btn ' + (saved ? 'active' : '') + '" data-save-nail="' + nl.id + '" title="Save nails">' + (saved ? '&#9829;' : '&#9825;') + '</button>' +
+        '</div>' +
+        '<div class="fit-name">' + esc(nl.name) + '</div>' +
+        '<div class="fit-meta"><span class="fit-stores">&#9678; ' + esc(nailSalonCountText(nl)) + '</span><span class="price-tag">' + (nl.price == null ? 'Price n/a' : '$' + nl.price) + '</span></div>' +
+        '<div class="fit-tags"><span class="tag ' + String(nl.character || '').toLowerCase() + '">' + esc(nl.character) + '</span><span class="tag nail-tag">' + esc(nl.type) + '</span>' +
+          (nl.exclusive ? '<span class="tag">Exclusive</span>' : '') + photoNote + '</div>' +
+        (opts.showWhere ? '<div class="fit-where">' + esc(nl.salonNames.join(', ')) + '</div>' : '') +
+        (opts.showMap ? '<div class="fit-actions"><button class="sm-btn primary" data-locate-nail="' + nl.id + '">Show Salons on Map</button></div>' : '') +
+      '</div>'
+    );
+  }
+  function nailsMatchesFilter(nl, f) {
+    if (f === 'short') return nl.length === 'Short';
+    if (f === 'long') return nl.length === 'Long';
+    if (f === 'special') return nl.length === 'Special';
+    if (f === 'allsalons') return !!nl.allNailSalons;
+    if (f === 'exclusive') return !!nl.exclusive;
+    return true;
+  }
+  function nailsMatchesQuery(nl, q) {
+    if (!q) return true;
+    const hay = (nl.name + ' ' + nl.type + ' ' + nl.salonNames.join(' ') + ' nails manicure').toLowerCase();
+    return q.split(/\s+/).every(t => hay.includes(t));
+  }
+  function nailsChipsHtml(active, attr) {
+    const opts = [['all', 'All'], ['short', 'Short'], ['long', 'Long'], ['special', 'Special'], ['allsalons', 'At All 8 Nail Salons'], ['exclusive', 'Salon Exclusive']];
+    return opts.map(([v, l]) => '<button class="chip ' + (active === v ? 'active' : '') + '" ' + attr + '="' + v + '">' + l + '</button>').join('');
+  }
+  function toggleSavedNail(id) {
+    if (!Array.isArray(state.savedNails)) state.savedNails = [];
+    const idx = state.savedNails.indexOf(id);
+    if (idx === -1) { state.savedNails.push(id); showToast('Saved to Nails Favorites ♥'); }
+    else { state.savedNails.splice(idx, 1); showToast('Removed from Nails Favorites'); }
+    saveState();
+  }
+  function locateNail(id) {
+    const nl = NAILS.find(x => x.id === id);
+    if (!nl) return;
+    if (!activeLayers.has('haircut')) { activeLayers.add('haircut'); renderLayerList(); }
+    highlightMarkers(nl.salons.slice(), nl.name + ' nails');
+    if (window.innerWidth <= 820) setSidebarCollapsed(true);
+  }
+  function wireNailCards(box, rerender) {
+    box.querySelectorAll('[data-save-nail]').forEach(btn => {
+      btn.onclick = e => { e.stopPropagation(); toggleSavedNail(btn.dataset.saveNail); rerender(); if (rerender !== renderHairPanel) renderHairPanel(); };
+    });
+    box.querySelectorAll('[data-locate-nail]').forEach(btn => {
+      btn.onclick = () => locateNail(btn.dataset.locateNail);
+    });
+  }
+  function openNailFromSearch(id) {
+    const nl = NAILS.find(x => x.id === id);
+    if (!nl) return;
+    closeDetailDrawer();
+    switchTab('hair');
+    $('hairSearch').value = nl.name;
+    nailsFilter = 'all';
+    $('nailsChips').querySelectorAll('.chip').forEach(b => b.classList.toggle('active', b.dataset.val === 'all'));
+    setHairSub('nails');
+    setSidebarCollapsed(false);
+    if (!activeLayers.has('haircut')) { activeLayers.add('haircut'); renderLayerList(); }
+    highlightMarkers(nl.salons.slice(), nl.name + ' nails');
+    const card = $('hairList').querySelector('[data-nail-id="' + nl.id + '"]');
+    if (card) { card.classList.add('nail-focus'); card.scrollIntoView({ block: 'center' }); }
+  }
 
   // ===== CLOTHES CATALOG =====
   function renderClothCardHtml(it, compactStoreMode) {
@@ -2033,6 +2273,8 @@
   function searchCategoryLabel(cat) {
     if (cat === '__place') return 'Town / County';
     if (cat === '__custom') return 'Custom Pin';
+    if (cat === '__makeup') return 'Makeup';
+    if (cat === '__nails') return 'Nails';
     return layerMeta(cat).label;
   }
   function searchIconHtml(meta) {
@@ -2054,6 +2296,16 @@
       idx.push({ kind: 'marker', id: m.id, x: m.x, y: m.y, name, n: name.toLowerCase(), cat: m.category, catText: catText.toLowerCase(),
         region, r: region.toLowerCase(), reward, rw: reward.toLowerCase(), b: body.toLowerCase(),
         type: m.salonType || (m.chapter ? m.chapter + ' Safehouse' : '') || m.gang || m.robberyType || m.storyType || (m.stockTier ? m.stockTier + ' Guns' : '') || m.venueType || '' });
+    }
+    for (const mk of MAKEUP) {
+      const region = mk.salonCount + (mk.salonCount === 1 ? ' salon: ' : ' salons: ') + mk.salonNames.join(', ');
+      idx.push({ kind: 'makeup', id: mk.id, name: mk.name, n: mk.name.toLowerCase(), cat: '__makeup', catText: 'makeup make-up makeup look salon makeup lucia' + (mk.unlock ? ' magazine unlock' : ''),
+        region, r: mk.salonNames.join(' ').toLowerCase(), reward: mk.price == null ? '' : '$' + mk.price, rw: '', b: (mk.unlock ? 'pout no. 93 magazine ' + (mk.unlock.where || '') : '').toLowerCase(), type: 'Makeup' });
+    }
+    for (const nl of NAILS) {
+      const region = nl.salonCount + (nl.salonCount === 1 ? ' salon: ' : ' salons: ') + nl.salonNames.join(', ');
+      idx.push({ kind: 'nails', id: nl.id, name: nl.name + ' (' + nl.length + ')', n: (nl.name + ' ' + nl.length).toLowerCase(), cat: '__nails', catText: 'nails nail manicure manicures salon lucia ' + nl.type.toLowerCase(),
+        region, r: nl.salonNames.join(' ').toLowerCase(), reward: nl.price == null ? '' : '$' + nl.price, rw: '', b: '', type: nl.type });
     }
     for (const p of PLACES) {
       const name = String(p.name || '');
@@ -2107,11 +2359,11 @@
     return out.slice(0, limit || 20).map(o => o.it);
   }
   function searchHitHtml(it) {
-    const isPlace = it.kind === 'place', isCustom = it.kind === 'custom';
-    const meta = isPlace || isCustom ? null : layerMeta(it.cat);
+    const isPlace = it.kind === 'place', isCustom = it.kind === 'custom', isMakeup = it.kind === 'makeup', isNails = it.kind === 'nails';
+    const meta = isPlace || isCustom || isMakeup || isNails ? null : layerMeta(it.cat);
     const cp = isCustom ? (state.customPins.find(p => p.id === it.id) || {}) : null;
-    const color = isPlace ? SEARCH_PLACE_COLOR : (isCustom ? (cp.color || '#ff4f8b') : meta.color);
-    const icon = isPlace ? '<span class="gsearch-emoji">📍</span>' : (isCustom ? customPinIconHtml(cp.icon || 'pin') : searchIconHtml(meta));
+    const color = isPlace ? SEARCH_PLACE_COLOR : (isMakeup ? '#ff5c8a' : (isNails ? '#e07ab5' : (isCustom ? (cp.color || '#ff4f8b') : meta.color)));
+    const icon = isPlace ? '<span class="gsearch-emoji">📍</span>' : (isMakeup ? '<span class="gsearch-emoji">💄</span>' : (isNails ? '<span class="gsearch-emoji">💅</span>' : (isCustom ? customPinIconHtml(cp.icon || 'pin') : searchIconHtml(meta))));
     const snippet = [];
     if (it.region) snippet.push(it.region);
     if (it.reward) snippet.push('🎁 ' + it.reward);
@@ -2134,6 +2386,8 @@
     return '<div class="gsearch-count">' + hits.length + (hits.length >= lim ? '+' : '') + ' result' + (hits.length === 1 ? '' : 's') + '</div>' + hits.map(searchHitHtml).join('');
   }
   function goToSearchHit(kind, id) {
+    if (kind === 'makeup') { openMakeupFromSearch(id); return; }
+    if (kind === 'nails') { openNailFromSearch(id); return; }
     if (kind === 'custom') { openCustomPinDetail(id); renderAllMarkers(); return; }
     if (kind === 'place') {
       const p = PLACES.find(x => 'place:' + x.name === id);
@@ -2213,7 +2467,7 @@
   function updateBadges() {
     $('favCountPill').textContent = state.favMarkers.length;
     $('favStoresCnt').textContent = state.favMarkers.length;
-    $('savedHairCount').textContent = state.savedHair.length + state.savedColors.length;
+    $('savedHairCount').textContent = state.savedHair.length + state.savedColors.length + (state.savedMakeup || []).length + (state.savedNails || []).length;
     $('favClothesCount').textContent = state.favClothes.length;
 
     const ob = $('outfitsBadge');
@@ -2276,6 +2530,20 @@
       };
     });
     $('hairSearch').oninput = renderHairPanel;
+    $('nailsChips').querySelectorAll('.chip').forEach(btn => {
+      btn.onclick = () => {
+        nailsFilter = btn.dataset.val;
+        $('nailsChips').querySelectorAll('.chip').forEach(b => b.classList.toggle('active', b === btn));
+        renderHairPanel();
+      };
+    });
+    $('makeupChips').querySelectorAll('.chip').forEach(btn => {
+      btn.onclick = () => {
+        makeupFilter = btn.dataset.val;
+        $('makeupChips').querySelectorAll('.chip').forEach(b => b.classList.toggle('active', b === btn));
+        renderHairPanel();
+      };
+    });
     $('hairCharChips').querySelectorAll('.chip').forEach(btn => {
       btn.onclick = () => {
         hairCharFilter = btn.dataset.val;
@@ -2440,13 +2708,13 @@
   }
 
   // ===== PHOTO LIGHTBOX =====
-  function openLightbox(src, title, kind) {
+  function openLightbox(src, title, kind, palette) {
     let box = $('lightbox');
     if (!box) {
       box = document.createElement('div');
       box.id = 'lightbox';
       box.className = 'lightbox hidden';
-      box.innerHTML = '<button class="lightbox-close" aria-label="Close">&times;</button><div class="lightbox-stage"><img alt=""></div><div class="lightbox-caption"></div>';
+      box.innerHTML = '<button class="lightbox-close" aria-label="Close">&times;</button><div class="lightbox-stage"><img alt=""></div><div class="lightbox-palette hidden"><img alt=""><span>Color palette</span></div><div class="lightbox-caption"></div>';
       document.body.appendChild(box);
       box.addEventListener('click', e => { if (e.target === box || e.target.closest('.lightbox-close')) closeLightbox(); });
     }
@@ -2454,6 +2722,10 @@
     img.src = src;
     img.alt = title || '';
     box.querySelector('.lightbox-stage').classList.toggle('hair', kind === 'hair');
+    box.querySelector('.lightbox-stage').classList.toggle('closeup', kind === 'closeup');
+    const pal = box.querySelector('.lightbox-palette');
+    if (palette) { pal.querySelector('img').src = palette; pal.querySelector('img').alt = (title || '') + ' color palette'; pal.classList.remove('hidden'); }
+    else { pal.classList.add('hidden'); pal.querySelector('img').removeAttribute('src'); }
     box.querySelector('.lightbox-caption').textContent = title || '';
     box.classList.remove('hidden');
   }
@@ -2463,7 +2735,7 @@
     const t = e.target.closest('[data-lightbox]');
     if (!t) return;
     e.preventDefault(); e.stopPropagation();
-    openLightbox(t.dataset.lightbox, t.dataset.lbTitle, t.dataset.lbKind);
+    openLightbox(t.dataset.lightbox, t.dataset.lbTitle, t.dataset.lbKind, t.dataset.lbPalette);
   }, true);
   document.addEventListener('keydown', e => { if (e.key === 'Escape') closeLightbox(); });
 
@@ -2800,12 +3072,14 @@
 
     if (window.innerWidth <= 820) setSidebarCollapsed(true);
 
-    const [markers, hair, clothing, unlocks, places] = await Promise.all([
+    const [markers, hair, clothing, unlocks, places, makeup, nails] = await Promise.all([
       fetch('data/markers.json').then(r => r.json()),
       fetch('data/hair.json').then(r => r.json()),
       fetch('data/clothing.json').then(r => r.json()),
       fetch('data/unlocks.json').then(r => r.json()).catch(() => null),
       fetch('data/places.json').then(r => r.json()).catch(() => []),
+      fetch('data/makeup.json').then(r => r.json()).catch(() => null),
+      fetch('data/nails.json').then(r => r.json()).catch(() => null),
     ]);
     if (unlocks) {
       MAG_STYLES = unlocks.magazineStyles || [];
@@ -2820,6 +3094,20 @@
     HAIR_COLORS = hair.colors;
     CLOTHING_ITEMS = clothing.items;
     CLOTHING_STORES = clothing.stores;
+    if (makeup) {
+      MAKEUP = makeup.items || [];
+      MAKEUP_SALONS = makeup.salons || [];
+      MAKEUP_SALONS.forEach(s => MAKEUP_SALON_MAP.set(s.id, s));
+      if ($('makeupSubCount')) $('makeupSubCount').textContent = MAKEUP.length;
+    }
+    if (nails) {
+      NAILS = nails.items || [];
+      NAIL_SALONS = nails.salons || [];
+      if ($('nailsSubCount')) $('nailsSubCount').textContent = NAILS.length;
+    }
+    if (!Array.isArray(state.savedNails)) state.savedNails = [];
+    if (!Array.isArray(state.savedMakeup)) state.savedMakeup = [];
+    SEARCH_INDEX = null;
     indexUnlocks();
 
     const sel = $('clothStoreFilter');

@@ -1667,3 +1667,35 @@ html, body {
   letter-spacing: 0.3px;
   font-size: 12px;
 }
+
+/* ===== Makeup section (Part B) ===== */
+#hairSubTabs .sub-tab { padding: 6px 3px; font-size: 11px; }
+.fit-makeup-card .fit-preview { background: #0f1322; }
+.tag.makeup-tag { background: rgba(255,92,138,0.16); color: #ff8fb0; border: 1px solid rgba(255,92,138,0.35); }
+.makeup-note { grid-column: 1 / -1; font-size: 11px; color: #a7afc2; line-height: 1.35; margin: 0 0 2px; }
+.makeup-unlock { color: #e8c872; }
+.fit-makeup-card.makeup-focus { outline: 2px solid #ff5c8a; outline-offset: 1px; }
+#drawerSalonTabs .sub-tab { padding: 6px 3px; font-size: 10.5px; }
+#hairSubTabs { flex-wrap: wrap; }
+#hairSubTabs .sub-tab { flex: 1 1 auto; padding: 6px 6px; }
+.fit-makeup-card .fit-meta { flex-wrap: wrap; row-gap: 1px; }
+.fit-makeup-card .fit-stores { white-space: normal; }
+.fit-makeup-card .price-tag { white-space: nowrap; }
+
+/* ===== Nails + makeup face close-ups ===== */
+.fit-face-img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.palette-badge { position: absolute; left: 6px; bottom: 6px; width: 34%; max-width: 62px; aspect-ratio: 1 / 1; border-radius: 6px; overflow: hidden; border: 1.5px solid rgba(255,255,255,0.75); box-shadow: 0 2px 8px rgba(0,0,0,0.55); background: #0f1322; }
+.palette-badge img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.lightbox-palette { display: flex; align-items: center; gap: 10px; margin-top: 8px; color: #d5dbe8; font-size: 12px; font-weight: 700; }
+.lightbox-palette.hidden { display: none; }
+.lightbox-palette img { width: 84px; height: 84px; object-fit: cover; border-radius: 8px; border: 1px solid rgba(255,255,255,0.35); background: #0f1322; }
+.fit-nail-card .fit-preview { background: #12151f; }
+.fit-nail-hand { width: 100%; height: 100%; object-fit: cover; display: block; }
+.tag.nail-tag { background: rgba(224,122,181,0.16); color: #f0a6d0; border: 1px solid rgba(224,122,181,0.35); }
+.fit-nail-card.nail-focus { outline: 2px solid #e07ab5; outline-offset: 1px; }
+.fit-nail-card .fit-meta { flex-wrap: wrap; row-gap: 1px; }
+.fit-nail-card .fit-stores { white-space: normal; }
+.fit-nail-card .price-tag { white-space: nowrap; }
+#drawerSalonTabs { flex-wrap: wrap; }
+.lightbox-stage.closeup { width: min(92vw, 620px); aspect-ratio: 1 / 1; position: relative; }
+.lightbox-stage.closeup img { position: absolute; inset: 0; width: 100%; height: 100%; max-height: none; object-fit: contain; transform: none; }

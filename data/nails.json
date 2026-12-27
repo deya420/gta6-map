@@ -1,0 +1,3263 @@
+{
+ "source": "gtafits.com/items/manicure item pages, fetched Dec 27, 2026",
+ "imageNote": "gtafits.com publishes flat design swatches for manicures, not hand photos. Close-up hand photos come from in-game nail-menu screenshots published by GameRant (46 designs) and Magic Game World (Luxe Gold Floral). Designs with no public hand photo keep the gtafits swatch.",
+ "items": [
+  {
+   "id": "nail-001",
+   "name": "Abstract Silver",
+   "slug": "abstract-silver",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 135,
+   "colors": [
+    "Gray",
+    "White"
+   ],
+   "salons": [
+    "haircut-001"
+   ],
+   "salonNames": [
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-001.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (abstract-silver.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/abstract-silver"
+  },
+  {
+   "id": "nail-002",
+   "name": "Abstract Silver",
+   "slug": "abstract-silver-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 110,
+   "colors": [
+    "Black",
+    "Gray"
+   ],
+   "salons": [
+    "haircut-001"
+   ],
+   "salonNames": [
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-002.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (abstract-silver.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/abstract-silver-short-nails"
+  },
+  {
+   "id": "nail-003",
+   "name": "Black & Silver Snakeskin",
+   "slug": "black-and-silver-snakeskin",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 120,
+   "colors": [
+    "Black",
+    "Gray"
+   ],
+   "salons": [
+    "haircut-019"
+   ],
+   "salonNames": [
+    "Onyx Salon"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-003.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (black-and-silver-snakeskin.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/black-and-silver-snakeskin"
+  },
+  {
+   "id": "nail-004",
+   "name": "Black & Silver Snakeskin",
+   "slug": "black-and-silver-snakeskin-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 95,
+   "colors": [
+    "Black",
+    "Gray"
+   ],
+   "salons": [
+    "haircut-019"
+   ],
+   "salonNames": [
+    "Onyx Salon"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-004.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (black-and-silver-snakeskin.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/black-and-silver-snakeskin-short-nails"
+  },
+  {
+   "id": "nail-005",
+   "name": "Black & White Moons",
+   "slug": "black-and-white-moons",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 95,
+   "colors": [
+    "Black",
+    "White"
+   ],
+   "salons": [
+    "haircut-016"
+   ],
+   "salonNames": [
+    "A Better You"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-005.webp",
+   "imageKind": "design swatch",
+   "photoSource": "gtafits.com/items/black-and-white-moons",
+   "photo": null,
+   "dataSource": "gtafits.com/items/black-and-white-moons"
+  },
+  {
+   "id": "nail-006",
+   "name": "Black & White Moons",
+   "slug": "black-and-white-moons-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 70,
+   "colors": [
+    "Black",
+    "White"
+   ],
+   "salons": [
+    "haircut-016"
+   ],
+   "salonNames": [
+    "A Better You"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-006.webp",
+   "imageKind": "design swatch",
+   "photoSource": "gtafits.com/items/black-and-white-moons-short-nails",
+   "photo": null,
+   "dataSource": "gtafits.com/items/black-and-white-moons-short-nails"
+  },
+  {
+   "id": "nail-007",
+   "name": "Black Checkered L Script",
+   "slug": "black-checkered-l-script",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 90,
+   "colors": [
+    "Black",
+    "Brown"
+   ],
+   "salons": [
+    "haircut-001"
+   ],
+   "salonNames": [
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-007.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (black-checkered-l-script.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/black-checkered-l-script"
+  },
+  {
+   "id": "nail-008",
+   "name": "Black Checkered L Script",
+   "slug": "black-checkered-l-script-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 75,
+   "colors": [
+    "Black",
+    "Brown"
+   ],
+   "salons": [
+    "haircut-001"
+   ],
+   "salonNames": [
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-008.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (black-checkered-l-script.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/black-checkered-l-script-short-nails"
+  },
+  {
+   "id": "nail-009",
+   "name": "Black Drip French Tips",
+   "slug": "black-drip-french-tips",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 75,
+   "colors": [
+    "Black",
+    "Red"
+   ],
+   "salons": [
+    "haircut-011"
+   ],
+   "salonNames": [
+    "Fabiola’s Unisex Salon"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-009.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (black-drip-french-tips.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/black-drip-french-tips"
+  },
+  {
+   "id": "nail-010",
+   "name": "Black Flames",
+   "slug": "black-flames",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 100,
+   "colors": [
+    "Black",
+    "Brown"
+   ],
+   "salons": [
+    "haircut-001"
+   ],
+   "salonNames": [
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-010.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (black-flames.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/black-flames"
+  },
+  {
+   "id": "nail-011",
+   "name": "Black Flames",
+   "slug": "black-flames-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 85,
+   "colors": [
+    "Black",
+    "Brown"
+   ],
+   "salons": [
+    "haircut-001"
+   ],
+   "salonNames": [
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-011.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (black-flames.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/black-flames-short-nails"
+  },
+  {
+   "id": "nail-012",
+   "name": "Black French Tips",
+   "slug": "black-french-tips",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 65,
+   "colors": [
+    "Black",
+    "Brown"
+   ],
+   "salons": [
+    "haircut-006"
+   ],
+   "salonNames": [
+    "Hair By Clair"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-012.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (black-french-tips.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/black-french-tips"
+  },
+  {
+   "id": "nail-013",
+   "name": "Black Gel",
+   "slug": "black-gel",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 70,
+   "colors": [
+    "Black"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-011",
+    "haircut-015",
+    "haircut-006",
+    "haircut-019",
+    "haircut-014",
+    "haircut-010",
+    "haircut-001"
+   ],
+   "salonNames": [
+    "A Better You",
+    "Fabiola’s Unisex Salon",
+    "Gabriel Wexler",
+    "Hair By Clair",
+    "Onyx Salon",
+    "Oomph!",
+    "Salon Belle",
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 8,
+   "allNailSalons": true,
+   "exclusive": false,
+   "thumb": "images/nails/nail-013.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (black-gel.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/black-gel"
+  },
+  {
+   "id": "nail-014",
+   "name": "Black Gel",
+   "slug": "black-gel-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 45,
+   "colors": [
+    "Black"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-011",
+    "haircut-015",
+    "haircut-006",
+    "haircut-019",
+    "haircut-014",
+    "haircut-010",
+    "haircut-001"
+   ],
+   "salonNames": [
+    "A Better You",
+    "Fabiola’s Unisex Salon",
+    "Gabriel Wexler",
+    "Hair By Clair",
+    "Onyx Salon",
+    "Oomph!",
+    "Salon Belle",
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 8,
+   "allNailSalons": true,
+   "exclusive": false,
+   "thumb": "images/nails/nail-014.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (black-gel.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/black-gel-short-nails"
+  },
+  {
+   "id": "nail-015",
+   "name": "Black Heart French Tips",
+   "slug": "black-heart-french-tips",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 120,
+   "colors": [
+    "Black",
+    "Red"
+   ],
+   "salons": [
+    "haircut-011"
+   ],
+   "salonNames": [
+    "Fabiola’s Unisex Salon"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-015.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (black-heart-french-tips.jpg)",
+   "photo": {
+    "shows": "Long Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/black-heart-french-tips"
+  },
+  {
+   "id": "nail-016",
+   "name": "Black Lace",
+   "slug": "black-lace",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 120,
+   "colors": [
+    "Black",
+    "Brown"
+   ],
+   "salons": [
+    "haircut-006"
+   ],
+   "salonNames": [
+    "Hair By Clair"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-016.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (black-lace.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/black-lace"
+  },
+  {
+   "id": "nail-017",
+   "name": "Black Lace",
+   "slug": "black-lace-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 95,
+   "colors": [
+    "Black",
+    "Brown"
+   ],
+   "salons": [
+    "haircut-006"
+   ],
+   "salonNames": [
+    "Hair By Clair"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-017.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (black-lace.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/black-lace-short-nails"
+  },
+  {
+   "id": "nail-018",
+   "name": "Black Stars",
+   "slug": "black-stars",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 100,
+   "colors": [
+    "Black",
+    "Brown"
+   ],
+   "salons": [
+    "haircut-001"
+   ],
+   "salonNames": [
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-018.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (black-stars.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/black-stars"
+  },
+  {
+   "id": "nail-019",
+   "name": "Black Stars",
+   "slug": "black-stars-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 75,
+   "colors": [
+    "Beige",
+    "Black"
+   ],
+   "salons": [
+    "haircut-001"
+   ],
+   "salonNames": [
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-019.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (black-stars.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/black-stars-short-nails"
+  },
+  {
+   "id": "nail-020",
+   "name": "Brown Tortoiseshell",
+   "slug": "brown-tortoiseshell",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 90,
+   "colors": [
+    "Black"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-010"
+   ],
+   "salonNames": [
+    "A Better You",
+    "Salon Belle"
+   ],
+   "salonCount": 2,
+   "allNailSalons": false,
+   "exclusive": false,
+   "thumb": "images/nails/nail-020.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (brown-tortoiseshell.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/brown-tortoiseshell"
+  },
+  {
+   "id": "nail-021",
+   "name": "Brown Tortoiseshell",
+   "slug": "brown-tortoiseshell-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 65,
+   "colors": [
+    "Black"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-010"
+   ],
+   "salonNames": [
+    "A Better You",
+    "Salon Belle"
+   ],
+   "salonCount": 2,
+   "allNailSalons": false,
+   "exclusive": false,
+   "thumb": "images/nails/nail-021.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (brown-tortoiseshell.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/brown-tortoiseshell-short-nails"
+  },
+  {
+   "id": "nail-022",
+   "name": "Celestial Gold",
+   "slug": "celestial-gold",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 95,
+   "colors": [
+    "Brown"
+   ],
+   "salons": [
+    "haircut-001"
+   ],
+   "salonNames": [
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-022.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (celestial-gold.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/celestial-gold"
+  },
+  {
+   "id": "nail-023",
+   "name": "Celestial Gold French Tips",
+   "slug": "celestial-gold-french-tips",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 140,
+   "colors": [
+    "Brown"
+   ],
+   "salons": [
+    "haircut-001"
+   ],
+   "salonNames": [
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-023.webp",
+   "imageKind": "design swatch",
+   "photoSource": "gtafits.com/items/celestial-gold-french-tips",
+   "photo": null,
+   "dataSource": "gtafits.com/items/celestial-gold-french-tips"
+  },
+  {
+   "id": "nail-024",
+   "name": "Cherries & Leopard Print",
+   "slug": "cherries-and-leopard-print",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 85,
+   "colors": [
+    "Black",
+    "Brown"
+   ],
+   "salons": [
+    "haircut-010",
+    "haircut-001"
+   ],
+   "salonNames": [
+    "Salon Belle",
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 2,
+   "allNailSalons": false,
+   "exclusive": false,
+   "thumb": "images/nails/nail-024.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (cherries-and-leopard-print.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/cherries-and-leopard-print"
+  },
+  {
+   "id": "nail-025",
+   "name": "Cherries & Tortoiseshell",
+   "slug": "cherries-and-tortoiseshell",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 75,
+   "colors": [
+    "Brown"
+   ],
+   "salons": [
+    "haircut-010",
+    "haircut-001"
+   ],
+   "salonNames": [
+    "Salon Belle",
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 2,
+   "allNailSalons": false,
+   "exclusive": false,
+   "thumb": "images/nails/nail-025.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (cherries-and-tortoiseshell.jpg)",
+   "photo": {
+    "shows": "Long Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/cherries-and-tortoiseshell"
+  },
+  {
+   "id": "nail-026",
+   "name": "Cherry Red Gel",
+   "slug": "cherry-red-gel",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 70,
+   "colors": [
+    "Red"
+   ],
+   "salons": [
+    "haircut-015"
+   ],
+   "salonNames": [
+    "Gabriel Wexler"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-026.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (cherry-red-gel.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/cherry-red-gel"
+  },
+  {
+   "id": "nail-027",
+   "name": "Cherry Red Gel",
+   "slug": "cherry-red-gel-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 45,
+   "colors": [
+    "Red"
+   ],
+   "salons": [
+    "haircut-015"
+   ],
+   "salonNames": [
+    "Gabriel Wexler"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-027.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (cherry-red-gel.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/cherry-red-gel-short-nails"
+  },
+  {
+   "id": "nail-028",
+   "name": "Chrome Fawn",
+   "slug": "chrome-fawn",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 95,
+   "colors": [
+    "Gray",
+    "Pink",
+    "White"
+   ],
+   "salons": [
+    "haircut-011",
+    "haircut-010"
+   ],
+   "salonNames": [
+    "Fabiola’s Unisex Salon",
+    "Salon Belle"
+   ],
+   "salonCount": 2,
+   "allNailSalons": false,
+   "exclusive": false,
+   "thumb": "images/nails/nail-028.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (chrome-fawn.jpg)",
+   "photo": {
+    "shows": "Long Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/chrome-fawn"
+  },
+  {
+   "id": "nail-029",
+   "name": "Chrome Fawn",
+   "slug": "chrome-fawn-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 70,
+   "colors": [
+    "Brown",
+    "Pink",
+    "White"
+   ],
+   "salons": [
+    "haircut-011",
+    "haircut-010"
+   ],
+   "salonNames": [
+    "Fabiola’s Unisex Salon",
+    "Salon Belle"
+   ],
+   "salonCount": 2,
+   "allNailSalons": false,
+   "exclusive": false,
+   "thumb": "images/nails/nail-029.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (chrome-fawn.jpg)",
+   "photo": {
+    "shows": "Long Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/chrome-fawn-short-nails"
+  },
+  {
+   "id": "nail-030",
+   "name": "Donut Glaze & Strawberries",
+   "slug": "donut-glaze-and-strawberries",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 120,
+   "colors": [
+    "Beige",
+    "Red"
+   ],
+   "salons": [
+    "haircut-016"
+   ],
+   "salonNames": [
+    "A Better You"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-030.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (donut-glaze-and-strawberries.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/donut-glaze-and-strawberries"
+  },
+  {
+   "id": "nail-031",
+   "name": "Donut Glaze & Strawberries",
+   "slug": "donut-glaze-and-strawberries-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 75,
+   "colors": [
+    "Beige",
+    "White"
+   ],
+   "salons": [
+    "haircut-016"
+   ],
+   "salonNames": [
+    "A Better You"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-031.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (donut-glaze-and-strawberries.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/donut-glaze-and-strawberries-short-nails"
+  },
+  {
+   "id": "nail-032",
+   "name": "Dusty Pink French Tips",
+   "slug": "dusty-pink-french-tips",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 90,
+   "colors": [
+    "Beige",
+    "Gray",
+    "Pink"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-015"
+   ],
+   "salonNames": [
+    "A Better You",
+    "Gabriel Wexler"
+   ],
+   "salonCount": 2,
+   "allNailSalons": false,
+   "exclusive": false,
+   "thumb": "images/nails/nail-032.webp",
+   "imageKind": "design swatch",
+   "photoSource": "gtafits.com/items/dusty-pink-french-tips",
+   "photo": null,
+   "dataSource": "gtafits.com/items/dusty-pink-french-tips"
+  },
+  {
+   "id": "nail-033",
+   "name": "Earthy Mix 'N' Match",
+   "slug": "earthy-mix-n-match",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 150,
+   "colors": [
+    "Brown",
+    "Pink"
+   ],
+   "salons": [
+    "haircut-011"
+   ],
+   "salonNames": [
+    "Fabiola’s Unisex Salon"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-033.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (earthy-mix-n-match.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/earthy-mix-n-match"
+  },
+  {
+   "id": "nail-034",
+   "name": "Earthy Mix 'N' Match",
+   "slug": "earthy-mix-n-match-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 125,
+   "colors": [
+    "Brown"
+   ],
+   "salons": [
+    "haircut-011"
+   ],
+   "salonNames": [
+    "Fabiola’s Unisex Salon"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-034.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (earthy-mix-n-match.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/earthy-mix-n-match-short-nails"
+  },
+  {
+   "id": "nail-035",
+   "name": "French Manicure",
+   "slug": "french-manicure",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 90,
+   "colors": [
+    "Brown",
+    "White"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-015",
+    "haircut-006",
+    "haircut-019",
+    "haircut-014",
+    "haircut-010"
+   ],
+   "salonNames": [
+    "A Better You",
+    "Gabriel Wexler",
+    "Hair By Clair",
+    "Onyx Salon",
+    "Oomph!",
+    "Salon Belle"
+   ],
+   "salonCount": 6,
+   "allNailSalons": false,
+   "exclusive": false,
+   "thumb": "images/nails/nail-035.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (french-manicure.jpg)",
+   "photo": {
+    "shows": "Long Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/french-manicure"
+  },
+  {
+   "id": "nail-036",
+   "name": "French Manicure",
+   "slug": "french-manicure-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 65,
+   "colors": [
+    "Red",
+    "White"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-015",
+    "haircut-006",
+    "haircut-019",
+    "haircut-014",
+    "haircut-010"
+   ],
+   "salonNames": [
+    "A Better You",
+    "Gabriel Wexler",
+    "Hair By Clair",
+    "Onyx Salon",
+    "Oomph!",
+    "Salon Belle"
+   ],
+   "salonCount": 6,
+   "allNailSalons": false,
+   "exclusive": false,
+   "thumb": "images/nails/nail-036.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (french-manicure.jpg)",
+   "photo": {
+    "shows": "Long Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/french-manicure-short-nails"
+  },
+  {
+   "id": "nail-037",
+   "name": "Glossy Red Stars",
+   "slug": "glossy-red-stars",
+   "category": "Manicure",
+   "length": "Special",
+   "type": "Special Nails",
+   "character": "Lucia",
+   "price": null,
+   "colors": [
+    "Beige",
+    "Black"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-011",
+    "haircut-015",
+    "haircut-006",
+    "haircut-019",
+    "haircut-014",
+    "haircut-010",
+    "haircut-001"
+   ],
+   "salonNames": [
+    "A Better You",
+    "Fabiola’s Unisex Salon",
+    "Gabriel Wexler",
+    "Hair By Clair",
+    "Onyx Salon",
+    "Oomph!",
+    "Salon Belle",
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 8,
+   "allNailSalons": true,
+   "exclusive": false,
+   "thumb": "images/nails/nail-037.webp",
+   "imageKind": "design swatch",
+   "photoSource": "gtafits.com/items/glossy-red-stars",
+   "photo": null,
+   "dataSource": "gtafits.com/items/glossy-red-stars"
+  },
+  {
+   "id": "nail-038",
+   "name": "Gold French Tips",
+   "slug": "gold-french-tips",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 105,
+   "colors": [
+    "Brown",
+    "Red"
+   ],
+   "salons": [
+    "haircut-019",
+    "haircut-010"
+   ],
+   "salonNames": [
+    "Onyx Salon",
+    "Salon Belle"
+   ],
+   "salonCount": 2,
+   "allNailSalons": false,
+   "exclusive": false,
+   "thumb": "images/nails/nail-038.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (gold-french-tips-1.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/gold-french-tips"
+  },
+  {
+   "id": "nail-039",
+   "name": "Gold French Tips",
+   "slug": "gold-french-tips-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 80,
+   "colors": [
+    "Brown",
+    "Red"
+   ],
+   "salons": [
+    "haircut-011",
+    "haircut-019",
+    "haircut-010"
+   ],
+   "salonNames": [
+    "Fabiola’s Unisex Salon",
+    "Onyx Salon",
+    "Salon Belle"
+   ],
+   "salonCount": 3,
+   "allNailSalons": false,
+   "exclusive": false,
+   "thumb": "images/nails/nail-039.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (gold-french-tips-1.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/gold-french-tips-short-nails"
+  },
+  {
+   "id": "nail-040",
+   "name": "Gold Tiger Print",
+   "slug": "gold-tiger-print",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 120,
+   "colors": [
+    "Black",
+    "Brown"
+   ],
+   "salons": [
+    "haircut-019"
+   ],
+   "salonNames": [
+    "Onyx Salon"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-040.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (gold-tiger-print-1.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/gold-tiger-print"
+  },
+  {
+   "id": "nail-041",
+   "name": "Gold Tiger Print",
+   "slug": "gold-tiger-print-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 95,
+   "colors": [
+    "Black",
+    "Brown"
+   ],
+   "salons": [
+    "haircut-019"
+   ],
+   "salonNames": [
+    "Onyx Salon"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-041.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (gold-tiger-print-1.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/gold-tiger-print-short-nails"
+  },
+  {
+   "id": "nail-042",
+   "name": "Iridescent Crocodile",
+   "slug": "iridescent-crocodile",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 130,
+   "colors": [
+    "Beige",
+    "Blue"
+   ],
+   "salons": [
+    "haircut-016"
+   ],
+   "salonNames": [
+    "A Better You"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-042.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (iridescent-crocodile.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/iridescent-crocodile"
+  },
+  {
+   "id": "nail-043",
+   "name": "Iridescent Crocodile",
+   "slug": "iridescent-crocodile-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 110,
+   "colors": [
+    "Beige",
+    "White"
+   ],
+   "salons": [
+    "haircut-016"
+   ],
+   "salonNames": [
+    "A Better You"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-043.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (iridescent-crocodile.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/iridescent-crocodile-short-nails"
+  },
+  {
+   "id": "nail-044",
+   "name": "Iridescent White",
+   "slug": "iridescent-white",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 100,
+   "colors": [
+    "Beige"
+   ],
+   "salons": [
+    "haircut-015"
+   ],
+   "salonNames": [
+    "Gabriel Wexler"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-044.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (iridescent-white.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/iridescent-white"
+  },
+  {
+   "id": "nail-045",
+   "name": "Iridescent White",
+   "slug": "iridescent-white-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 75,
+   "colors": [
+    "Beige"
+   ],
+   "salons": [
+    "haircut-015"
+   ],
+   "salonNames": [
+    "Gabriel Wexler"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-045.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (iridescent-white.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/iridescent-white-short-nails"
+  },
+  {
+   "id": "nail-046",
+   "name": "Kitsch Illustration",
+   "slug": "kitsch-illustration",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 125,
+   "colors": [
+    "Brown"
+   ],
+   "salons": [
+    "haircut-014"
+   ],
+   "salonNames": [
+    "Oomph!"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-046.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (kitsch-illustration.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/kitsch-illustration"
+  },
+  {
+   "id": "nail-047",
+   "name": "Kitsch Illustration",
+   "slug": "kitsch-illustration-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 90,
+   "colors": [
+    "Red"
+   ],
+   "salons": [
+    "haircut-014"
+   ],
+   "salonNames": [
+    "Oomph!"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-047.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (kitsch-illustration.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/kitsch-illustration-short-nails"
+  },
+  {
+   "id": "nail-048",
+   "name": "Luxe Gold Floral",
+   "slug": "luxe-gold-floral",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 155,
+   "colors": [
+    "Pink",
+    "Red"
+   ],
+   "salons": [
+    "haircut-015"
+   ],
+   "salonNames": [
+    "Gabriel Wexler"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-048.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "magicgameworld.com Luxe Gold Floral nail menu screenshot",
+   "photo": {
+    "shows": "Long Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/luxe-gold-floral"
+  },
+  {
+   "id": "nail-049",
+   "name": "Merlot Red Gel",
+   "slug": "merlot-red-gel",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 70,
+   "colors": [
+    "Black"
+   ],
+   "salons": [
+    "haircut-019"
+   ],
+   "salonNames": [
+    "Onyx Salon"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-049.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (merlot-red-gelo.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/merlot-red-gel"
+  },
+  {
+   "id": "nail-050",
+   "name": "Merlot Red Gel",
+   "slug": "merlot-red-gel-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 45,
+   "colors": [
+    "Black"
+   ],
+   "salons": [
+    "haircut-019"
+   ],
+   "salonNames": [
+    "Onyx Salon"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-050.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (merlot-red-gelo.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/merlot-red-gel-short-nails"
+  },
+  {
+   "id": "nail-051",
+   "name": "Milk Gel",
+   "slug": "milk-gel",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 70,
+   "colors": [
+    "Brown"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-011",
+    "haircut-015",
+    "haircut-006",
+    "haircut-019",
+    "haircut-014",
+    "haircut-010",
+    "haircut-001"
+   ],
+   "salonNames": [
+    "A Better You",
+    "Fabiola’s Unisex Salon",
+    "Gabriel Wexler",
+    "Hair By Clair",
+    "Onyx Salon",
+    "Oomph!",
+    "Salon Belle",
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 8,
+   "allNailSalons": true,
+   "exclusive": false,
+   "thumb": "images/nails/nail-051.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (milk-gel.jpg)",
+   "photo": {
+    "shows": "Long Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/milk-gel"
+  },
+  {
+   "id": "nail-052",
+   "name": "Milk Gel",
+   "slug": "milk-gel-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 45,
+   "colors": [
+    "Red"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-011",
+    "haircut-015",
+    "haircut-006",
+    "haircut-019",
+    "haircut-014",
+    "haircut-010",
+    "haircut-001"
+   ],
+   "salonNames": [
+    "A Better You",
+    "Fabiola’s Unisex Salon",
+    "Gabriel Wexler",
+    "Hair By Clair",
+    "Onyx Salon",
+    "Oomph!",
+    "Salon Belle",
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 8,
+   "allNailSalons": true,
+   "exclusive": false,
+   "thumb": "images/nails/nail-052.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (milk-gel.jpg)",
+   "photo": {
+    "shows": "Long Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/milk-gel-short-nails"
+  },
+  {
+   "id": "nail-053",
+   "name": "Milk Gel & Gold Hearts",
+   "slug": "milk-gel-and-gold-hearts",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 110,
+   "colors": [
+    "Beige",
+    "Black",
+    "Brown"
+   ],
+   "salons": [
+    "haircut-010"
+   ],
+   "salonNames": [
+    "Salon Belle"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-053.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (milk-gel-and-gold-hearts.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/milk-gel-and-gold-hearts"
+  },
+  {
+   "id": "nail-054",
+   "name": "Milk Gel & Gold Hearts",
+   "slug": "milk-gel-and-gold-hearts-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 85,
+   "colors": [
+    "Beige",
+    "Brown"
+   ],
+   "salons": [
+    "haircut-010"
+   ],
+   "salonNames": [
+    "Salon Belle"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-054.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (milk-gel-and-gold-hearts.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/milk-gel-and-gold-hearts-short-nails"
+  },
+  {
+   "id": "nail-055",
+   "name": "Milk Sessanta Nove Knuckle",
+   "slug": "milk-sessanta-nove-knuckle",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 80,
+   "colors": [
+    "Black",
+    "White"
+   ],
+   "salons": [
+    "haircut-016"
+   ],
+   "salonNames": [
+    "A Better You"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-055.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (milk-sessanta-nove-knuckle.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/milk-sessanta-nove-knuckle"
+  },
+  {
+   "id": "nail-056",
+   "name": "Milk Sessanta Nove Knuckle",
+   "slug": "milk-sessanta-nove-knuckle-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 55,
+   "colors": [
+    "Black",
+    "White"
+   ],
+   "salons": [
+    "haircut-016"
+   ],
+   "salonNames": [
+    "A Better You"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-056.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (milk-sessanta-nove-knuckle.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/milk-sessanta-nove-knuckle-short-nails"
+  },
+  {
+   "id": "nail-057",
+   "name": "Mocha Gel",
+   "slug": "mocha-gel",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 45,
+   "colors": [
+    "Brown"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-015"
+   ],
+   "salonNames": [
+    "A Better You",
+    "Gabriel Wexler"
+   ],
+   "salonCount": 2,
+   "allNailSalons": false,
+   "exclusive": false,
+   "thumb": "images/nails/nail-057.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (mocha-gel.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/mocha-gel"
+  },
+  {
+   "id": "nail-058",
+   "name": "Monochrome Striped",
+   "slug": "monochrome-striped",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 135,
+   "colors": [
+    "Black"
+   ],
+   "salons": [
+    "haircut-006"
+   ],
+   "salonNames": [
+    "Hair By Clair"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-058.webp",
+   "imageKind": "design swatch",
+   "photoSource": "gtafits.com/items/monochrome-striped",
+   "photo": null,
+   "dataSource": "gtafits.com/items/monochrome-striped"
+  },
+  {
+   "id": "nail-059",
+   "name": "Ombré Blue & Clouds",
+   "slug": "ombre-blue-and-clouds",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 150,
+   "colors": [
+    "Blue",
+    "Orange",
+    "White"
+   ],
+   "salons": [
+    "haircut-011"
+   ],
+   "salonNames": [
+    "Fabiola’s Unisex Salon"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-059.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (ombre-blue-and-clouds.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/ombre-blue-and-clouds"
+  },
+  {
+   "id": "nail-060",
+   "name": "Ombré Blue & Clouds",
+   "slug": "ombre-blue-and-clouds-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 125,
+   "colors": [
+    "Blue",
+    "Gray",
+    "Orange"
+   ],
+   "salons": [
+    "haircut-011"
+   ],
+   "salonNames": [
+    "Fabiola’s Unisex Salon"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-060.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (ombre-blue-and-clouds.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/ombre-blue-and-clouds-short-nails"
+  },
+  {
+   "id": "nail-061",
+   "name": "Oxblood Hearts",
+   "slug": "oxblood-hearts",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 95,
+   "colors": [
+    "Black",
+    "Brown"
+   ],
+   "salons": [
+    "haircut-015"
+   ],
+   "salonNames": [
+    "Gabriel Wexler"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-061.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (oxblood-hearts.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/oxblood-hearts"
+  },
+  {
+   "id": "nail-062",
+   "name": "Pale Blue Mix 'n' Match",
+   "slug": "pale-blue-mix-n-match",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 150,
+   "colors": [
+    "Beige",
+    "Gray"
+   ],
+   "salons": [
+    "haircut-011"
+   ],
+   "salonNames": [
+    "Fabiola’s Unisex Salon"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-062.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (pale-blue-mix-n-match.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/pale-blue-mix-n-match"
+  },
+  {
+   "id": "nail-063",
+   "name": "Pale Blue Mix 'n' Match",
+   "slug": "pale-blue-mix-n-match-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 125,
+   "colors": [
+    "Beige",
+    "Gray"
+   ],
+   "salons": [
+    "haircut-011"
+   ],
+   "salonNames": [
+    "Fabiola’s Unisex Salon"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-063.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (pale-blue-mix-n-match.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/pale-blue-mix-n-match-short-nails"
+  },
+  {
+   "id": "nail-064",
+   "name": "Pale Brown Gel",
+   "slug": "pale-brown-gel",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 70,
+   "colors": [
+    "Brown"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-011",
+    "haircut-015",
+    "haircut-006",
+    "haircut-019",
+    "haircut-014",
+    "haircut-010",
+    "haircut-001"
+   ],
+   "salonNames": [
+    "A Better You",
+    "Fabiola’s Unisex Salon",
+    "Gabriel Wexler",
+    "Hair By Clair",
+    "Onyx Salon",
+    "Oomph!",
+    "Salon Belle",
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 8,
+   "allNailSalons": true,
+   "exclusive": false,
+   "thumb": "images/nails/nail-064.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (pale-brown-gel.jpg)",
+   "photo": {
+    "shows": "Long Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/pale-brown-gel"
+  },
+  {
+   "id": "nail-065",
+   "name": "Pale Brown Gel",
+   "slug": "pale-brown-gel-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 45,
+   "colors": [
+    "Brown"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-011",
+    "haircut-015",
+    "haircut-006",
+    "haircut-019",
+    "haircut-014",
+    "haircut-010",
+    "haircut-001"
+   ],
+   "salonNames": [
+    "A Better You",
+    "Fabiola’s Unisex Salon",
+    "Gabriel Wexler",
+    "Hair By Clair",
+    "Onyx Salon",
+    "Oomph!",
+    "Salon Belle",
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 8,
+   "allNailSalons": true,
+   "exclusive": false,
+   "thumb": "images/nails/nail-065.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (pale-brown-gel.jpg)",
+   "photo": {
+    "shows": "Long Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/pale-brown-gel-short-nails"
+  },
+  {
+   "id": "nail-066",
+   "name": "Pale Peach Iridescent",
+   "slug": "pale-peach-iridescent",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 100,
+   "colors": [
+    "Orange"
+   ],
+   "salons": [
+    "haircut-015"
+   ],
+   "salonNames": [
+    "Gabriel Wexler"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-066.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (pale-peach-iridescent.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/pale-peach-iridescent"
+  },
+  {
+   "id": "nail-067",
+   "name": "Pale Peach Iridescent",
+   "slug": "pale-peach-iridescent-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 75,
+   "colors": [
+    "Orange"
+   ],
+   "salons": [
+    "haircut-015",
+    "haircut-014"
+   ],
+   "salonNames": [
+    "Gabriel Wexler",
+    "Oomph!"
+   ],
+   "salonCount": 2,
+   "allNailSalons": false,
+   "exclusive": false,
+   "thumb": "images/nails/nail-067.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (pale-peach-iridescent.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/pale-peach-iridescent-short-nails"
+  },
+  {
+   "id": "nail-068",
+   "name": "Pink & Gold Paisley",
+   "slug": "pink-and-gold-paisley",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 100,
+   "colors": [
+    "Brown",
+    "Pink"
+   ],
+   "salons": [
+    "haircut-011"
+   ],
+   "salonNames": [
+    "Fabiola’s Unisex Salon"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-068.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (pink-and-gold-paisley.jpg)",
+   "photo": {
+    "shows": "Long Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/pink-and-gold-paisley"
+  },
+  {
+   "id": "nail-069",
+   "name": "Pink & White Polka Dots",
+   "slug": "pink-and-white-polka-dots",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 100,
+   "colors": [
+    "Beige",
+    "White"
+   ],
+   "salons": [
+    "haircut-006",
+    "haircut-014"
+   ],
+   "salonNames": [
+    "Hair By Clair",
+    "Oomph!"
+   ],
+   "salonCount": 2,
+   "allNailSalons": false,
+   "exclusive": false,
+   "thumb": "images/nails/nail-069.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (pink-and-white-polka-dots.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/pink-and-white-polka-dots"
+  },
+  {
+   "id": "nail-070",
+   "name": "Pink & White Polka Dots",
+   "slug": "pink-and-white-polka-dots-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 75,
+   "colors": [
+    "Beige",
+    "White"
+   ],
+   "salons": [
+    "haircut-006",
+    "haircut-014"
+   ],
+   "salonNames": [
+    "Hair By Clair",
+    "Oomph!"
+   ],
+   "salonCount": 2,
+   "allNailSalons": false,
+   "exclusive": false,
+   "thumb": "images/nails/nail-070.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (pink-and-white-polka-dots.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/pink-and-white-polka-dots-short-nails"
+  },
+  {
+   "id": "nail-071",
+   "name": "Red Heart French Tips",
+   "slug": "red-heart-french-tips",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 90,
+   "colors": [
+    "Red"
+   ],
+   "salons": [
+    "haircut-006"
+   ],
+   "salonNames": [
+    "Hair By Clair"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-071.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (red-heart-french-tips.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/red-heart-french-tips"
+  },
+  {
+   "id": "nail-072",
+   "name": "Red Heart French Tips",
+   "slug": "red-heart-french-tips-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 80,
+   "colors": [
+    "Red"
+   ],
+   "salons": [
+    "haircut-006"
+   ],
+   "salonNames": [
+    "Hair By Clair"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-072.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (red-heart-french-tips.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/red-heart-french-tips-short-nails"
+  },
+  {
+   "id": "nail-073",
+   "name": "Ruby Red Gel",
+   "slug": "ruby-red-gel",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 70,
+   "colors": [
+    "Red"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-011",
+    "haircut-015",
+    "haircut-006",
+    "haircut-019",
+    "haircut-014",
+    "haircut-010",
+    "haircut-001"
+   ],
+   "salonNames": [
+    "A Better You",
+    "Fabiola’s Unisex Salon",
+    "Gabriel Wexler",
+    "Hair By Clair",
+    "Onyx Salon",
+    "Oomph!",
+    "Salon Belle",
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 8,
+   "allNailSalons": true,
+   "exclusive": false,
+   "thumb": "images/nails/nail-073.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (ruby-red-gel.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/ruby-red-gel"
+  },
+  {
+   "id": "nail-074",
+   "name": "Ruby Red Gel",
+   "slug": "ruby-red-gel-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 45,
+   "colors": [
+    "Red"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-011",
+    "haircut-015",
+    "haircut-006",
+    "haircut-019",
+    "haircut-014",
+    "haircut-010",
+    "haircut-001"
+   ],
+   "salonNames": [
+    "A Better You",
+    "Fabiola’s Unisex Salon",
+    "Gabriel Wexler",
+    "Hair By Clair",
+    "Onyx Salon",
+    "Oomph!",
+    "Salon Belle",
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 8,
+   "allNailSalons": true,
+   "exclusive": false,
+   "thumb": "images/nails/nail-074.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (ruby-red-gel.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/ruby-red-gel-short-nails"
+  },
+  {
+   "id": "nail-075",
+   "name": "Sheer Milk Gel",
+   "slug": "sheer-milk-gel",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 90,
+   "colors": [
+    "Pink"
+   ],
+   "salons": [
+    "haircut-006",
+    "haircut-019"
+   ],
+   "salonNames": [
+    "Hair By Clair",
+    "Onyx Salon"
+   ],
+   "salonCount": 2,
+   "allNailSalons": false,
+   "exclusive": false,
+   "thumb": "images/nails/nail-075.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (sheer-milk-gel.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/sheer-milk-gel"
+  },
+  {
+   "id": "nail-076",
+   "name": "Sheer Milk Gel",
+   "slug": "sheer-milk-gel-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 45,
+   "colors": [
+    "Pink"
+   ],
+   "salons": [
+    "haircut-006",
+    "haircut-019"
+   ],
+   "salonNames": [
+    "Hair By Clair",
+    "Onyx Salon"
+   ],
+   "salonCount": 2,
+   "allNailSalons": false,
+   "exclusive": false,
+   "thumb": "images/nails/nail-076.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (sheer-milk-gel.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/sheer-milk-gel-short-nails"
+  },
+  {
+   "id": "nail-077",
+   "name": "Silver French Tips",
+   "slug": "silver-french-tips",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 105,
+   "colors": [
+    "Gray",
+    "Red"
+   ],
+   "salons": [
+    "haircut-006",
+    "haircut-019",
+    "haircut-014"
+   ],
+   "salonNames": [
+    "Hair By Clair",
+    "Onyx Salon",
+    "Oomph!"
+   ],
+   "salonCount": 3,
+   "allNailSalons": false,
+   "exclusive": false,
+   "thumb": "images/nails/nail-077.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (silver-french-tips.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/silver-french-tips"
+  },
+  {
+   "id": "nail-078",
+   "name": "Silver French Tips",
+   "slug": "silver-french-tips-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 80,
+   "colors": [
+    "Gray",
+    "Red"
+   ],
+   "salons": [
+    "haircut-006",
+    "haircut-019",
+    "haircut-014"
+   ],
+   "salonNames": [
+    "Hair By Clair",
+    "Onyx Salon",
+    "Oomph!"
+   ],
+   "salonCount": 3,
+   "allNailSalons": false,
+   "exclusive": false,
+   "thumb": "images/nails/nail-078.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (silver-french-tips.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/silver-french-tips-short-nails"
+  },
+  {
+   "id": "nail-079",
+   "name": "Silver Lines",
+   "slug": "silver-lines",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 135,
+   "colors": [
+    "Brown",
+    "Gray"
+   ],
+   "salons": [
+    "haircut-014"
+   ],
+   "salonNames": [
+    "Oomph!"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-079.webp",
+   "imageKind": "design swatch",
+   "photoSource": "gtafits.com/items/silver-lines",
+   "photo": null,
+   "dataSource": "gtafits.com/items/silver-lines"
+  },
+  {
+   "id": "nail-080",
+   "name": "Silver Stars",
+   "slug": "silver-stars",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 130,
+   "colors": [
+    "Beige",
+    "Gray"
+   ],
+   "salons": [
+    "haircut-014"
+   ],
+   "salonNames": [
+    "Oomph!"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-080.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (silver-stars.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/silver-stars"
+  },
+  {
+   "id": "nail-081",
+   "name": "Silver Stars",
+   "slug": "silver-stars-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 75,
+   "colors": [
+    "Beige",
+    "Gray"
+   ],
+   "salons": [
+    "haircut-014"
+   ],
+   "salonNames": [
+    "Oomph!"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-081.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (silver-stars.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/silver-stars-short-nails"
+  },
+  {
+   "id": "nail-082",
+   "name": "Sky Ombré & Gold Flecks",
+   "slug": "sky-ombre-and-gold-flecks",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 130,
+   "colors": [
+    "Blue",
+    "Brown",
+    "Orange"
+   ],
+   "salons": [
+    "haircut-011"
+   ],
+   "salonNames": [
+    "Fabiola’s Unisex Salon"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-082.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (sky-ombre-and-gold-flecks.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/sky-ombre-and-gold-flecks"
+  },
+  {
+   "id": "nail-083",
+   "name": "Sky Ombré & Gold Flecks",
+   "slug": "sky-ombre-and-gold-flecks-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 105,
+   "colors": [
+    "Blue",
+    "Brown",
+    "Orange"
+   ],
+   "salons": [
+    "haircut-011"
+   ],
+   "salonNames": [
+    "Fabiola’s Unisex Salon"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-083.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (sky-ombre-and-gold-flecks.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/sky-ombre-and-gold-flecks-short-nails"
+  },
+  {
+   "id": "nail-084",
+   "name": "Tiger Print",
+   "slug": "tiger-print",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 95,
+   "colors": [
+    "Black",
+    "Orange"
+   ],
+   "salons": [
+    "haircut-014",
+    "haircut-001"
+   ],
+   "salonNames": [
+    "Oomph!",
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 2,
+   "allNailSalons": false,
+   "exclusive": false,
+   "thumb": "images/nails/nail-084.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (tiger-print.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/tiger-print"
+  },
+  {
+   "id": "nail-085",
+   "name": "Tiger Print French Tips",
+   "slug": "tiger-print-french-tips",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 120,
+   "colors": [
+    "Black",
+    "Orange"
+   ],
+   "salons": [
+    "haircut-014",
+    "haircut-001"
+   ],
+   "salonNames": [
+    "Oomph!",
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 2,
+   "allNailSalons": false,
+   "exclusive": false,
+   "thumb": "images/nails/nail-085.webp",
+   "imageKind": "design swatch",
+   "photoSource": "gtafits.com/items/tiger-print-french-tips",
+   "photo": null,
+   "dataSource": "gtafits.com/items/tiger-print-french-tips"
+  },
+  {
+   "id": "nail-086",
+   "name": "White & Black Ornamental Dots",
+   "slug": "white-and-black-ornamental-dots",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 130,
+   "colors": [
+    "Beige",
+    "Black"
+   ],
+   "salons": [
+    "haircut-010"
+   ],
+   "salonNames": [
+    "Salon Belle"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-086.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (white-and-black-ornamental-dots.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/white-and-black-ornamental-dots"
+  },
+  {
+   "id": "nail-087",
+   "name": "White & Black Ornamental Dots",
+   "slug": "white-and-black-ornamental-dots-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 105,
+   "colors": [
+    "Beige",
+    "Black"
+   ],
+   "salons": [
+    "haircut-010"
+   ],
+   "salonNames": [
+    "Salon Belle"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-087.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (white-and-black-ornamental-dots.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/white-and-black-ornamental-dots-short-nails"
+  },
+  {
+   "id": "nail-088",
+   "name": "White Gel",
+   "slug": "white-gel",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 70,
+   "colors": [
+    "White"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-011",
+    "haircut-015",
+    "haircut-006",
+    "haircut-019",
+    "haircut-014",
+    "haircut-010",
+    "haircut-001"
+   ],
+   "salonNames": [
+    "A Better You",
+    "Fabiola’s Unisex Salon",
+    "Gabriel Wexler",
+    "Hair By Clair",
+    "Onyx Salon",
+    "Oomph!",
+    "Salon Belle",
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 8,
+   "allNailSalons": true,
+   "exclusive": false,
+   "thumb": "images/nails/nail-088.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (white-gel.jpg)",
+   "photo": {
+    "shows": "Long Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/white-gel"
+  },
+  {
+   "id": "nail-089",
+   "name": "White Gel",
+   "slug": "white-gel-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 45,
+   "colors": [
+    "White"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-011",
+    "haircut-015",
+    "haircut-006",
+    "haircut-019",
+    "haircut-014",
+    "haircut-010",
+    "haircut-001"
+   ],
+   "salonNames": [
+    "A Better You",
+    "Fabiola’s Unisex Salon",
+    "Gabriel Wexler",
+    "Hair By Clair",
+    "Onyx Salon",
+    "Oomph!",
+    "Salon Belle",
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 8,
+   "allNailSalons": true,
+   "exclusive": false,
+   "thumb": "images/nails/nail-089.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (white-gel.jpg)",
+   "photo": {
+    "shows": "Long Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/white-gel-short-nails"
+  },
+  {
+   "id": "nail-090",
+   "name": "White Tiger French Tips",
+   "slug": "white-tiger-french-tips",
+   "category": "Manicure",
+   "length": "Long",
+   "type": "Long Nails",
+   "character": "Lucia",
+   "price": 90,
+   "colors": [
+    "Brown",
+    "White"
+   ],
+   "salons": [
+    "haircut-015"
+   ],
+   "salonNames": [
+    "Gabriel Wexler"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-090.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (white-tiger-french-tips.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": false
+   },
+   "dataSource": "gtafits.com/items/white-tiger-french-tips"
+  },
+  {
+   "id": "nail-091",
+   "name": "White Tiger French Tips",
+   "slug": "white-tiger-french-tips-short-nails",
+   "category": "Manicure",
+   "length": "Short",
+   "type": "Short Nails",
+   "character": "Lucia",
+   "price": 75,
+   "colors": [
+    "Brown",
+    "White"
+   ],
+   "salons": [
+    "haircut-015"
+   ],
+   "salonNames": [
+    "Gabriel Wexler"
+   ],
+   "salonCount": 1,
+   "allNailSalons": false,
+   "exclusive": true,
+   "thumb": "images/nails/nail-091.webp",
+   "imageKind": "hand close-up",
+   "photoSource": "gamerant.com/gta-6-all-makeup-nails-lucia/ (white-tiger-french-tips.jpg)",
+   "photo": {
+    "shows": "Short Nails",
+    "sameLength": true
+   },
+   "dataSource": "gtafits.com/items/white-tiger-french-tips-short-nails"
+  }
+ ],
+ "salons": [
+  {
+   "id": "haircut-016",
+   "name": "A Better You",
+   "district": "Belville",
+   "nails": [
+    "nail-005",
+    "nail-006",
+    "nail-013",
+    "nail-014",
+    "nail-020",
+    "nail-021",
+    "nail-030",
+    "nail-031",
+    "nail-032",
+    "nail-035",
+    "nail-036",
+    "nail-037",
+    "nail-042",
+    "nail-043",
+    "nail-051",
+    "nail-052",
+    "nail-055",
+    "nail-056",
+    "nail-057",
+    "nail-064",
+    "nail-065",
+    "nail-073",
+    "nail-074",
+    "nail-088",
+    "nail-089"
+   ],
+   "count": 25
+  },
+  {
+   "id": "haircut-011",
+   "name": "Fabiola’s Unisex Salon",
+   "district": "Rockridge",
+   "nails": [
+    "nail-009",
+    "nail-013",
+    "nail-014",
+    "nail-015",
+    "nail-028",
+    "nail-029",
+    "nail-033",
+    "nail-034",
+    "nail-037",
+    "nail-039",
+    "nail-051",
+    "nail-052",
+    "nail-059",
+    "nail-060",
+    "nail-062",
+    "nail-063",
+    "nail-064",
+    "nail-065",
+    "nail-068",
+    "nail-073",
+    "nail-074",
+    "nail-082",
+    "nail-083",
+    "nail-088",
+    "nail-089"
+   ],
+   "count": 25
+  },
+  {
+   "id": "haircut-015",
+   "name": "Gabriel Wexler",
+   "district": "Ocean Beach",
+   "nails": [
+    "nail-013",
+    "nail-014",
+    "nail-026",
+    "nail-027",
+    "nail-032",
+    "nail-035",
+    "nail-036",
+    "nail-037",
+    "nail-044",
+    "nail-045",
+    "nail-048",
+    "nail-051",
+    "nail-052",
+    "nail-057",
+    "nail-061",
+    "nail-064",
+    "nail-065",
+    "nail-066",
+    "nail-067",
+    "nail-073",
+    "nail-074",
+    "nail-088",
+    "nail-089",
+    "nail-090",
+    "nail-091"
+   ],
+   "count": 25
+  },
+  {
+   "id": "haircut-006",
+   "name": "Hair By Clair",
+   "district": "Capri",
+   "nails": [
+    "nail-012",
+    "nail-013",
+    "nail-014",
+    "nail-016",
+    "nail-017",
+    "nail-035",
+    "nail-036",
+    "nail-037",
+    "nail-051",
+    "nail-052",
+    "nail-058",
+    "nail-064",
+    "nail-065",
+    "nail-069",
+    "nail-070",
+    "nail-071",
+    "nail-072",
+    "nail-073",
+    "nail-074",
+    "nail-075",
+    "nail-076",
+    "nail-077",
+    "nail-078",
+    "nail-088",
+    "nail-089"
+   ],
+   "count": 25
+  },
+  {
+   "id": "haircut-019",
+   "name": "Onyx Salon",
+   "district": "Decor District",
+   "nails": [
+    "nail-003",
+    "nail-004",
+    "nail-013",
+    "nail-014",
+    "nail-035",
+    "nail-036",
+    "nail-037",
+    "nail-038",
+    "nail-039",
+    "nail-040",
+    "nail-041",
+    "nail-049",
+    "nail-050",
+    "nail-051",
+    "nail-052",
+    "nail-064",
+    "nail-065",
+    "nail-073",
+    "nail-074",
+    "nail-075",
+    "nail-076",
+    "nail-077",
+    "nail-078",
+    "nail-088",
+    "nail-089"
+   ],
+   "count": 25
+  },
+  {
+   "id": "haircut-014",
+   "name": "Oomph!",
+   "district": "Washington Beach",
+   "nails": [
+    "nail-013",
+    "nail-014",
+    "nail-035",
+    "nail-036",
+    "nail-037",
+    "nail-046",
+    "nail-047",
+    "nail-051",
+    "nail-052",
+    "nail-064",
+    "nail-065",
+    "nail-067",
+    "nail-069",
+    "nail-070",
+    "nail-073",
+    "nail-074",
+    "nail-077",
+    "nail-078",
+    "nail-079",
+    "nail-080",
+    "nail-081",
+    "nail-084",
+    "nail-085",
+    "nail-088",
+    "nail-089"
+   ],
+   "count": 25
+  },
+  {
+   "id": "haircut-010",
+   "name": "Salon Belle",
+   "district": "Rockridge",
+   "nails": [
+    "nail-013",
+    "nail-014",
+    "nail-020",
+    "nail-021",
+    "nail-024",
+    "nail-025",
+    "nail-028",
+    "nail-029",
+    "nail-035",
+    "nail-036",
+    "nail-037",
+    "nail-038",
+    "nail-039",
+    "nail-051",
+    "nail-052",
+    "nail-053",
+    "nail-054",
+    "nail-064",
+    "nail-065",
+    "nail-073",
+    "nail-074",
+    "nail-086",
+    "nail-087",
+    "nail-088",
+    "nail-089"
+   ],
+   "count": 25
+  },
+  {
+   "id": "haircut-001",
+   "name": "Sara's Unisex Salon",
+   "district": "Hamlet",
+   "nails": [
+    "nail-001",
+    "nail-002",
+    "nail-007",
+    "nail-008",
+    "nail-010",
+    "nail-011",
+    "nail-013",
+    "nail-014",
+    "nail-018",
+    "nail-019",
+    "nail-022",
+    "nail-023",
+    "nail-024",
+    "nail-025",
+    "nail-037",
+    "nail-051",
+    "nail-052",
+    "nail-064",
+    "nail-065",
+    "nail-073",
+    "nail-074",
+    "nail-084",
+    "nail-085",
+    "nail-088",
+    "nail-089"
+   ],
+   "count": 25
+  }
+ ]
+}

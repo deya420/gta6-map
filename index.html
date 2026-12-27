@@ -15,7 +15,7 @@
   <link rel="icon" type="image/png" sizes="64x64" href="icons/favicon-64.png?v=3" />
   <link rel="manifest" href="manifest.json" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
-  <link rel="stylesheet" href="styles.css?v=9" />
+  <link rel="stylesheet" href="styles.css?v=10" />
 </head>
 <body>
   <div id="app">
@@ -140,6 +140,8 @@
             <button class="sub-tab active" data-sub="styles">Styles <span class="sub-cnt">146</span></button>
             <button class="sub-tab" data-sub="colors">Colors <span class="sub-cnt">13</span></button>
             <button class="sub-tab" data-sub="magazines">📖 Magazines <span class="sub-cnt">28</span></button>
+            <button class="sub-tab" data-sub="makeup">Makeup <span class="sub-cnt" id="makeupSubCount">63</span></button>
+            <button class="sub-tab" data-sub="nails">Nails <span class="sub-cnt" id="nailsSubCount">91</span></button>
             <button class="sub-tab" data-sub="saved">Favorites <span class="sub-cnt" id="savedHairCount">0</span></button>
           </div>
 
@@ -149,6 +151,20 @@
               <button class="chip active" data-val="all">All</button>
               <button class="chip" data-val="jason">Jason</button>
               <button class="chip" data-val="lucia">Lucia</button>
+            </div>
+            <div class="chip-row hidden" id="makeupChips">
+              <button class="chip active" data-val="all">All</button>
+              <button class="chip" data-val="magazine">📖 Magazine Unlocks</button>
+              <button class="chip" data-val="allsalons">At All 13 Makeup Salons</button>
+              <button class="chip" data-val="exclusive">Salon Exclusive</button>
+            </div>
+            <div class="chip-row hidden" id="nailsChips">
+              <button class="chip active" data-val="all">All</button>
+              <button class="chip" data-val="short">Short</button>
+              <button class="chip" data-val="long">Long</button>
+              <button class="chip" data-val="special">Special</button>
+              <button class="chip" data-val="allsalons">At All 8 Nail Salons</button>
+              <button class="chip" data-val="exclusive">Salon Exclusive</button>
             </div>
             <div class="chip-row" id="hairTypeChips">
               <button class="chip active" data-val="all">All Types</button>
@@ -388,6 +404,6 @@
   </div>
 
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
-  <script src="app.js?v=9"></script>
+  <script src="app.js?v=10"></script>
 </body>
 </html>

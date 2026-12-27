@@ -1,0 +1,2483 @@
+{
+ "source": "gtafits.com/items/makeup (item pages, fetched Dec 27, 2026)",
+ "categoryNote": "gtafits lists all 63 as a single Makeup category; no lipstick/eyeshadow/blush subcategories are published.",
+ "items": [
+  {
+   "id": "makeup-001",
+   "name": "80s Pop Shimmer",
+   "slug": "80s-pop-shimmer",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 90,
+   "colors": [
+    "Brown",
+    "Gray",
+    "Red"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-007",
+    "haircut-004",
+    "haircut-013",
+    "haircut-011",
+    "haircut-015",
+    "haircut-006",
+    "haircut-005",
+    "haircut-019",
+    "haircut-014",
+    "haircut-017",
+    "haircut-010",
+    "haircut-001"
+   ],
+   "salonNames": [
+    "A Better You",
+    "AU Courant",
+    "Barnacle Beauties",
+    "Clip & Fade",
+    "Fabiola’s Unisex Salon",
+    "Gabriel Wexler",
+    "Hair By Clair",
+    "Lori Scott Hair & Beauty",
+    "Onyx Salon",
+    "Oomph!",
+    "Pearl House Hair Salon",
+    "Salon Belle",
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 13,
+   "allMakeupSalons": true,
+   "exclusive": false,
+   "unlock": {
+    "magazine": "Pout, No. 93",
+    "magazineMarkerId": "style-magazine-020",
+    "magazineMarkerName": "Styling Magazine: 80s Pop Shimmer (Lucia make-up)",
+    "where": "Worn Out Warehouse on NW 17th St, desk in the office",
+    "county": "Vice-Dale",
+    "text": "Unlocks when you scan Pout, No. 93 with the WAiNK app, then buy it at a salon."
+   },
+   "thumb": "images/makeup/makeup-001.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/80s-pop-shimmer",
+   "face": "images/makeup-faces/makeup-001.webp",
+   "faceSource": "polygon.com/gta-6-lucia-makeup-magazine-locations-all/"
+  },
+  {
+   "id": "makeup-002",
+   "name": "80s Soft Smoky Glam",
+   "slug": "80s-soft-smoky-glam",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": null,
+   "colors": [
+    "Black",
+    "Red"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-007",
+    "haircut-004",
+    "haircut-013",
+    "haircut-011",
+    "haircut-015",
+    "haircut-006",
+    "haircut-005",
+    "haircut-019",
+    "haircut-014",
+    "haircut-017",
+    "haircut-010",
+    "haircut-001"
+   ],
+   "salonNames": [
+    "A Better You",
+    "AU Courant",
+    "Barnacle Beauties",
+    "Clip & Fade",
+    "Fabiola’s Unisex Salon",
+    "Gabriel Wexler",
+    "Hair By Clair",
+    "Lori Scott Hair & Beauty",
+    "Onyx Salon",
+    "Oomph!",
+    "Pearl House Hair Salon",
+    "Salon Belle",
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 13,
+   "allMakeupSalons": true,
+   "exclusive": false,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-002.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/80s-soft-smoky-glam",
+   "face": "images/makeup-faces/makeup-002.webp",
+   "faceSource": "howtovideogame.com/gta-6-lucia-makeup/"
+  },
+  {
+   "id": "makeup-003",
+   "name": "90s Gothic",
+   "slug": "90s-gothic",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 70,
+   "colors": [
+    "Brown",
+    "Gray",
+    "Red"
+   ],
+   "salons": [
+    "haircut-011"
+   ],
+   "salonNames": [
+    "Fabiola’s Unisex Salon"
+   ],
+   "salonCount": 1,
+   "allMakeupSalons": false,
+   "exclusive": true,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-003.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/90s-gothic",
+   "face": "images/makeup-faces/makeup-003.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-004",
+   "name": "90s Neutral",
+   "slug": "90s-neutral",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 55,
+   "colors": [
+    "Black",
+    "Brown",
+    "Red"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-011",
+    "haircut-010"
+   ],
+   "salonNames": [
+    "A Better You",
+    "Fabiola’s Unisex Salon",
+    "Salon Belle"
+   ],
+   "salonCount": 3,
+   "allMakeupSalons": false,
+   "exclusive": false,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-004.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/90s-neutral",
+   "face": "images/makeup-faces/makeup-004.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-005",
+   "name": "Blackberry Crimson",
+   "slug": "blackberry-crimson",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 40,
+   "colors": [
+    "Gray",
+    "Purple"
+   ],
+   "salons": [
+    "haircut-019"
+   ],
+   "salonNames": [
+    "Onyx Salon"
+   ],
+   "salonCount": 1,
+   "allMakeupSalons": false,
+   "exclusive": true,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-005.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/blackberry-crimson",
+   "face": "images/makeup-faces/makeup-005.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-006",
+   "name": "Bleached Brows",
+   "slug": "bleached-brows",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 62,
+   "colors": [
+    "Black",
+    "Brown",
+    "Red"
+   ],
+   "salons": [
+    "haircut-001"
+   ],
+   "salonNames": [
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 1,
+   "allMakeupSalons": false,
+   "exclusive": true,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-006.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/bleached-brows",
+   "face": "images/makeup-faces/makeup-006.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-007",
+   "name": "Blue Glossy",
+   "slug": "blue-glossy",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 65,
+   "colors": [
+    "Blue",
+    "Brown",
+    "Red"
+   ],
+   "salons": [
+    "haircut-013",
+    "haircut-011"
+   ],
+   "salonNames": [
+    "Clip & Fade",
+    "Fabiola’s Unisex Salon"
+   ],
+   "salonCount": 2,
+   "allMakeupSalons": false,
+   "exclusive": false,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-007.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/blue-glossy",
+   "face": "images/makeup-faces/makeup-007.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-008",
+   "name": "Bold Chola",
+   "slug": "bold-chola",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 75,
+   "colors": [
+    "Brown",
+    "Red"
+   ],
+   "salons": [
+    "haircut-011"
+   ],
+   "salonNames": [
+    "Fabiola’s Unisex Salon"
+   ],
+   "salonCount": 1,
+   "allMakeupSalons": false,
+   "exclusive": true,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-008.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/bold-chola",
+   "face": "images/makeup-faces/makeup-008.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-009",
+   "name": "Bronzed Glossy",
+   "slug": "bronzed-glossy",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 122,
+   "colors": [
+    "Brown",
+    "Red"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-015",
+    "haircut-006"
+   ],
+   "salonNames": [
+    "A Better You",
+    "Gabriel Wexler",
+    "Hair By Clair"
+   ],
+   "salonCount": 3,
+   "allMakeupSalons": false,
+   "exclusive": false,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-009.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/bronzed-glossy",
+   "face": "images/makeup-faces/makeup-009.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-010",
+   "name": "Bronzed Vamp",
+   "slug": "bronzed-vamp",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 145,
+   "colors": [
+    "Black",
+    "Brown",
+    "Red"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-019"
+   ],
+   "salonNames": [
+    "A Better You",
+    "Onyx Salon"
+   ],
+   "salonCount": 2,
+   "allMakeupSalons": false,
+   "exclusive": false,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-010.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/bronzed-vamp",
+   "face": "images/makeup-faces/makeup-010.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-011",
+   "name": "Celestial",
+   "slug": "celestial",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 90,
+   "colors": [
+    "Brown",
+    "Red"
+   ],
+   "salons": [
+    "haircut-013",
+    "haircut-010"
+   ],
+   "salonNames": [
+    "Clip & Fade",
+    "Salon Belle"
+   ],
+   "salonCount": 2,
+   "allMakeupSalons": false,
+   "exclusive": false,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-011.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/celestial",
+   "face": "images/makeup-faces/makeup-011.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-012",
+   "name": "Cherry Cola",
+   "slug": "cherry-cola",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 58,
+   "colors": [
+    "Red"
+   ],
+   "salons": [
+    "haircut-001"
+   ],
+   "salonNames": [
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 1,
+   "allMakeupSalons": false,
+   "exclusive": true,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-012.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/cherry-cola",
+   "face": "images/makeup-faces/makeup-012.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-013",
+   "name": "Classic Vinewood",
+   "slug": "classic-vinewood",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 95,
+   "colors": [
+    "Brown",
+    "Gray",
+    "Red"
+   ],
+   "salons": [
+    "haircut-006"
+   ],
+   "salonNames": [
+    "Hair By Clair"
+   ],
+   "salonCount": 1,
+   "allMakeupSalons": false,
+   "exclusive": true,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-013.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/classic-vinewood",
+   "face": "images/makeup-faces/makeup-013.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-014",
+   "name": "Cortadito",
+   "slug": "cortadito",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 52,
+   "colors": [
+    "Gray",
+    "Red"
+   ],
+   "salons": [
+    "haircut-010"
+   ],
+   "salonNames": [
+    "Salon Belle"
+   ],
+   "salonCount": 1,
+   "allMakeupSalons": false,
+   "exclusive": true,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-014.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/cortadito",
+   "face": "images/makeup-faces/makeup-014.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-015",
+   "name": "Curled Vintage Glam",
+   "slug": "curled-vintage-glam",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 120,
+   "colors": [
+    "Brown",
+    "Purple"
+   ],
+   "salons": [
+    "haircut-019",
+    "haircut-010"
+   ],
+   "salonNames": [
+    "Onyx Salon",
+    "Salon Belle"
+   ],
+   "salonCount": 2,
+   "allMakeupSalons": false,
+   "exclusive": false,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-015.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/curled-vintage-glam",
+   "face": "images/makeup-faces/makeup-015.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-016",
+   "name": "Dark Alluring",
+   "slug": "dark-alluring",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 68,
+   "colors": [
+    "Brown",
+    "Red"
+   ],
+   "salons": [
+    "haircut-001"
+   ],
+   "salonNames": [
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 1,
+   "allMakeupSalons": false,
+   "exclusive": true,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-016.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/dark-alluring",
+   "face": "images/makeup-faces/makeup-016.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-017",
+   "name": "Dark Messy Eye",
+   "slug": "dark-messy-eye",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 79,
+   "colors": [
+    "Black",
+    "Brown"
+   ],
+   "salons": [
+    "haircut-001"
+   ],
+   "salonNames": [
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 1,
+   "allMakeupSalons": false,
+   "exclusive": true,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-017.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/dark-messy-eye",
+   "face": "images/makeup-faces/makeup-017.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-018",
+   "name": "Dewy Neutral",
+   "slug": "dewy-neutral",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 130,
+   "colors": [
+    "Brown",
+    "Red"
+   ],
+   "salons": [
+    "haircut-015",
+    "haircut-006"
+   ],
+   "salonNames": [
+    "Gabriel Wexler",
+    "Hair By Clair"
+   ],
+   "salonCount": 2,
+   "allMakeupSalons": false,
+   "exclusive": false,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-018.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/dewy-neutral",
+   "face": "images/makeup-faces/makeup-018.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-019",
+   "name": "Diamond Adorned Pink Cat Eye",
+   "slug": "diamond-adorned-pink-cat-eye",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 155,
+   "colors": [
+    "Pink",
+    "Red"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-007",
+    "haircut-004",
+    "haircut-013",
+    "haircut-011",
+    "haircut-015",
+    "haircut-006",
+    "haircut-005",
+    "haircut-019",
+    "haircut-014",
+    "haircut-017",
+    "haircut-010",
+    "haircut-001"
+   ],
+   "salonNames": [
+    "A Better You",
+    "AU Courant",
+    "Barnacle Beauties",
+    "Clip & Fade",
+    "Fabiola’s Unisex Salon",
+    "Gabriel Wexler",
+    "Hair By Clair",
+    "Lori Scott Hair & Beauty",
+    "Onyx Salon",
+    "Oomph!",
+    "Pearl House Hair Salon",
+    "Salon Belle",
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 13,
+   "allMakeupSalons": true,
+   "exclusive": false,
+   "unlock": {
+    "magazine": "Pout, No. 93",
+    "magazineMarkerId": "magazine-071",
+    "magazineMarkerName": "Styling Magazine: Diamond Adorned Pink Cat Eye (Lucia make-up)",
+    "where": "yellow bungalow on Grace Ave, Bellville (two horses outside): dining table",
+    "county": "Leonard",
+    "text": "Unlocks when you scan Pout, No. 93 with the WAiNK app, then buy it at a salon."
+   },
+   "thumb": "images/makeup/makeup-019.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/diamond-adorned-pink-cat-eye",
+   "face": "images/makeup-faces/makeup-019.webp",
+   "faceSource": "polygon.com/gta-6-lucia-makeup-magazine-locations-all/"
+  },
+  {
+   "id": "makeup-020",
+   "name": "Enhanced Everyday",
+   "slug": "enhanced-everyday",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 60,
+   "colors": [
+    "Black",
+    "Brown"
+   ],
+   "salons": [
+    "haircut-001"
+   ],
+   "salonNames": [
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 1,
+   "allMakeupSalons": false,
+   "exclusive": true,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-020.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/enhanced-everyday",
+   "face": "images/makeup-faces/makeup-020.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-021",
+   "name": "Ethereal Diamond Dust",
+   "slug": "ethereal-diamond-dust",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 80,
+   "colors": [
+    "Gray",
+    "Orange",
+    "Red"
+   ],
+   "salons": [
+    "haircut-015",
+    "haircut-006",
+    "haircut-019"
+   ],
+   "salonNames": [
+    "Gabriel Wexler",
+    "Hair By Clair",
+    "Onyx Salon"
+   ],
+   "salonCount": 3,
+   "allMakeupSalons": false,
+   "exclusive": false,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-021.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/ethereal-diamond-dust",
+   "face": "images/makeup-faces/makeup-021.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-022",
+   "name": "Fresh Face",
+   "slug": "fresh-face",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 50,
+   "colors": [
+    "Brown",
+    "Red"
+   ],
+   "salons": [
+    "haircut-011",
+    "haircut-015",
+    "haircut-010",
+    "haircut-001"
+   ],
+   "salonNames": [
+    "Fabiola’s Unisex Salon",
+    "Gabriel Wexler",
+    "Salon Belle",
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 4,
+   "allMakeupSalons": false,
+   "exclusive": false,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-022.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/fresh-face",
+   "face": "images/makeup-faces/makeup-022.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-023",
+   "name": "Fuchsia Glow",
+   "slug": "fuchsia-glow",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 45,
+   "colors": [
+    "Black",
+    "Gray",
+    "Purple"
+   ],
+   "salons": [
+    "haircut-014"
+   ],
+   "salonNames": [
+    "Oomph!"
+   ],
+   "salonCount": 1,
+   "allMakeupSalons": false,
+   "exclusive": true,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-023.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/fuchsia-glow",
+   "face": "images/makeup-faces/makeup-023.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-024",
+   "name": "Glowy Freckles",
+   "slug": "glowy-freckles",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 125,
+   "colors": [
+    "Brown",
+    "Red"
+   ],
+   "salons": [
+    "haircut-015",
+    "haircut-006"
+   ],
+   "salonNames": [
+    "Gabriel Wexler",
+    "Hair By Clair"
+   ],
+   "salonCount": 2,
+   "allMakeupSalons": false,
+   "exclusive": false,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-024.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/glowy-freckles",
+   "face": "images/makeup-faces/makeup-024.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-025",
+   "name": "Gold Highlights",
+   "slug": "gold-highlights",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 50,
+   "colors": [
+    "Brown",
+    "Red"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-014"
+   ],
+   "salonNames": [
+    "A Better You",
+    "Oomph!"
+   ],
+   "salonCount": 2,
+   "allMakeupSalons": false,
+   "exclusive": false,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-025.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/gold-highlights",
+   "face": "images/makeup-faces/makeup-025.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-026",
+   "name": "Gothic Garnet",
+   "slug": "gothic-garnet",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 160,
+   "colors": [
+    "Black",
+    "Brown"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-007",
+    "haircut-004",
+    "haircut-013",
+    "haircut-011",
+    "haircut-015",
+    "haircut-006",
+    "haircut-005",
+    "haircut-019",
+    "haircut-014",
+    "haircut-017",
+    "haircut-010",
+    "haircut-001"
+   ],
+   "salonNames": [
+    "A Better You",
+    "AU Courant",
+    "Barnacle Beauties",
+    "Clip & Fade",
+    "Fabiola’s Unisex Salon",
+    "Gabriel Wexler",
+    "Hair By Clair",
+    "Lori Scott Hair & Beauty",
+    "Onyx Salon",
+    "Oomph!",
+    "Pearl House Hair Salon",
+    "Salon Belle",
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 13,
+   "allMakeupSalons": true,
+   "exclusive": false,
+   "unlock": {
+    "magazine": "Pout, No. 93",
+    "magazineMarkerId": "magazine-082",
+    "magazineMarkerName": "Styling Magazine: Gothic Garnet (Lucia make-up)",
+    "where": "garage behind the Sequoia Theatre in Hamlet, red door on the right",
+    "county": "Vice-Dale",
+    "text": "Unlocks when you scan Pout, No. 93 with the WAiNK app, then buy it at a salon."
+   },
+   "thumb": "images/makeup/makeup-026.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/gothic-garnet",
+   "face": "images/makeup-faces/makeup-026.webp",
+   "faceSource": "polygon.com/gta-6-lucia-makeup-magazine-locations-all/"
+  },
+  {
+   "id": "makeup-027",
+   "name": "Icy Blue",
+   "slug": "icy-blue",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 65,
+   "colors": [
+    "Blue",
+    "Brown"
+   ],
+   "salons": [
+    "haircut-014"
+   ],
+   "salonNames": [
+    "Oomph!"
+   ],
+   "salonCount": 1,
+   "allMakeupSalons": false,
+   "exclusive": true,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-027.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/icy-blue",
+   "face": "images/makeup-faces/makeup-027.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-028",
+   "name": "Icy New Wave",
+   "slug": "icy-new-wave",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 80,
+   "colors": [
+    "Blue",
+    "Purple",
+    "Red"
+   ],
+   "salons": [
+    "haircut-014"
+   ],
+   "salonNames": [
+    "Oomph!"
+   ],
+   "salonCount": 1,
+   "allMakeupSalons": false,
+   "exclusive": true,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-028.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/icy-new-wave",
+   "face": "images/makeup-faces/makeup-028.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-029",
+   "name": "Iridescent Shimmer",
+   "slug": "iridescent-shimmer",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 70,
+   "colors": [
+    "Gray",
+    "Red"
+   ],
+   "salons": [
+    "haircut-013",
+    "haircut-014"
+   ],
+   "salonNames": [
+    "Clip & Fade",
+    "Oomph!"
+   ],
+   "salonCount": 2,
+   "allMakeupSalons": false,
+   "exclusive": false,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-029.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/iridescent-shimmer",
+   "face": "images/makeup-faces/makeup-029.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-030",
+   "name": "Metallic Multi-Tone",
+   "slug": "metallic-multi-tone",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 90,
+   "colors": [
+    "Blue",
+    "Brown"
+   ],
+   "salons": [
+    "haircut-013",
+    "haircut-014"
+   ],
+   "salonNames": [
+    "Clip & Fade",
+    "Oomph!"
+   ],
+   "salonCount": 2,
+   "allMakeupSalons": false,
+   "exclusive": false,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-030.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/metallic-multi-tone",
+   "face": "images/makeup-faces/makeup-030.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-031",
+   "name": "Modern Glam",
+   "slug": "modern-glam",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 75,
+   "colors": [
+    "Brown",
+    "Gray",
+    "Red"
+   ],
+   "salons": [
+    "haircut-011",
+    "haircut-010"
+   ],
+   "salonNames": [
+    "Fabiola’s Unisex Salon",
+    "Salon Belle"
+   ],
+   "salonCount": 2,
+   "allMakeupSalons": false,
+   "exclusive": false,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-031.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/modern-glam",
+   "face": "images/makeup-faces/makeup-031.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-032",
+   "name": "Modern Retro",
+   "slug": "modern-retro",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 50,
+   "colors": [
+    "Brown"
+   ],
+   "salons": [
+    "haircut-016"
+   ],
+   "salonNames": [
+    "A Better You"
+   ],
+   "salonCount": 1,
+   "allMakeupSalons": false,
+   "exclusive": true,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-032.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/modern-retro",
+   "face": "images/makeup-faces/makeup-032.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-033",
+   "name": "Natural Glow",
+   "slug": "natural-glow",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 60,
+   "colors": [
+    "Brown"
+   ],
+   "salons": [
+    "haircut-011"
+   ],
+   "salonNames": [
+    "Fabiola’s Unisex Salon"
+   ],
+   "salonCount": 1,
+   "allMakeupSalons": false,
+   "exclusive": true,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-033.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/natural-glow",
+   "face": "images/makeup-faces/makeup-033.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-034",
+   "name": "Natural Mocha",
+   "slug": "natural-mocha",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 65,
+   "colors": [
+    "Brown"
+   ],
+   "salons": [
+    "haircut-001"
+   ],
+   "salonNames": [
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 1,
+   "allMakeupSalons": false,
+   "exclusive": true,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-034.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/natural-mocha",
+   "face": null,
+   "faceSource": null
+  },
+  {
+   "id": "makeup-035",
+   "name": "Neutral Chola",
+   "slug": "neutral-chola",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 65,
+   "colors": [
+    "Brown",
+    "Red"
+   ],
+   "salons": [
+    "haircut-011",
+    "haircut-019"
+   ],
+   "salonNames": [
+    "Fabiola’s Unisex Salon",
+    "Onyx Salon"
+   ],
+   "salonCount": 2,
+   "allMakeupSalons": false,
+   "exclusive": false,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-035.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/neutral-chola",
+   "face": "images/makeup-faces/makeup-035.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-036",
+   "name": "New Money",
+   "slug": "new-money",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 60,
+   "colors": [
+    "Brown",
+    "Red"
+   ],
+   "salons": [
+    "haircut-006",
+    "haircut-019"
+   ],
+   "salonNames": [
+    "Hair By Clair",
+    "Onyx Salon"
+   ],
+   "salonCount": 2,
+   "allMakeupSalons": false,
+   "exclusive": false,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-036.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/new-money",
+   "face": "images/makeup-faces/makeup-036.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-037",
+   "name": "Orange Multi-Tone",
+   "slug": "orange-multi-tone",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 85,
+   "colors": [
+    "Orange",
+    "Red"
+   ],
+   "salons": [
+    "haircut-014"
+   ],
+   "salonNames": [
+    "Oomph!"
+   ],
+   "salonCount": 1,
+   "allMakeupSalons": false,
+   "exclusive": true,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-037.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/orange-multi-tone",
+   "face": "images/makeup-faces/makeup-037.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-038",
+   "name": "Orange-Purple Neon Cat Eye",
+   "slug": "orange-purple-neon-cat-eye",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 105,
+   "colors": [
+    "Orange",
+    "Purple",
+    "Red"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-007",
+    "haircut-004",
+    "haircut-013",
+    "haircut-011",
+    "haircut-015",
+    "haircut-006",
+    "haircut-005",
+    "haircut-019",
+    "haircut-014",
+    "haircut-017",
+    "haircut-010",
+    "haircut-001"
+   ],
+   "salonNames": [
+    "A Better You",
+    "AU Courant",
+    "Barnacle Beauties",
+    "Clip & Fade",
+    "Fabiola’s Unisex Salon",
+    "Gabriel Wexler",
+    "Hair By Clair",
+    "Lori Scott Hair & Beauty",
+    "Onyx Salon",
+    "Oomph!",
+    "Pearl House Hair Salon",
+    "Salon Belle",
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 13,
+   "allMakeupSalons": true,
+   "exclusive": false,
+   "unlock": {
+    "magazine": "Pout, No. 93",
+    "magazineMarkerId": "style-magazine-002",
+    "magazineMarkerName": "Styling Magazine: Orange Purple Neon Cat Eye (Lucia make-up)",
+    "where": "Luxx Artemis Heights, Ocean Beach: east lift to the penthouse, chest of drawers by the oven",
+    "county": "Vice-Dale",
+    "text": "Unlocks when you scan Pout, No. 93 with the WAiNK app, then buy it at a salon."
+   },
+   "thumb": "images/makeup/makeup-038.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/orange-purple-neon-cat-eye",
+   "face": "images/makeup-faces/makeup-038.webp",
+   "faceSource": "polygon.com/gta-6-lucia-makeup-magazine-locations-all/"
+  },
+  {
+   "id": "makeup-039",
+   "name": "Peach Nude",
+   "slug": "peach-nude",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 75,
+   "colors": [
+    "Brown",
+    "Red"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-015"
+   ],
+   "salonNames": [
+    "A Better You",
+    "Gabriel Wexler"
+   ],
+   "salonCount": 2,
+   "allMakeupSalons": false,
+   "exclusive": false,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-039.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/peach-nude",
+   "face": "images/makeup-faces/makeup-039.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-040",
+   "name": "Pop Star",
+   "slug": "pop-star",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 80,
+   "colors": [
+    "Brown",
+    "Gray",
+    "Red"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-007",
+    "haircut-004",
+    "haircut-013",
+    "haircut-011",
+    "haircut-015",
+    "haircut-006",
+    "haircut-005",
+    "haircut-019",
+    "haircut-014",
+    "haircut-017",
+    "haircut-010",
+    "haircut-001"
+   ],
+   "salonNames": [
+    "A Better You",
+    "AU Courant",
+    "Barnacle Beauties",
+    "Clip & Fade",
+    "Fabiola’s Unisex Salon",
+    "Gabriel Wexler",
+    "Hair By Clair",
+    "Lori Scott Hair & Beauty",
+    "Onyx Salon",
+    "Oomph!",
+    "Pearl House Hair Salon",
+    "Salon Belle",
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 13,
+   "allMakeupSalons": true,
+   "exclusive": false,
+   "unlock": {
+    "magazine": "Pout, No. 93",
+    "magazineMarkerId": "style-magazine-007",
+    "magazineMarkerName": "Styling Magazine: Pop Star (Lucia make-up)",
+    "where": "building east of the Abismo Key State Park car park, by a chair behind it",
+    "county": "Mariana",
+    "text": "Unlocks when you scan Pout, No. 93 with the WAiNK app, then buy it at a salon."
+   },
+   "thumb": "images/makeup/makeup-040.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/pop-star",
+   "face": "images/makeup-faces/makeup-040.webp",
+   "faceSource": "polygon.com/gta-6-lucia-makeup-magazine-locations-all/"
+  },
+  {
+   "id": "makeup-041",
+   "name": "Reverse Cat Eye",
+   "slug": "reverse-cat-eye",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 45,
+   "colors": [
+    "Brown"
+   ],
+   "salons": [
+    "haircut-019"
+   ],
+   "salonNames": [
+    "Onyx Salon"
+   ],
+   "salonCount": 1,
+   "allMakeupSalons": false,
+   "exclusive": true,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-041.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/reverse-cat-eye",
+   "face": "images/makeup-faces/makeup-041.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-042",
+   "name": "Rock Star",
+   "slug": "rock-star",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 70,
+   "colors": [
+    "Black",
+    "Brown",
+    "Red"
+   ],
+   "salons": [
+    "haircut-006",
+    "haircut-019"
+   ],
+   "salonNames": [
+    "Hair By Clair",
+    "Onyx Salon"
+   ],
+   "salonCount": 2,
+   "allMakeupSalons": false,
+   "exclusive": false,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-042.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/rock-star",
+   "face": "images/makeup-faces/makeup-042.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-043",
+   "name": "Silver Cut",
+   "slug": "silver-cut",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 115,
+   "colors": [
+    "Brown",
+    "Gray"
+   ],
+   "salons": [
+    "haircut-013"
+   ],
+   "salonNames": [
+    "Clip & Fade"
+   ],
+   "salonCount": 1,
+   "allMakeupSalons": false,
+   "exclusive": true,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-043.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/silver-cut",
+   "face": "images/makeup-faces/makeup-043.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-044",
+   "name": "Siren Eye",
+   "slug": "siren-eye",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 55,
+   "colors": [
+    "Brown",
+    "Red"
+   ],
+   "salons": [
+    "haircut-013"
+   ],
+   "salonNames": [
+    "Clip & Fade"
+   ],
+   "salonCount": 1,
+   "allMakeupSalons": false,
+   "exclusive": true,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-044.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/siren-eye",
+   "face": "images/makeup-faces/makeup-044.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-045",
+   "name": "Sleepy Eyes",
+   "slug": "sleepy-eyes",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 55,
+   "colors": [
+    "Brown"
+   ],
+   "salons": [
+    "haircut-001"
+   ],
+   "salonNames": [
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 1,
+   "allMakeupSalons": false,
+   "exclusive": true,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-045.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/sleepy-eyes",
+   "face": "images/makeup-faces/makeup-045.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-046",
+   "name": "Smoke & Gloss",
+   "slug": "smoke-and-gloss",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 114,
+   "colors": [
+    "Gray",
+    "Red"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-015",
+    "haircut-006"
+   ],
+   "salonNames": [
+    "A Better You",
+    "Gabriel Wexler",
+    "Hair By Clair"
+   ],
+   "salonCount": 3,
+   "allMakeupSalons": false,
+   "exclusive": false,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-046.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/smoke-and-gloss",
+   "face": "images/makeup-faces/makeup-046.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-047",
+   "name": "Smoky Blackberry",
+   "slug": "smoky-blackberry",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 45,
+   "colors": [
+    "Gray",
+    "Red"
+   ],
+   "salons": [
+    "haircut-010"
+   ],
+   "salonNames": [
+    "Salon Belle"
+   ],
+   "salonCount": 1,
+   "allMakeupSalons": false,
+   "exclusive": true,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-047.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/smoky-blackberry",
+   "face": "images/makeup-faces/makeup-047.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-048",
+   "name": "Smoky Blue",
+   "slug": "smoky-blue",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 130,
+   "colors": [
+    "Blue",
+    "Red"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-007",
+    "haircut-004",
+    "haircut-013",
+    "haircut-011",
+    "haircut-015",
+    "haircut-006",
+    "haircut-005",
+    "haircut-019",
+    "haircut-014",
+    "haircut-017",
+    "haircut-010",
+    "haircut-001"
+   ],
+   "salonNames": [
+    "A Better You",
+    "AU Courant",
+    "Barnacle Beauties",
+    "Clip & Fade",
+    "Fabiola’s Unisex Salon",
+    "Gabriel Wexler",
+    "Hair By Clair",
+    "Lori Scott Hair & Beauty",
+    "Onyx Salon",
+    "Oomph!",
+    "Pearl House Hair Salon",
+    "Salon Belle",
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 13,
+   "allMakeupSalons": true,
+   "exclusive": false,
+   "unlock": {
+    "magazine": "Pout, No. 93",
+    "magazineMarkerId": "style-magazine-003",
+    "magazineMarkerName": "Styling Magazine: Blue Smoky (Lucia make-up)",
+    "where": "Easy Inn on I-404, Port Gellhorn, on the floor by a pool lounger",
+    "county": "Kelly",
+    "text": "Unlocks when you scan Pout, No. 93 with the WAiNK app, then buy it at a salon."
+   },
+   "thumb": "images/makeup/makeup-048.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/smoky-blue",
+   "face": "images/makeup-faces/makeup-048.webp",
+   "faceSource": "polygon.com/gta-6-lucia-makeup-magazine-locations-all/"
+  },
+  {
+   "id": "makeup-049",
+   "name": "Smoky Bronze",
+   "slug": "smoky-bronze",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 50,
+   "colors": [
+    "Black",
+    "Brown",
+    "Red"
+   ],
+   "salons": [
+    "haircut-010"
+   ],
+   "salonNames": [
+    "Salon Belle"
+   ],
+   "salonCount": 1,
+   "allMakeupSalons": false,
+   "exclusive": true,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-049.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/smoky-bronze",
+   "face": "images/makeup-faces/makeup-049.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-050",
+   "name": "Smoky Peach",
+   "slug": "smoky-peach",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 60,
+   "colors": [
+    "Gray",
+    "Red"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-015"
+   ],
+   "salonNames": [
+    "A Better You",
+    "Gabriel Wexler"
+   ],
+   "salonCount": 2,
+   "allMakeupSalons": false,
+   "exclusive": false,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-050.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/smoky-peach",
+   "face": "images/makeup-faces/makeup-050.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-051",
+   "name": "Smoky Raspberry",
+   "slug": "smoky-raspberry",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 60,
+   "colors": [
+    "Brown",
+    "Red"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-010"
+   ],
+   "salonNames": [
+    "A Better You",
+    "Salon Belle"
+   ],
+   "salonCount": 2,
+   "allMakeupSalons": false,
+   "exclusive": false,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-051.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/smoky-raspberry",
+   "face": "images/makeup-faces/makeup-051.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-052",
+   "name": "Smoky White Gold",
+   "slug": "smoky-white-gold",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 50,
+   "colors": [
+    "Brown",
+    "Gray",
+    "Red"
+   ],
+   "salons": [
+    "haircut-013",
+    "haircut-014"
+   ],
+   "salonNames": [
+    "Clip & Fade",
+    "Oomph!"
+   ],
+   "salonCount": 2,
+   "allMakeupSalons": false,
+   "exclusive": false,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-052.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/smoky-white-gold",
+   "face": "images/makeup-faces/makeup-052.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-053",
+   "name": "Soft Dewy Neutral",
+   "slug": "soft-dewy-neutral",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 45,
+   "colors": [
+    "Brown",
+    "Red"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-007",
+    "haircut-004",
+    "haircut-013",
+    "haircut-011",
+    "haircut-015",
+    "haircut-006",
+    "haircut-005",
+    "haircut-019",
+    "haircut-014",
+    "haircut-017",
+    "haircut-010",
+    "haircut-001"
+   ],
+   "salonNames": [
+    "A Better You",
+    "AU Courant",
+    "Barnacle Beauties",
+    "Clip & Fade",
+    "Fabiola’s Unisex Salon",
+    "Gabriel Wexler",
+    "Hair By Clair",
+    "Lori Scott Hair & Beauty",
+    "Onyx Salon",
+    "Oomph!",
+    "Pearl House Hair Salon",
+    "Salon Belle",
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 13,
+   "allMakeupSalons": true,
+   "exclusive": false,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-053.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/soft-dewy-neutral",
+   "face": "images/makeup-faces/makeup-053.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-054",
+   "name": "Soft E-Girl",
+   "slug": "soft-e-girl",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 80,
+   "colors": [
+    "Brown",
+    "Red"
+   ],
+   "salons": [
+    "haircut-013"
+   ],
+   "salonNames": [
+    "Clip & Fade"
+   ],
+   "salonCount": 1,
+   "allMakeupSalons": false,
+   "exclusive": true,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-054.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/soft-e-girl",
+   "face": "images/makeup-faces/makeup-054.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-055",
+   "name": "Soft Taupe",
+   "slug": "soft-taupe",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 70,
+   "colors": [
+    "Brown",
+    "Gray",
+    "Red"
+   ],
+   "salons": [
+    "haircut-001"
+   ],
+   "salonNames": [
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 1,
+   "allMakeupSalons": false,
+   "exclusive": true,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-055.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/soft-taupe",
+   "face": "images/makeup-faces/makeup-055.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-056",
+   "name": "Sparkly Messy Eye",
+   "slug": "sparkly-messy-eye",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 95,
+   "colors": [
+    "Black",
+    "Brown"
+   ],
+   "salons": [
+    "haircut-001"
+   ],
+   "salonNames": [
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 1,
+   "allMakeupSalons": false,
+   "exclusive": true,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-056.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/sparkly-messy-eye",
+   "face": "images/makeup-faces/makeup-056.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-057",
+   "name": "Strawberry Latte",
+   "slug": "strawberry-latte",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 65,
+   "colors": [
+    "Brown",
+    "Red"
+   ],
+   "salons": [
+    "haircut-015",
+    "haircut-006",
+    "haircut-019"
+   ],
+   "salonNames": [
+    "Gabriel Wexler",
+    "Hair By Clair",
+    "Onyx Salon"
+   ],
+   "salonCount": 3,
+   "allMakeupSalons": false,
+   "exclusive": false,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-057.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/strawberry-latte",
+   "face": "images/makeup-faces/makeup-057.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-058",
+   "name": "Subtle Natural",
+   "slug": "subtle-natural",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 40,
+   "colors": [
+    "Brown",
+    "Red"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-007",
+    "haircut-004",
+    "haircut-013",
+    "haircut-011",
+    "haircut-015",
+    "haircut-006",
+    "haircut-005",
+    "haircut-019",
+    "haircut-014",
+    "haircut-017",
+    "haircut-010",
+    "haircut-001"
+   ],
+   "salonNames": [
+    "A Better You",
+    "AU Courant",
+    "Barnacle Beauties",
+    "Clip & Fade",
+    "Fabiola’s Unisex Salon",
+    "Gabriel Wexler",
+    "Hair By Clair",
+    "Lori Scott Hair & Beauty",
+    "Onyx Salon",
+    "Oomph!",
+    "Pearl House Hair Salon",
+    "Salon Belle",
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 13,
+   "allMakeupSalons": true,
+   "exclusive": false,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-058.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/subtle-natural",
+   "face": "images/makeup-faces/makeup-058.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-059",
+   "name": "Subtle Sunkissed",
+   "slug": "subtle-sunkissed",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 50,
+   "colors": [
+    "Brown"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-007",
+    "haircut-004",
+    "haircut-013",
+    "haircut-011",
+    "haircut-015",
+    "haircut-006",
+    "haircut-005",
+    "haircut-019",
+    "haircut-014",
+    "haircut-017",
+    "haircut-010",
+    "haircut-001"
+   ],
+   "salonNames": [
+    "A Better You",
+    "AU Courant",
+    "Barnacle Beauties",
+    "Clip & Fade",
+    "Fabiola’s Unisex Salon",
+    "Gabriel Wexler",
+    "Hair By Clair",
+    "Lori Scott Hair & Beauty",
+    "Onyx Salon",
+    "Oomph!",
+    "Pearl House Hair Salon",
+    "Salon Belle",
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 13,
+   "allMakeupSalons": true,
+   "exclusive": false,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-059.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/subtle-sunkissed",
+   "face": "images/makeup-faces/makeup-059.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-060",
+   "name": "Sultry Grunge",
+   "slug": "sultry-grunge",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 70,
+   "colors": [
+    "Black",
+    "Brown",
+    "Red"
+   ],
+   "salons": [
+    "haircut-013",
+    "haircut-014"
+   ],
+   "salonNames": [
+    "Clip & Fade",
+    "Oomph!"
+   ],
+   "salonCount": 2,
+   "allMakeupSalons": false,
+   "exclusive": false,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-060.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/sultry-grunge",
+   "face": "images/makeup-faces/makeup-060.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  },
+  {
+   "id": "makeup-061",
+   "name": "Sunset Blush",
+   "slug": "sunset-blush",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 60,
+   "colors": [
+    "Brown",
+    "Red"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-007",
+    "haircut-004",
+    "haircut-013",
+    "haircut-011",
+    "haircut-015",
+    "haircut-006",
+    "haircut-005",
+    "haircut-019",
+    "haircut-014",
+    "haircut-017",
+    "haircut-010",
+    "haircut-001"
+   ],
+   "salonNames": [
+    "A Better You",
+    "AU Courant",
+    "Barnacle Beauties",
+    "Clip & Fade",
+    "Fabiola’s Unisex Salon",
+    "Gabriel Wexler",
+    "Hair By Clair",
+    "Lori Scott Hair & Beauty",
+    "Onyx Salon",
+    "Oomph!",
+    "Pearl House Hair Salon",
+    "Salon Belle",
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 13,
+   "allMakeupSalons": true,
+   "exclusive": false,
+   "unlock": {
+    "magazine": "Pout, No. 93",
+    "magazineMarkerId": "magazine-049",
+    "magazineMarkerName": "Styling Magazine: Sunset Blush (Lucia make-up)",
+    "where": "aqua blue house on Sunset Dr, north of the Christmas House in Key Lento, on the bed",
+    "county": "Mariana",
+    "text": "Unlocks when you scan Pout, No. 93 with the WAiNK app, then buy it at a salon."
+   },
+   "thumb": "images/makeup/makeup-061.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/sunset-blush",
+   "face": "images/makeup-faces/makeup-061.webp",
+   "faceSource": "polygon.com/gta-6-lucia-makeup-magazine-locations-all/"
+  },
+  {
+   "id": "makeup-062",
+   "name": "Tiger Eyes",
+   "slug": "tiger-eyes",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 85,
+   "colors": [
+    "Brown",
+    "Gray",
+    "Red"
+   ],
+   "salons": [
+    "haircut-016",
+    "haircut-007",
+    "haircut-004",
+    "haircut-013",
+    "haircut-011",
+    "haircut-015",
+    "haircut-006",
+    "haircut-005",
+    "haircut-019",
+    "haircut-014",
+    "haircut-017",
+    "haircut-010",
+    "haircut-001"
+   ],
+   "salonNames": [
+    "A Better You",
+    "AU Courant",
+    "Barnacle Beauties",
+    "Clip & Fade",
+    "Fabiola’s Unisex Salon",
+    "Gabriel Wexler",
+    "Hair By Clair",
+    "Lori Scott Hair & Beauty",
+    "Onyx Salon",
+    "Oomph!",
+    "Pearl House Hair Salon",
+    "Salon Belle",
+    "Sara's Unisex Salon"
+   ],
+   "salonCount": 13,
+   "allMakeupSalons": true,
+   "exclusive": false,
+   "unlock": {
+    "magazine": "Pout, No. 93",
+    "magazineMarkerId": "magazine-060",
+    "magazineMarkerName": "Styling Magazine: Tiger Eyes (Lucia make-up)",
+    "where": "Lot 6 building on NE 15th St, Stockyard: climb to the roof, office table",
+    "county": "Vice-Dale",
+    "text": "Unlocks when you scan Pout, No. 93 with the WAiNK app, then buy it at a salon."
+   },
+   "thumb": "images/makeup/makeup-062.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/tiger-eyes",
+   "face": "images/makeup-faces/makeup-062.webp",
+   "faceSource": "polygon.com/gta-6-lucia-makeup-magazine-locations-all/"
+  },
+  {
+   "id": "makeup-063",
+   "name": "Vinewood Glam",
+   "slug": "vinewood-glam",
+   "category": "Makeup",
+   "character": "Lucia",
+   "price": 145,
+   "colors": [
+    "Black",
+    "Brown"
+   ],
+   "salons": [
+    "haircut-011"
+   ],
+   "salonNames": [
+    "Fabiola’s Unisex Salon"
+   ],
+   "salonCount": 1,
+   "allMakeupSalons": false,
+   "exclusive": true,
+   "unlock": null,
+   "thumb": "images/makeup/makeup-063.webp",
+   "imageKind": "palette swatch",
+   "photoSource": "gtafits.com/items/vinewood-glam",
+   "face": "images/makeup-faces/makeup-063.webp",
+   "faceSource": "gamerant.com/gta-6-all-makeup-nails-lucia/"
+  }
+ ],
+ "salons": [
+  {
+   "id": "haircut-016",
+   "name": "A Better You",
+   "district": "Belville",
+   "nails": true,
+   "makeup": [
+    "makeup-001",
+    "makeup-002",
+    "makeup-004",
+    "makeup-009",
+    "makeup-010",
+    "makeup-019",
+    "makeup-025",
+    "makeup-026",
+    "makeup-032",
+    "makeup-038",
+    "makeup-039",
+    "makeup-040",
+    "makeup-046",
+    "makeup-048",
+    "makeup-050",
+    "makeup-051",
+    "makeup-053",
+    "makeup-058",
+    "makeup-059",
+    "makeup-061",
+    "makeup-062"
+   ],
+   "count": 21
+  },
+  {
+   "id": "haircut-007",
+   "name": "AU Courant",
+   "district": "Peacock Bay",
+   "nails": false,
+   "makeup": [
+    "makeup-001",
+    "makeup-002",
+    "makeup-019",
+    "makeup-026",
+    "makeup-038",
+    "makeup-040",
+    "makeup-048",
+    "makeup-053",
+    "makeup-058",
+    "makeup-059",
+    "makeup-061",
+    "makeup-062"
+   ],
+   "count": 12
+  },
+  {
+   "id": "haircut-004",
+   "name": "Barnacle Beauties",
+   "district": "Key Lento",
+   "nails": false,
+   "makeup": [
+    "makeup-001",
+    "makeup-002",
+    "makeup-019",
+    "makeup-026",
+    "makeup-038",
+    "makeup-040",
+    "makeup-048",
+    "makeup-053",
+    "makeup-058",
+    "makeup-059",
+    "makeup-061",
+    "makeup-062"
+   ],
+   "count": 12
+  },
+  {
+   "id": "haircut-013",
+   "name": "Clip & Fade",
+   "district": "Stockyard",
+   "nails": false,
+   "makeup": [
+    "makeup-001",
+    "makeup-002",
+    "makeup-007",
+    "makeup-011",
+    "makeup-019",
+    "makeup-026",
+    "makeup-029",
+    "makeup-030",
+    "makeup-038",
+    "makeup-040",
+    "makeup-043",
+    "makeup-044",
+    "makeup-048",
+    "makeup-052",
+    "makeup-053",
+    "makeup-054",
+    "makeup-058",
+    "makeup-059",
+    "makeup-060",
+    "makeup-061",
+    "makeup-062"
+   ],
+   "count": 21
+  },
+  {
+   "id": "haircut-011",
+   "name": "Fabiola’s Unisex Salon",
+   "district": "Rockridge",
+   "nails": true,
+   "makeup": [
+    "makeup-001",
+    "makeup-002",
+    "makeup-003",
+    "makeup-004",
+    "makeup-007",
+    "makeup-008",
+    "makeup-019",
+    "makeup-022",
+    "makeup-026",
+    "makeup-031",
+    "makeup-033",
+    "makeup-035",
+    "makeup-038",
+    "makeup-040",
+    "makeup-048",
+    "makeup-053",
+    "makeup-058",
+    "makeup-059",
+    "makeup-061",
+    "makeup-062",
+    "makeup-063"
+   ],
+   "count": 21
+  },
+  {
+   "id": "haircut-015",
+   "name": "Gabriel Wexler",
+   "district": "Ocean Beach",
+   "nails": true,
+   "makeup": [
+    "makeup-001",
+    "makeup-002",
+    "makeup-009",
+    "makeup-018",
+    "makeup-019",
+    "makeup-021",
+    "makeup-022",
+    "makeup-024",
+    "makeup-026",
+    "makeup-038",
+    "makeup-039",
+    "makeup-040",
+    "makeup-046",
+    "makeup-048",
+    "makeup-050",
+    "makeup-053",
+    "makeup-057",
+    "makeup-058",
+    "makeup-059",
+    "makeup-061",
+    "makeup-062"
+   ],
+   "count": 21
+  },
+  {
+   "id": "haircut-006",
+   "name": "Hair By Clair",
+   "district": "Capri",
+   "nails": true,
+   "makeup": [
+    "makeup-001",
+    "makeup-002",
+    "makeup-009",
+    "makeup-013",
+    "makeup-018",
+    "makeup-019",
+    "makeup-021",
+    "makeup-024",
+    "makeup-026",
+    "makeup-036",
+    "makeup-038",
+    "makeup-040",
+    "makeup-042",
+    "makeup-046",
+    "makeup-048",
+    "makeup-053",
+    "makeup-057",
+    "makeup-058",
+    "makeup-059",
+    "makeup-061",
+    "makeup-062"
+   ],
+   "count": 21
+  },
+  {
+   "id": "haircut-005",
+   "name": "Lori Scott Hair & Beauty",
+   "district": "Watson Bay",
+   "nails": false,
+   "makeup": [
+    "makeup-001",
+    "makeup-002",
+    "makeup-019",
+    "makeup-026",
+    "makeup-038",
+    "makeup-040",
+    "makeup-048",
+    "makeup-053",
+    "makeup-058",
+    "makeup-059",
+    "makeup-061",
+    "makeup-062"
+   ],
+   "count": 12
+  },
+  {
+   "id": "haircut-019",
+   "name": "Onyx Salon",
+   "district": "Decor District",
+   "nails": true,
+   "makeup": [
+    "makeup-001",
+    "makeup-002",
+    "makeup-005",
+    "makeup-010",
+    "makeup-015",
+    "makeup-019",
+    "makeup-021",
+    "makeup-026",
+    "makeup-035",
+    "makeup-036",
+    "makeup-038",
+    "makeup-040",
+    "makeup-041",
+    "makeup-042",
+    "makeup-048",
+    "makeup-053",
+    "makeup-057",
+    "makeup-058",
+    "makeup-059",
+    "makeup-061",
+    "makeup-062"
+   ],
+   "count": 21
+  },
+  {
+   "id": "haircut-014",
+   "name": "Oomph!",
+   "district": "Washington Beach",
+   "nails": true,
+   "makeup": [
+    "makeup-001",
+    "makeup-002",
+    "makeup-019",
+    "makeup-023",
+    "makeup-025",
+    "makeup-026",
+    "makeup-027",
+    "makeup-028",
+    "makeup-029",
+    "makeup-030",
+    "makeup-037",
+    "makeup-038",
+    "makeup-040",
+    "makeup-048",
+    "makeup-052",
+    "makeup-053",
+    "makeup-058",
+    "makeup-059",
+    "makeup-060",
+    "makeup-061",
+    "makeup-062"
+   ],
+   "count": 21
+  },
+  {
+   "id": "haircut-017",
+   "name": "Pearl House Hair Salon",
+   "district": "Port Gellhorn",
+   "nails": false,
+   "makeup": [
+    "makeup-001",
+    "makeup-002",
+    "makeup-019",
+    "makeup-026",
+    "makeup-038",
+    "makeup-040",
+    "makeup-048",
+    "makeup-053",
+    "makeup-058",
+    "makeup-059",
+    "makeup-061",
+    "makeup-062"
+   ],
+   "count": 12
+  },
+  {
+   "id": "haircut-010",
+   "name": "Salon Belle",
+   "district": "Rockridge",
+   "nails": true,
+   "makeup": [
+    "makeup-001",
+    "makeup-002",
+    "makeup-004",
+    "makeup-011",
+    "makeup-014",
+    "makeup-015",
+    "makeup-019",
+    "makeup-022",
+    "makeup-026",
+    "makeup-031",
+    "makeup-038",
+    "makeup-040",
+    "makeup-047",
+    "makeup-048",
+    "makeup-049",
+    "makeup-051",
+    "makeup-053",
+    "makeup-058",
+    "makeup-059",
+    "makeup-061",
+    "makeup-062"
+   ],
+   "count": 21
+  },
+  {
+   "id": "haircut-001",
+   "name": "Sara's Unisex Salon",
+   "district": "Hamlet",
+   "nails": true,
+   "makeup": [
+    "makeup-001",
+    "makeup-002",
+    "makeup-006",
+    "makeup-012",
+    "makeup-016",
+    "makeup-017",
+    "makeup-019",
+    "makeup-020",
+    "makeup-022",
+    "makeup-026",
+    "makeup-034",
+    "makeup-038",
+    "makeup-040",
+    "makeup-045",
+    "makeup-048",
+    "makeup-053",
+    "makeup-055",
+    "makeup-056",
+    "makeup-058",
+    "makeup-059",
+    "makeup-061",
+    "makeup-062"
+   ],
+   "count": 22
+  }
+ ],
+ "faceNote": "face is a real in-game close-up of Lucia wearing that makeup, cropped from salon-menu or magazine-guide screenshots. null means no public close-up was found."
+}
