@@ -946,7 +946,7 @@
   }
 
   // ===== STEPS (numbered walkthrough derived from verified source text) =====
-  const STEPS_CATS = ['story-location', 'strangers-freaks', 'easter-egg', 'random-event'];
+  const STEPS_CATS = ['story-location', 'strangers-freaks', 'easter-egg', 'random-event', 'coll-waink-peewee'];
   function splitSentences(text) {
     const t = String(text || '').replace(/\s+/g, ' ').trim();
     if (!t) return [];
