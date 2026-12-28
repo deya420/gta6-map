@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <script>
+    (function () {
+      var g = new URLSearchParams(location.search).get('game');
+      if (g === 'gta6') { try { localStorage.setItem('cody_map_game', 'gta6'); } catch (e) {} location.replace('index.html?game=gta6'); }
+      else { try { localStorage.setItem('cody_map_game', 'oot'); } catch (e) {} }
+    })();
+  </script>
+  <title>Legend of Zelda: Ocarina of Time (Switch 2) Interactive Map</title>
+  <meta name="description" content="Interactive Hyrule map for The Legend of Zelda: Ocarina of Time on Switch 2 — dungeons, Great Fairies, Gold Skulltulas, Pieces of Heart, warp songs, shops, grottos, walkthrough steps and custom pins." />
+  <meta name="theme-color" content="#0b0d17" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="Hyrule Map" />
+  <link rel="apple-touch-icon" sizes="180x180" href="icons/oot/apple-touch-icon.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/oot/icon-192.png" />
+  <link rel="manifest" href="manifest-oot.json" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
+  <link rel="stylesheet" href="styles.css?v=15" />
+  <link rel="stylesheet" href="games-switcher.css?v=1" />
+  <link rel="stylesheet" href="oot.css?v=2" />
+</head>
+<body class="oot-theme">
+  <div id="app">
+    <button id="expandSidebarBtn" class="expand-sidebar-btn" aria-label="Open Panel" title="Open Panel">
+      <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <span>Menu</span>
+    </button>
+
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-header">
+        <div class="brand">
+          <img class="brand-badge" src="icons/oot/icon-192.png" alt="Triforce" width="38" height="38" />
+          <div class="brand-text">
+            <h1>HYRULE MAP</h1>
+            <p>Ocarina of Time · Switch 2 · Dungeons · Collectibles</p>
+          </div>
+        </div>
+        <button id="collapseSidebarBtn" class="icon-btn" aria-label="Collapse Panel" title="Collapse Panel">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m15 18-6-6 6-6"/></svg>
+        </button>
+      </div>
+
+      <div class="games-switch" id="gamesSwitch" aria-label="Switch game">
+        <div class="games-switch-label">Games</div>
+        <div class="games-switch-row">
+          <a class="game-chip" data-game="gta6" href="index.html?game=gta6"><span class="game-chip-ico">🌴</span><span>GTA 6</span></a>
+          <a class="game-chip active" data-game="oot" href="oot.html?game=oot" aria-current="page"><span class="game-chip-ico">▲</span><span>Zelda: Ocarina of Time</span><small>Switch 2</small></a>
+        </div>
+      </div>
+
+      <div class="global-search-wrap">
+        <svg class="search-icon" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <input id="globalSearch" type="search" placeholder="Search dungeons, skulltulas, hearts, songs, areas..." autocomplete="off" />
+        <button id="globalSearchClear" class="clear-btn hidden" aria-label="Clear">&times;</button>
+      </div>
+      <div id="globalSearchResults" class="search-dropdown hidden"></div>
+
+      <nav class="main-tabs five-tabs" role="tablist">
+        <button class="tab-btn active" data-tab="map" role="tab"><span>🗺️</span><span>Map</span></button>
+        <button class="tab-btn" data-tab="steps" role="tab"><span>📜</span><span>Guides</span></button>
+        <button class="tab-btn" data-tab="pins" role="tab"><span>📍</span><span>Pins</span> <span class="badge" id="pinsBadge">0</span></button>
+        <button class="tab-btn" data-tab="areas" role="tab"><span>🧭</span><span>Areas</span></button>
+        <button class="tab-btn" data-tab="tracker" role="tab"><span>✅</span><span>Tracker</span> <span class="badge trk-tab-badge" id="trackerBadge">0</span></button>
+      </nav>
+
+      <div class="tab-panels-container">
+        <section id="panel-map" class="tab-panel active">
+          <div class="panel-row-between">
+            <strong class="oot-section-title">Hyrule Locations</strong>
+            <span>
+              <button type="button" class="mini-link" id="showAllLayersBtn">Show all</button>
+              <button type="button" class="mini-link" id="hideAllLayersBtn">Hide all</button>
+            </span>
+          </div>
+          <label class="trk-hide-row"><input type="checkbox" id="favoritesOnlyToggle" /> <span>Favorites Only on Map</span> <span class="layer-cnt" id="favCountPill">0</span></label>
+          <div id="layerList" class="layer-list"></div>
+          <div class="divider"></div>
+          <input id="dirSearch" type="search" class="pin-search" placeholder="Search locations in these categories..." autocomplete="off" />
+          <div id="directoryList" class="card-list"></div>
+        </section>
+
+        <section id="panel-steps" class="tab-panel">
+          <div class="areas-head">
+            <div class="areas-title">📜 Guides</div>
+            <p class="hint-text">Hearts, items, weapons, main quest and masks. Check off steps, and tap a location to jump to its zone map.</p>
+          </div>
+          <input id="guideSearch" type="search" class="pin-search" placeholder="Filter guides (hearts, Biggoron, masks)..." autocomplete="off" />
+          <div class="areas-head" style="display:none">
+          </div>
+          <div id="guidesList"></div>
+        </section>
+
+        <section id="panel-pins" class="tab-panel">
+          <div class="pins-top-actions">
+            <button id="sidebarDropPinBtn" class="btn-primary full-width">+ Drop New Pin on Map</button>
+            <p class="hint-text">Tip: You can also <strong>right-click</strong> (or long-press) anywhere on the map to pin exact coordinates.</p>
+          </div>
+          <input id="pinSearch" type="search" class="pin-search" placeholder="Search your saved pins..." autocomplete="off" />
+          <div id="customPinsList" class="card-list"></div>
+        </section>
+
+        <section id="panel-areas" class="tab-panel">
+          <div class="areas-head">
+            <div class="areas-title">🗺️ Hyrule Regions &amp; Areas</div>
+            <p class="hint-text">Regions, villages and landmarks of Hyrule. Tap an area to fly there.</p>
+          </div>
+          <input id="areasSearch" type="search" class="pin-search" placeholder="Search areas (e.g. Kokiri Forest, Lake Hylia)..." autocomplete="off" />
+          <div id="areasList" class="areas-list"></div>
+        </section>
+
+        <section id="panel-tracker" class="tab-panel">
+          <div id="trackerSummary" class="trk-summary"></div>
+          <label class="trk-hide-row"><input type="checkbox" id="hideCompletedToggle" /> <span>Hide Completed Pins on the map</span></label>
+          <div class="chip-row" id="trackerStatusChips">
+            <button class="chip active" data-trk-status="all">All</button>
+            <button class="chip" data-trk-status="remaining">Remaining</button>
+            <button class="chip" data-trk-status="done">Done</button>
+          </div>
+          <input id="trackerSearch" type="search" class="pin-search" placeholder="Search tracker: dungeons, skulltulas, hearts..." autocomplete="off" />
+          <div id="trackerCount" class="trk-count"></div>
+          <div id="trackerList" class="card-list"></div>
+        </section>
+      </div>
+
+      <div id="detailDrawer" class="detail-drawer hidden" aria-label="Location Details">
+        <div class="drawer-back-bar">
+          <button id="closeDrawerBtn" class="drawer-back-btn" aria-label="Back to Tabs">← Back</button>
+        </div>
+        <div id="drawerContent" class="drawer-content"></div>
+      </div>
+    </aside>
+
+    <main class="map-stage">
+      <div id="map"></div>
+
+      <button id="mapSearchBtn" class="map-search-btn" aria-label="Search the map" title="Search">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span>Search</span>
+      </button>
+      <div id="mapSearch" class="map-search" role="search">
+        <div class="map-search-bar">
+          <svg class="search-icon" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="mapSearchInput" type="search" placeholder="Search dungeons, skulltulas, hearts, songs, areas..." autocomplete="off" enterkeyhint="search" aria-label="Search all map locations" />
+          <button id="mapSearchClose" class="map-search-close" aria-label="Close search">&times;</button>
+        </div>
+        <div id="mapSearchResults" class="map-search-results hidden" role="listbox"></div>
+      </div>
+
+      <div class="map-hud-top">
+        <button id="dropPinHudBtn" class="hud-btn" title="Click map to drop a custom pin">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <span>Drop Pin</span>
+        </button>
+        <button id="resetViewBtn" class="hud-btn" title="Reset Map View">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+        </button>
+      </div>
+
+      <div id="highlightBanner" class="highlight-banner hidden">
+        <span id="highlightBannerText"></span>
+        <button id="clearHighlightBtn" class="mini-btn">Clear</button>
+      </div>
+
+      <div id="dropPinBanner" class="drop-pin-banner hidden">
+        <span>Tap anywhere on Hyrule to place your custom pin</span>
+        <button id="cancelDropPinBtn" class="mini-btn">Cancel</button>
+      </div>
+
+      <div class="coords-hud" id="coordsHud" title="Map coordinates (image pixels)">
+        <span class="coords-label">COORDS</span>
+        <span id="coordsValue">X: 0 &nbsp; Y: 0</span>
+      </div>
+    </main>
+
+    <div id="pinModal" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+      <div class="modal-card pin-modal-card">
+        <div class="modal-header">
+          <h2 id="pinModalTitle">Add Custom Pin</h2>
+          <button id="closePinModalBtn" class="icon-btn">&times;</button>
+        </div>
+        <form id="pinForm">
+          <input type="hidden" id="pinEditId" />
+          <div class="coords-preview-row"><span>Coordinates:</span> <strong id="pinModalCoords">X: 0, Y: 0</strong></div>
+          <label class="field"><span>Location Name</span><input id="pinNameInput" type="text" required placeholder="e.g. Hidden grotto I found" maxlength="60" /></label>
+          <div class="field pin-icon-field">
+            <span>Pin Logo</span>
+            <input type="hidden" id="pinIconInput" value="star" />
+            <div class="pin-icon-grid" id="pinIconGrid" role="radiogroup" aria-label="Pin logo"></div>
+          </div>
+          <div class="field pin-color-field">
+            <span>Color</span>
+            <div class="color-swatches" id="pinColorSwatches">
+              <button type="button" class="cswatch active" data-color="#d4a72c" style="background:#d4a72c"></button>
+              <button type="button" class="cswatch" data-color="#10b981" style="background:#10b981"></button>
+              <button type="button" class="cswatch" data-color="#3b82f6" style="background:#3b82f6"></button>
+              <button type="button" class="cswatch" data-color="#ef4444" style="background:#ef4444"></button>
+              <button type="button" class="cswatch" data-color="#f472b6" style="background:#f472b6"></button>
+              <button type="button" class="cswatch" data-color="#a855f7" style="background:#a855f7"></button>
+            </div>
+          </div>
+          <label class="field"><span>Notes</span><textarea id="pinNotesInput" rows="3" placeholder="Optional notes, reminders, route tips..."></textarea></label>
+          <div class="modal-actions">
+            <button type="button" id="cancelPinModalBtn" class="btn-secondary">Cancel</button>
+            <button type="submit" class="btn-primary">Save Pin</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <div id="locPicker" class="loc-picker hidden" role="dialog" aria-modal="true">
+      <div class="loc-picker-sheet">
+        <div class="loc-picker-head">
+          <div><div class="loc-picker-title" id="locPickerTitle">Choose a location</div><div class="loc-picker-sub" id="locPickerSub"></div></div>
+          <button type="button" class="loc-picker-close" id="locPickerClose" aria-label="Close">&times;</button>
+        </div>
+        <div class="loc-picker-list" id="locPickerList"></div>
+      </div>
+    </div>
+
+    <div id="toast" class="toast hidden"></div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script src="oot-data.js?v=2"></script>
+  <script src="oot-zones.js?v=2"></script>
+  <script src="oot.js?v=2"></script>
+</body>
+</html>

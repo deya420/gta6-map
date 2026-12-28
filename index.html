@@ -2,6 +2,15 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+  <script>
+    (function () {
+      var g = new URLSearchParams(location.search).get('game');
+      var last = null; try { last = localStorage.getItem('cody_map_game'); } catch (e) {}
+      if (g === 'oot') { try { localStorage.setItem('cody_map_game', 'oot'); } catch (e) {} location.replace('oot.html?game=oot'); return; }
+      if (g === 'gta6') { try { localStorage.setItem('cody_map_game', 'gta6'); } catch (e) {} return; }
+      if (last !== 'gta6') { location.replace('oot.html?game=oot'); }
+    })();
+  </script>
   <meta name="referrer" content="no-referrer" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <title>GTA 6 Interactive Map — Salons, Hair, Clothes &amp; Outfits</title>
@@ -16,6 +25,7 @@
   <link rel="manifest" href="manifest.json" />
   <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="" />
   <link rel="stylesheet" href="styles.css?v=15" />
+  <link rel="stylesheet" href="games-switcher.css?v=1" />
 </head>
 <body>
   <div id="app">
@@ -38,6 +48,14 @@
         <button id="collapseSidebarBtn" class="icon-btn" aria-label="Collapse Panel" title="Collapse Panel">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="m15 18-6-6 6-6"/></svg>
         </button>
+      </div>
+
+      <div class="games-switch" id="gamesSwitch" aria-label="Switch game">
+        <div class="games-switch-label">Games</div>
+        <div class="games-switch-row">
+          <a class="game-chip active" data-game="gta6" href="index.html?game=gta6" aria-current="page"><span class="game-chip-ico">🌴</span><span>GTA 6</span></a>
+          <a class="game-chip" data-game="oot" href="oot.html?game=oot"><span class="game-chip-ico">▲</span><span>Zelda: Ocarina of Time</span><small>Switch 2</small></a>
+        </div>
       </div>
 
       <!-- Global Search -->

@@ -1,0 +1,25 @@
+{
+  "name": "Legend of Zelda: Ocarina of Time (Switch 2) Interactive Map",
+  "short_name": "Hyrule Map",
+  "description": "Interactive Hyrule map for Ocarina of Time on Switch 2 with a Games switcher to the GTA 6 map.",
+  "start_url": "./oot.html?game=oot",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b0d17",
+  "theme_color": "#0b0d17",
+  "icons": [
+    {
+      "src": "icons/oot/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/oot/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
