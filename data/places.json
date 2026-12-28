@@ -508,5 +508,29 @@
   "x": -2638,
   "y": -8614,
   "kind": "water"
+ },
+ {
+  "name": "South Port Gellhorn",
+  "x": -6344,
+  "y": 3372,
+  "kind": "district",
+  "tier": "minor",
+  "source": "district name on existing map pins (ammu-nation-002, unique-weapon-104)"
+ },
+ {
+  "name": "Northwest Port Gellhorn",
+  "x": -6745,
+  "y": 4039,
+  "kind": "district",
+  "tier": "minor",
+  "source": "district name on existing map pins (ammu-nation-023, clothing-pickups-111)"
+ },
+ {
+  "name": "North Balsero",
+  "x": -2564,
+  "y": 1376,
+  "kind": "district",
+  "tier": "minor",
+  "source": "district name on existing map pin (ammu-nation-018)"
  }
 ]

@@ -2312,7 +2312,7 @@
       const name = String(p.name || '');
       const isCounty = p.kind === 'county' || /county/i.test(name);
       const region = isCounty ? 'County' : (p.county ? p.county + ' County' : 'Town');
-      idx.push({ kind: 'place', id: 'place:' + name, x: p.x, y: p.y, name, n: name.toLowerCase(), cat: '__place', catText: (isCounty ? 'county ' : 'town ') + 'town county city place',
+      idx.push({ kind: 'place', id: 'place:' + name, x: p.x, y: p.y, name, n: name.toLowerCase(), cat: '__place', catText: (isCounty ? 'county ' : 'town ') + 'town county city place area areas district region neighborhood island',
         region, r: region.toLowerCase(), reward: '', rw: '', b: '', type: '' });
     }
     for (const p of (state.customPins || [])) {
@@ -2393,7 +2393,7 @@
     if (kind === 'place') {
       const p = PLACES.find(x => 'place:' + x.name === id);
       if (!p) return;
-      map.flyTo(L.latLng(p.y, p.x), p.kind === 'county' ? 2 : Math.max(map.getZoom(), 4), { duration: 0.9 });
+      flyToPlace(p);
       showToast('📍 ' + p.name);
       return;
     }
@@ -2485,6 +2485,7 @@
     document.querySelectorAll('.main-tabs .tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tabName));
     document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('active', p.id === 'panel-' + tabName));
     if (tabName === 'tracker') renderTrackerPanel();
+    if (tabName === 'areas') renderAreasPanel();
   }
 
   function wireEvents() {
@@ -2494,6 +2495,14 @@
 
     document.querySelectorAll('.main-tabs .tab-btn').forEach(btn => {
       btn.onclick = () => switchTab(btn.dataset.tab);
+    });
+    if ($('areasSearch')) $('areasSearch').addEventListener('input', renderAreasPanel);
+    if ($('areasFilter')) $('areasFilter').querySelectorAll('[data-areas]').forEach(btn => {
+      btn.onclick = () => {
+        areasFilter = btn.dataset.areas;
+        $('areasFilter').querySelectorAll('[data-areas]').forEach(b => b.classList.toggle('active', b === btn));
+        renderAreasPanel();
+      };
     });
 
     $('storesSubTabs').querySelectorAll('.sub-tab').forEach(btn => {
@@ -3049,22 +3058,173 @@
     renderClothingCatalog();
   }
 
+  // ===== PLACE LABELS: 3 tiers with zoom-responsive size, fading and collision avoidance =====
+  // Tier 1: counties + big regions. Tier 2: cities, main towns, big areas. Tier 3: districts, small islands/keys, water.
+  const placeLabelItems = [];
+  function placeLabelTier(p) {
+    if (p.kind === 'county' || p.kind === 'region') return 1;
+    if (p.tier === 'minor' || p.kind === 'district' || p.kind === 'water') return 3;
+    return 2;
+  }
+
+  function flyToPlace(p) {
+    const tier = placeLabelTier(p);
+    const z = tier === 1 ? 2 : tier === 2 ? 3 : 5;
+    map.flyTo(L.latLng(p.y, p.x), z, { duration: 0.9 });
+    showToast('📍 ' + p.name);
+    if (window.innerWidth <= 820) setSidebarCollapsed(true);
+  }
+
+  // ===== AREAS PANEL =====
+  let areasFilter = 'all';
+  function areaTierLabel(t) {
+    return t === 1 ? 'County / Big Region' : t === 2 ? 'City / Town / Big Area' : 'District / Neighborhood / Small Area';
+  }
+  function renderAreasPanel() {
+    const list = $('areasList');
+    if (!list) return;
+    const q = normQ(($('areasSearch') || {}).value || '');
+    const groups = [
+      [1, 'Counties & Big Regions'],
+      [2, 'Major Cities, Towns & Big Areas'],
+      [3, 'Smaller Districts, Neighborhoods & Islands'],
+    ];
+    let html = '';
+    let total = 0;
+    groups.forEach(([tier, title]) => {
+      if (areasFilter !== 'all' && String(tier) !== areasFilter) return;
+      const items = PLACES.filter(p => placeLabelTier(p) === tier && (!q || normQ(p.name).includes(q)))
+        .sort((a, b) => a.name.localeCompare(b.name));
+      if (!items.length) return;
+      total += items.length;
+      html += '<div class="areas-group"><div class="areas-group-title"><span>' + title + '</span><span class="areas-count">' + items.length + '</span></div>' +
+        items.map(p => '<button class="area-row tier' + tier + '" data-area="' + esc(p.name) + '"><span class="area-dot"></span><span class="area-name">' + esc(p.name) + '</span><span class="area-kind">' + esc(p.kind === 'water' ? 'water' : p.kind) + '</span></button>').join('') +
+        '</div>';
+    });
+    list.innerHTML = html || '<p class="hint-text">No areas match “' + esc(q) + '”.</p>';
+    list.querySelectorAll('[data-area]').forEach(btn => {
+      btn.onclick = () => {
+        const p = PLACES.find(x => x.name === btn.dataset.area);
+        if (p) flyToPlace(p);
+      };
+    });
+  }
+
   function renderPlaceLabels(places) {
     if (!places || !places.length) return;
     if (!map.getPane('placeLabelsPane')) {
       const pane = map.createPane('placeLabelsPane');
-      pane.style.zIndex = '650'; // above the marker pane (600) so pins never cover County / Town names
+      pane.style.zIndex = '660'; // above the marker pane (600) so pins never cover County / Town names
       pane.style.pointerEvents = 'none';
     }
     places.forEach(p => {
+      const tier = placeLabelTier(p);
       const icon = L.divIcon({
         className: 'place-label-wrap',
-        html: '<span class="place-label kind-' + esc(p.kind) + (p.tier ? ' tier-' + esc(p.tier) : '') + '"' + ((p.dx || p.dy) ? ' style="margin-left:' + ((p.dx || 0) / 32) + 'px;margin-top:' + (-(p.dy || 0) / 32) + 'px"' : '') + '>' + esc(p.name) + '</span>',
+        html: '<span class="place-label kind-' + esc(p.kind) + (p.tier ? ' tier-' + esc(p.tier) : '') + ' tier' + tier + '"' + ((p.dx || p.dy) ? ' style="margin-left:' + ((p.dx || 0) / 32) + 'px;top:' + (-(p.dy || 0) / 32) + 'px"' : '') + '>' + esc(p.name) + '</span>',
         iconSize: [0, 0],
         iconAnchor: [0, 0]
       });
-      L.marker([p.y, p.x], { icon, interactive: false, keyboard: false, pane: 'placeLabelsPane' }).addTo(map);
+      const mk = L.marker([p.y, p.x], { icon, interactive: false, keyboard: false, pane: 'placeLabelsPane' }).addTo(map);
+      placeLabelItems.push({ p, tier, mk });
     });
+    map.on('zoomend moveend resize', updatePlaceLabels);
+    updatePlaceLabels();
+  }
+
+  function labelLerp(z, stops) {
+    if (z <= stops[0][0]) return stops[0][1];
+    for (let i = 1; i < stops.length; i++) {
+      if (z <= stops[i][0]) {
+        const [z0, v0] = stops[i - 1], [z1, v1] = stops[i];
+        return v0 + (v1 - v0) * (z - z0) / (z1 - z0);
+      }
+    }
+    return stops[stops.length - 1][1];
+  }
+  // [zoom, value] curves: big when zoomed out, smaller as you zoom in
+  const LABEL_CURVES = {
+    1: { size: [[0, 1.3], [1, 1.15], [2, 0.95], [3, 0.78], [4, 0.7]], opacity: [[0, 1], [1.5, 1], [2.5, 0.7], [3, 0.35], [3.5, 0]] },
+    2: { size: [[1, 1.15], [2, 1.0], [3, 0.88], [4, 0.76], [5, 0.7]], opacity: [[0.4, 0], [1, 1], [3, 1], [4, 0.6], [4.6, 0]] },
+    3: { size: [[2.5, 1.0], [4, 0.95], [5, 0.85], [6, 0.76], [7, 0.68]], opacity: [[2.4, 0], [3, 1], [7, 1]] },
+  };
+
+  function updatePlaceLabels() {
+    if (!map || !placeLabelItems.length) return;
+    const z = map.getZoom();
+    const phone = window.innerWidth <= 820;
+    placeLabelItems.forEach(it => {
+      const el = it.mk.getElement();
+      const span = el && el.querySelector('.place-label');
+      if (!span) return;
+      const c = LABEL_CURVES[it.tier];
+      const op = labelLerp(z, c.opacity);
+      const sc = labelLerp(z, c.size) * (phone && it.tier === 1 ? 0.85 : 1);
+      span.style.setProperty('--lbl-scale', sc.toFixed(3));
+      span.style.opacity = op.toFixed(3);
+      span.style.visibility = op <= 0.02 ? 'hidden' : 'visible';
+      it.span = span;
+      it.op = op;
+      span.classList.remove('lbl-collide');
+      span.style.setProperty('--lbl-nudge', '0px');
+      // vertical label offsets must use `top` (relative): margin-top collapses through the 0-height marker wrapper and does nothing
+      const fz = Math.pow(2, z - 2); // GTABase offsets are screen px tuned for zoom 2
+      span.style.marginLeft = it.p.dx ? ((it.p.dx || 0) / 32 * fz).toFixed(1) + 'px' : '';
+      span.style.top = it.p.dy ? (-(it.p.dy || 0) / 32 * fz).toFixed(1) + 'px' : '';
+    });
+    // collision avoidance: higher tier first, then bigger labels; hide a label that overlaps one already kept
+    const order = placeLabelItems.filter(it => it.span && it.op > 0.02).sort((a, b) =>
+      a.tier - b.tier || (b.span.offsetWidth * b.span.offsetHeight) - (a.span.offsetWidth * a.span.offsetHeight));
+    const kept = [];
+    const pad = 2;
+    const mapRect = $('map').getBoundingClientRect();
+    order.forEach(it => {
+      const r = it.span.getBoundingClientRect();
+      const hit = kept.some(k => !(r.right + pad < k.left || r.left - pad > k.right || r.bottom + pad < k.top || r.top - pad > k.bottom));
+      // hide tier 3 labels cut by the edge of the visible map so partial names don't show
+      const inView = r.left >= mapRect.left - 1 && r.right <= mapRect.right + 1;
+      if (hit && it.tier === 1) {
+        // big labels: try sliding up or down just enough to clear the overlap before hiding
+        const sc1 = parseFloat(it.span.style.getPropertyValue('--lbl-scale')) || 1;
+        let movedOk = null;
+        for (const dir of [-1, 1]) {
+          let rr = { left: r.left, right: r.right, top: r.top, bottom: r.bottom };
+          for (let k = 0; k < 6; k++) {
+            const blockers = kept.filter(q => !(rr.right + pad < q.left || rr.left - pad > q.right || rr.bottom + pad < q.top || rr.top - pad > q.bottom));
+            if (!blockers.length) break;
+            let dy = 0;
+            blockers.forEach(q => { dy = dir < 0 ? Math.min(dy, q.top - pad - rr.bottom - 1) : Math.max(dy, q.bottom + pad - rr.top + 1); });
+            rr = { left: rr.left, right: rr.right, top: rr.top + dy, bottom: rr.bottom + dy };
+          }
+          const still = kept.some(q => !(rr.right + pad < q.left || rr.left - pad > q.right || rr.bottom + pad < q.top || rr.top - pad > q.bottom));
+          if (!still && Math.abs(rr.top - r.top) <= 40) { movedOk = rr; break; }
+        }
+        if (movedOk) {
+          it.span.style.top = ((parseFloat(it.span.style.top) || 0) + (movedOk.top - r.top)).toFixed(1) + 'px';
+          kept.push(movedOk);
+          return;
+        }
+      }
+      if (hit || (!inView && it.tier === 3)) { it.span.classList.add('lbl-collide'); return; }
+      if (!inView && it.tier < 3) {
+        // shift big labels inward so the whole name stays on screen (only if it then overlaps nothing)
+        let shift = 0;
+        if (r.left < mapRect.left + 9) shift = mapRect.left + 9 - r.left;
+        else if (r.right > mapRect.right - 9) shift = mapRect.right - 9 - r.right;
+        if (shift && r.width <= mapRect.width - 18) {
+          const moved = { left: r.left + shift, right: r.right + shift, top: r.top, bottom: r.bottom };
+          const clash = kept.some(k => !(moved.right + pad < k.left || moved.left - pad > k.right || moved.bottom + pad < k.top || moved.top - pad > k.bottom));
+          if (!clash) {
+            const sc = parseFloat(it.span.style.getPropertyValue('--lbl-scale')) || 1;
+            it.span.style.setProperty('--lbl-nudge', (shift / sc).toFixed(1) + 'px');
+            kept.push(moved);
+            return;
+          }
+        }
+      }
+      kept.push(r);
+    });
+
   }
 
   async function boot() {
