@@ -650,6 +650,878 @@
    "description": "Open the Peewees post on Snapmatic first to start the quest, or the billboard can't be scanned. East shore of Lake Leonida, by the north-west corner of Mount Hailes Country Club, on the east side of the highway. Scan the north side of the billboard.",
    "image": "images/unlocks/waink-curiosity-065-thumb.webp",
    "imageFull": "images/unlocks/waink-curiosity-065.webp"
+  },
+  {
+   "id": "clothing-pickups-091",
+   "name": "Clive's Bucket Hat",
+   "x": -2502,
+   "y": -1579,
+   "description": "Clive the chimp's hat: pick it up after the Dodos Rising mission with Clive.",
+   "image": "images/unlocks/clothing-pickups-091-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-091.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Aleksandar Janjus",
+   "steps": [
+    "Go to Clive's Bucket Hat in VC International Airport, Vice-Dale County (X: -2502, Y: -1579).",
+    "Clive the chimp's hat: pick it up after the Dodos Rising mission with Clive."
+   ],
+   "district": "VC International Airport",
+   "county": "Vice-Dale"
+  },
+  {
+   "id": "clothing-pickups-071",
+   "name": "Gellhorn Raceway Cap",
+   "x": -6721,
+   "y": 2340,
+   "description": "On the table where Wade, the race organizer, stands.",
+   "image": "images/unlocks/clothing-pickups-071-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-071.webp",
+   "category": "clothing-unlock",
+   "shotBy": "B1G TA1GER",
+   "steps": [
+    "Go to Gellhorn Raceway Cap in Port Gellhorn, Kelly County (X: -6721, Y: 2340).",
+    "On the table where Wade, the race organizer, stands."
+   ],
+   "district": "Port Gellhorn",
+   "county": "Kelly"
+  },
+  {
+   "id": "clothing-pickups-072",
+   "name": "Raffia Panama Hat",
+   "x": -1067,
+   "y": 1250,
+   "description": "On the couch inside the cigar shop, by the shutter door.",
+   "image": "images/unlocks/clothing-pickups-072-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-072.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Jimmy Bayer",
+   "steps": [
+    "Go to Raffia Panama Hat in La Perle, Vice-Dale County (X: -1067, Y: 1250).",
+    "On the couch inside the cigar shop, by the shutter door."
+   ],
+   "district": "La Perle",
+   "county": "Vice-Dale"
+  },
+  {
+   "id": "clothing-pickups-092",
+   "name": "Scuba Gear",
+   "x": -201,
+   "y": -20,
+   "description": "On the left side of the deck of a boat, across from Pollo Diablo.",
+   "image": "images/unlocks/clothing-pickups-092-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-092.webp",
+   "category": "clothing-unlock",
+   "shotBy": "David",
+   "steps": [
+    "Go to Scuba Gear in Downtown, Vice-Dale County (X: -201, Y: -20).",
+    "On the left side of the deck of a boat, across from Pollo Diablo."
+   ],
+   "district": "Downtown",
+   "county": "Vice-Dale"
+  },
+  {
+   "id": "clothing-pickups-074",
+   "name": "Scuba Gear",
+   "x": 1035,
+   "y": 504,
+   "description": "On the dock, next to the white storage box.",
+   "image": "images/unlocks/clothing-pickups-074-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-074.webp",
+   "category": "clothing-unlock",
+   "shotBy": "B1G TA1GER",
+   "steps": [
+    "Go to Scuba Gear in Starfish Island, Vice-Dale County (X: 1035, Y: 504).",
+    "On the dock, next to the white storage box."
+   ],
+   "district": "Starfish Island",
+   "county": "Vice-Dale"
+  },
+  {
+   "id": "clothing-pickups-075",
+   "name": "Scuba Gear",
+   "x": 810,
+   "y": 711,
+   "description": "On the dock, next to the cooler.",
+   "image": "images/unlocks/clothing-pickups-075-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-075.webp",
+   "category": "clothing-unlock",
+   "shotBy": "B1G TA1GER",
+   "steps": [
+    "Go to Scuba Gear in Starfish Island, Vice-Dale County (X: 810, Y: 711).",
+    "On the dock, next to the cooler."
+   ],
+   "district": "Starfish Island",
+   "county": "Vice-Dale"
+  },
+  {
+   "id": "clothing-pickups-076",
+   "name": "Dirt Merchants Merchandise",
+   "x": -6408,
+   "y": 2778,
+   "description": "On the second floor of the Dirt Merchants workshop: T-shirts, tank tops and caps to buy.",
+   "image": "images/unlocks/clothing-pickups-076-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-076.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Caio",
+   "steps": [
+    "Go to Dirt Merchants Merchandise in Port Gellhorn, Kelly County (X: -6408, Y: 2778).",
+    "On the second floor of the Dirt Merchants workshop: T-shirts, tank tops and caps to buy."
+   ],
+   "district": "Port Gellhorn",
+   "county": "Kelly"
+  },
+  {
+   "id": "clothing-pickups-077",
+   "name": "Scuba Gear",
+   "x": -1186,
+   "y": 7566,
+   "description": "On the boat on the trailer.",
+   "image": "images/unlocks/clothing-pickups-077-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-077.webp",
+   "category": "clothing-unlock",
+   "shotBy": "C x s s i e",
+   "steps": [
+    "Go to Scuba Gear in Millport, Lummox County (X: -1186, Y: 7566).",
+    "On the boat on the trailer."
+   ],
+   "district": "Millport",
+   "county": "Lummox"
+  },
+  {
+   "id": "clothing-pickups-078",
+   "name": "Dynamix Fitness Tank Top",
+   "x": -364,
+   "y": 1502,
+   "description": "On sale at the front counter of the gym: one tank top for Jason and one for Lucia.",
+   "image": "images/unlocks/clothing-pickups-078-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-078.webp",
+   "category": "clothing-unlock",
+   "shotBy": "B1G TA1GER",
+   "morePhotos": [
+    {
+     "full": "images/unlocks/clothing-pickups-078-2.webp",
+     "thumb": "images/unlocks/clothing-pickups-078-2-thumb.webp",
+     "caption": "Dynamix Fitness Tank Top (photo 2)"
+    }
+   ],
+   "steps": [
+    "Go to Dynamix Fitness Tank Top in Bayside, Vice-Dale County (X: -364, Y: 1502).",
+    "On sale at the front counter of the gym: one tank top for Jason and one for Lucia."
+   ],
+   "district": "Bayside",
+   "county": "Vice-Dale"
+  },
+  {
+   "id": "clothing-pickups-079",
+   "name": "Changing Bag (swimwear)",
+   "x": -2532,
+   "y": -3882,
+   "description": "In the back of one of the boats on the trailers.",
+   "image": "images/unlocks/clothing-pickups-079-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-079.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Avelli Lux",
+   "steps": [
+    "Go to Changing Bag (swimwear) in Hamlet, Vice-Dale County (X: -2532, Y: -3882).",
+    "In the back of one of the boats on the trailers."
+   ],
+   "district": "Hamlet",
+   "county": "Vice-Dale"
+  },
+  {
+   "id": "clothing-pickups-080",
+   "name": "Scuba Gear",
+   "x": -2764,
+   "y": -6063,
+   "description": "Outside the back of the house, against the davit.",
+   "image": "images/unlocks/clothing-pickups-080-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-080.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Amberlyn White",
+   "steps": [
+    "Go to Scuba Gear in Key Lento, Mariana County (X: -2764, Y: -6063).",
+    "Outside the back of the house, against the davit."
+   ],
+   "district": "Key Lento",
+   "county": "Mariana"
+  },
+  {
+   "id": "clothing-pickups-081",
+   "name": "Delgado & Sons T-Shirts",
+   "x": -1841,
+   "y": 374,
+   "description": "T-shirts to buy inside the store, including the Barracho Graphic T-Shirt.",
+   "image": "images/unlocks/clothing-pickups-081-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-081.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Daizuko",
+   "steps": [
+    "Go to Delgado & Sons T-Shirts in Balsero, Vice-Dale County (X: -1841, Y: 374).",
+    "T-shirts to buy inside the store, including the Barracho Graphic T-Shirt."
+   ],
+   "district": "Balsero",
+   "county": "Vice-Dale"
+  },
+  {
+   "id": "clothing-pickups-082",
+   "name": "Scuba Gear",
+   "x": -2537,
+   "y": -4609,
+   "description": "At the top of the dock.",
+   "image": "images/unlocks/clothing-pickups-082-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-082.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Amberlyn White",
+   "steps": [
+    "Go to Scuba Gear in Hamlet, Mariana County (X: -2537, Y: -4609).",
+    "At the top of the dock."
+   ],
+   "district": "Hamlet",
+   "county": "Mariana"
+  },
+  {
+   "id": "clothing-pickups-083",
+   "name": "Scuba Gear",
+   "x": -2592,
+   "y": -4632,
+   "description": "At the top of the main dock, across from the fire hose.",
+   "image": "images/unlocks/clothing-pickups-083-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-083.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Amberlyn White",
+   "steps": [
+    "Go to Scuba Gear in Hamlet, Mariana County (X: -2592, Y: -4632).",
+    "At the top of the main dock, across from the fire hose."
+   ],
+   "district": "Hamlet",
+   "county": "Mariana"
+  },
+  {
+   "id": "clothing-pickups-084",
+   "name": "Scuba Gear",
+   "x": -100,
+   "y": 104,
+   "description": "On the back of the yacht \"What's Kraken\".",
+   "image": "images/unlocks/clothing-pickups-084-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-084.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Avelli Lux",
+   "steps": [
+    "Go to Scuba Gear in Downtown, Vice-Dale County (X: -100, Y: 104).",
+    "On the back of the yacht \"What's Kraken\"."
+   ],
+   "district": "Downtown",
+   "county": "Vice-Dale"
+  },
+  {
+   "id": "clothing-pickups-085",
+   "name": "Island Dreams Merchandise",
+   "x": -1994,
+   "y": -5703,
+   "description": "T-shirts to buy from Kenton.",
+   "image": "images/unlocks/clothing-pickups-085-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-085.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Flamingo",
+   "morePhotos": [
+    {
+     "full": "images/unlocks/clothing-pickups-085-2.webp",
+     "thumb": "images/unlocks/clothing-pickups-085-2-thumb.webp",
+     "caption": "Island Dreams Merchandise (photo 2)"
+    }
+   ],
+   "steps": [
+    "Go to Island Dreams Merchandise in Key Lento, Mariana County (X: -1994, Y: -5703).",
+    "T-shirts to buy from Kenton."
+   ],
+   "district": "Key Lento",
+   "county": "Mariana"
+  },
+  {
+   "id": "clothing-pickups-086",
+   "name": "Scuba Gear",
+   "x": 2136,
+   "y": 205,
+   "description": "Inside the lifeguard stand.",
+   "image": "images/unlocks/clothing-pickups-086-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-086.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Jacob Kerr",
+   "steps": [
+    "Go to Scuba Gear in Ocean Beach, Vice-Dale County (X: 2136, Y: 205).",
+    "Inside the lifeguard stand."
+   ],
+   "district": "Ocean Beach",
+   "county": "Vice-Dale"
+  },
+  {
+   "id": "clothing-pickups-087",
+   "name": "Hollow Earth T-Shirts",
+   "x": -4756,
+   "y": 2480,
+   "description": "Two T-shirts to buy from Andrew: Dig the Truth and Hollow Earth. Not available later in the story.",
+   "image": "images/unlocks/clothing-pickups-087-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-087.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Ash",
+   "steps": [
+    "Go to Hollow Earth T-Shirts in Emerald Springs, Kelly County (X: -4756, Y: 2480).",
+    "Two T-shirts to buy from Andrew: Dig the Truth and Hollow Earth.",
+    "Not available later in the story."
+   ],
+   "district": "Emerald Springs",
+   "county": "Kelly"
+  },
+  {
+   "id": "clothing-pickups-088",
+   "name": "Changing Bag (swimwear)",
+   "x": -6113,
+   "y": -1265,
+   "description": "On a boat on dry land at the end of the road.",
+   "image": "images/unlocks/clothing-pickups-088-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-088.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Michal Muránský",
+   "steps": [
+    "Go to Changing Bag (swimwear) in Capri, Mariana County (X: -6113, Y: -1265).",
+    "On a boat on dry land at the end of the road."
+   ],
+   "district": "Capri",
+   "county": "Mariana"
+  },
+  {
+   "id": "clothing-pickups-089",
+   "name": "Changing Bag (swimwear)",
+   "x": -2011,
+   "y": -5689,
+   "description": "At the end of the dock.",
+   "image": "images/unlocks/clothing-pickups-089-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-089.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Jacob Kerr",
+   "steps": [
+    "Go to Changing Bag (swimwear) in Key Lento, Mariana County (X: -2011, Y: -5689).",
+    "At the end of the dock."
+   ],
+   "district": "Key Lento",
+   "county": "Mariana"
+  },
+  {
+   "id": "clothing-pickups-090",
+   "name": "Scuba Gear",
+   "x": -1440.4,
+   "y": -6876.9,
+   "description": "Inside the facility, next to the pool.",
+   "image": "images/unlocks/clothing-pickups-090-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-090.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Karolane Lapointe champagne",
+   "steps": [
+    "Go to Scuba Gear in Key Lento, Mariana County (X: -1440.4, Y: -6876.9).",
+    "Inside the facility, next to the pool."
+   ],
+   "district": "Key Lento",
+   "county": "Mariana"
+  },
+  {
+   "id": "clothing-pickups-073",
+   "name": "Bancroft's Bracelet",
+   "x": -6526,
+   "y": -4432,
+   "description": "Inside the safe of the shipwreck (code 0521), in the room next to the bridge.",
+   "image": "images/unlocks/clothing-pickups-073-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-073.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Jimmy Bayer",
+   "steps": [
+    "Go to Bancroft's Bracelet in Watson Bay, Mariana County (X: -6526, Y: -4432).",
+    "Inside the safe of the shipwreck (code 0521), in the room next to the bridge."
+   ],
+   "district": "Watson Bay",
+   "county": "Mariana"
+  },
+  {
+   "id": "clothing-pickups-098",
+   "name": "Scuba Gear",
+   "x": -830,
+   "y": -2395,
+   "description": "On the dock, next to the white storage box.",
+   "image": "images/unlocks/clothing-pickups-098-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-098.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Karolane Lapointe champagne",
+   "steps": [
+    "Go to Scuba Gear in Peacock Bay, Vice-Dale County (X: -830, Y: -2395).",
+    "On the dock, next to the white storage box."
+   ],
+   "district": "Peacock Bay",
+   "county": "Vice-Dale"
+  },
+  {
+   "id": "clothing-pickups-103",
+   "name": "Changing Bag (swimwear)",
+   "x": -4589,
+   "y": -3274,
+   "description": "In the boat on dry land behind the marina.",
+   "image": "images/unlocks/clothing-pickups-103-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-103.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Jacob Kerr",
+   "steps": [
+    "Go to Changing Bag (swimwear) in Watson Bay, Mariana County (X: -4589, Y: -3274).",
+    "In the boat on dry land behind the marina."
+   ],
+   "district": "Watson Bay",
+   "county": "Mariana"
+  },
+  {
+   "id": "clothing-pickups-099",
+   "name": "Scuba Gear",
+   "x": -4733,
+   "y": -3110,
+   "description": "On the side of the house.",
+   "image": "images/unlocks/clothing-pickups-099-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-099.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Jacob Kerr",
+   "steps": [
+    "Go to Scuba Gear in Watson Bay, Mariana County (X: -4733, Y: -3110).",
+    "On the side of the house."
+   ],
+   "district": "Watson Bay",
+   "county": "Mariana"
+  },
+  {
+   "id": "clothing-pickups-100",
+   "name": "Scuba Gear",
+   "x": -5143,
+   "y": -2876,
+   "description": "On the boat at the dock.",
+   "image": "images/unlocks/clothing-pickups-100-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-100.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Jacob Kerr",
+   "steps": [
+    "Go to Scuba Gear in Watson Bay, Mariana County (X: -5143, Y: -2876).",
+    "On the boat at the dock."
+   ],
+   "district": "Watson Bay",
+   "county": "Mariana"
+  },
+  {
+   "id": "clothing-pickups-104",
+   "name": "Changing Bag (swimwear)",
+   "x": -5306,
+   "y": -2923,
+   "description": "On the boat at the dock.",
+   "image": "images/unlocks/clothing-pickups-104-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-104.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Jacob Kerr",
+   "steps": [
+    "Go to Changing Bag (swimwear) in Watson Bay, Mariana County (X: -5306, Y: -2923).",
+    "On the boat at the dock."
+   ],
+   "district": "Watson Bay",
+   "county": "Mariana"
+  },
+  {
+   "id": "clothing-pickups-105",
+   "name": "Changing Bag (swimwear)",
+   "x": -5199,
+   "y": -3151,
+   "description": "In the small boat.",
+   "image": "images/unlocks/clothing-pickups-105-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-105.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Jacob Kerr",
+   "steps": [
+    "Go to Changing Bag (swimwear) in Watson Bay, Mariana County (X: -5199, Y: -3151).",
+    "In the small boat."
+   ],
+   "district": "Watson Bay",
+   "county": "Mariana"
+  },
+  {
+   "id": "clothing-pickups-097",
+   "name": "Dodos Rising Cap",
+   "x": -1593,
+   "y": -2436,
+   "description": "During the Free the Bear Protest: tell the driver to open the doors, let the bear run off, then pick up the cap from the ground.",
+   "image": "images/unlocks/clothing-pickups-097-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-097.webp",
+   "category": "clothing-unlock",
+   "shotBy": "B1G TA1GER",
+   "steps": [
+    "Go to Dodos Rising Cap in Southside, Vice-Dale County (X: -1593, Y: -2436).",
+    "During the Free the Bear Protest: tell the driver to open the doors, let the bear run off, then pick up the cap from the ground."
+   ],
+   "district": "Southside",
+   "county": "Vice-Dale"
+  },
+  {
+   "id": "clothing-pickups-101",
+   "name": "Scuba Gear",
+   "x": -1164,
+   "y": -656,
+   "description": "Outside the building, under the window.",
+   "image": "images/unlocks/clothing-pickups-101-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-101.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Islam Ragaie (Sam Madian)",
+   "steps": [
+    "Go to Scuba Gear in Salton, Vice-Dale County (X: -1164, Y: -656).",
+    "Outside the building, under the window."
+   ],
+   "district": "Salton",
+   "county": "Vice-Dale"
+  },
+  {
+   "id": "clothing-pickups-106",
+   "name": "Rico's Tank Tops",
+   "x": -1275,
+   "y": 796,
+   "description": "On sale at Rico's Convenience Store: one tank top for Jason and one for Lucia.",
+   "image": "images/unlocks/clothing-pickups-106-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-106.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Jet Frances",
+   "steps": [
+    "Go to Rico's Tank Tops in Rockridge, Vice-Dale County (X: -1275, Y: 796).",
+    "On sale at Rico's Convenience Store: one tank top for Jason and one for Lucia."
+   ],
+   "district": "Rockridge",
+   "county": "Vice-Dale"
+  },
+  {
+   "id": "clothing-pickups-102",
+   "name": "Scuba Gear",
+   "x": -6260,
+   "y": -6456,
+   "description": "Towards the end of the dock, by the lifebuoy.",
+   "image": "images/unlocks/clothing-pickups-102-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-102.webp",
+   "category": "clothing-unlock",
+   "shotBy": "jazeamaze",
+   "steps": [
+    "Go to Scuba Gear in Southwind, Mariana County (X: -6260, Y: -6456).",
+    "Towards the end of the dock, by the lifebuoy."
+   ],
+   "district": "Southwind",
+   "county": "Mariana"
+  },
+  {
+   "id": "clothing-pickups-094",
+   "name": "Alvan's Square Glasses",
+   "x": -2979,
+   "y": 7022,
+   "description": "At the end of the Missing Persons side mission, go alone: win the fight before he reaches the hole, then pick up the glasses.; Missable: Missing Persons",
+   "image": "images/unlocks/clothing-pickups-094-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-094.webp",
+   "category": "clothing-unlock",
+   "shotBy": "J B",
+   "morePhotos": [
+    {
+     "full": "images/unlocks/clothing-pickups-094-2.webp",
+     "thumb": "images/unlocks/clothing-pickups-094-2-thumb.webp",
+     "caption": "Alvan's Square Glasses (photo 2)"
+    }
+   ],
+   "steps": [
+    "Go to Alvan's Square Glasses in Mount Kalaga, Lummox County (X: -2979, Y: 7022).",
+    "At the end of the Missing Persons side mission, go alone: win the fight before he reaches the hole, then pick up the glasses.",
+    "Missable: Missing Persons."
+   ],
+   "district": "Mount Kalaga",
+   "county": "Lummox"
+  },
+  {
+   "id": "clothing-pickups-095",
+   "name": "Cool Glasses",
+   "x": -3807,
+   "y": -5221,
+   "description": "In the loot box at the camp where Cool Dog takes you on his jet ski.",
+   "image": "images/unlocks/clothing-pickups-095-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-095.webp",
+   "category": "clothing-unlock",
+   "shotBy": "J B",
+   "steps": [
+    "Go to Cool Glasses in Grassrivers, Mariana County (X: -3807, Y: -5221).",
+    "In the loot box at the camp where Cool Dog takes you on his jet ski."
+   ],
+   "district": "Grassrivers",
+   "county": "Mariana"
+  },
+  {
+   "id": "clothing-pickups-096",
+   "name": "J & L Baseball Caps",
+   "x": -4082,
+   "y": 7401,
+   "description": "Smoke the bong on the table, then look up above the tallest part of the ruin: shoot the see-through block and the two caps drop.",
+   "image": "images/unlocks/clothing-pickups-096-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-096.webp",
+   "category": "clothing-unlock",
+   "shotBy": "J B",
+   "morePhotos": [
+    {
+     "full": "images/unlocks/clothing-pickups-096-2.webp",
+     "thumb": "images/unlocks/clothing-pickups-096-2-thumb.webp",
+     "caption": "J & L Baseball Caps (photo 2)"
+    }
+   ],
+   "steps": [
+    "Go to J & L Baseball Caps in Mount Kalaga, Lummox County (X: -4082, Y: 7401).",
+    "Smoke the bong on the table, then look up above the tallest part of the ruin: shoot the see-through block and the two caps drop."
+   ],
+   "district": "Mount Kalaga",
+   "county": "Lummox"
+  },
+  {
+   "id": "clothing-pickups-093",
+   "name": "Scuba Gear",
+   "x": -2894,
+   "y": -6633,
+   "description": "At the end of the dock, between the two white storage boxes.",
+   "image": "images/unlocks/clothing-pickups-093-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-093.webp",
+   "category": "clothing-unlock",
+   "shotBy": "JB431",
+   "steps": [
+    "Go to Scuba Gear in Key Lento, Mariana County (X: -2894, Y: -6633).",
+    "At the end of the dock, between the two white storage boxes."
+   ],
+   "district": "Key Lento",
+   "county": "Mariana"
+  },
+  {
+   "id": "clothing-pickups-107",
+   "name": "Pollo Diablo Cap",
+   "x": -622,
+   "y": 4839,
+   "description": "Knock out the woman asking for cheese at the drive-thru, then go inside: the manager gives you the cap.",
+   "image": "images/unlocks/clothing-pickups-107-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-107.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Dante Arzate",
+   "steps": [
+    "Go to Pollo Diablo Cap in Waning Sands, Leonard County (X: -622, Y: 4839).",
+    "Knock out the woman asking for cheese at the drive-thru, then go inside: the manager gives you the cap."
+   ],
+   "district": "Waning Sands",
+   "county": "Leonard"
+  },
+  {
+   "id": "clothing-pickups-108",
+   "name": "Alvan's Square Glasses",
+   "x": -6430.9,
+   "y": 3339.5,
+   "description": "At the end of the Missing Persons side mission, go with both Jason and Lucia: pick up the glasses in the hideout as Jason.; Missable: Missing Persons",
+   "image": "images/unlocks/clothing-pickups-108-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-108.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Max",
+   "morePhotos": [
+    {
+     "full": "images/unlocks/clothing-pickups-108-2.webp",
+     "thumb": "images/unlocks/clothing-pickups-108-2-thumb.webp",
+     "caption": "Alvan's Square Glasses (photo 2)"
+    }
+   ],
+   "steps": [
+    "Go to Alvan's Square Glasses in Port Gellhorn, Kelly County (X: -6430.9, Y: 3339.5).",
+    "At the end of the Missing Persons side mission, go with both Jason and Lucia: pick up the glasses in the hideout as Jason.",
+    "Missable: Missing Persons."
+   ],
+   "district": "Port Gellhorn",
+   "county": "Kelly"
+  },
+  {
+   "id": "clothing-pickups-109",
+   "name": "247 Big Chug Tank Top",
+   "x": -6364,
+   "y": 3528,
+   "description": "On sale at the 247 store.",
+   "image": "images/unlocks/clothing-pickups-109-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-109.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Flamingo",
+   "steps": [
+    "Go to 247 Big Chug Tank Top in Port Gellhorn, Kelly County (X: -6364, Y: 3528).",
+    "On sale at the 247 store."
+   ],
+   "district": "Port Gellhorn",
+   "county": "Kelly"
+  },
+  {
+   "id": "clothing-pickups-110",
+   "name": "Sarena's Tank Tops",
+   "x": -6540,
+   "y": 3612,
+   "description": "On sale at Sarena's Bargain Store, along with flip-flops.",
+   "image": "images/unlocks/clothing-pickups-110-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-110.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Flamingo",
+   "steps": [
+    "Go to Sarena's Tank Tops in Port Gellhorn, Kelly County (X: -6540, Y: 3612).",
+    "On sale at Sarena's Bargain Store, along with flip-flops."
+   ],
+   "district": "Port Gellhorn",
+   "county": "Kelly"
+  },
+  {
+   "id": "clothing-pickups-111",
+   "name": "Gellhorn Outfitters Tank Tops",
+   "x": -6743,
+   "y": 4036,
+   "description": "On sale at Gellhorn Outfitters.",
+   "image": "images/unlocks/clothing-pickups-111-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-111.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Flamingo",
+   "steps": [
+    "Go to Gellhorn Outfitters Tank Tops in Northwest Port Gellhorn, Kelly County (X: -6743, Y: 4036).",
+    "On sale at Gellhorn Outfitters."
+   ],
+   "district": "Northwest Port Gellhorn",
+   "county": "Kelly"
+  },
+  {
+   "id": "clothing-pickups-112",
+   "name": "247 Retro Emblem T-Shirt",
+   "x": -1437,
+   "y": 6361.5,
+   "description": "On sale at the 247 gas station store.",
+   "image": "images/unlocks/clothing-pickups-112-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-112.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Flamingo",
+   "steps": [
+    "Go to 247 Retro Emblem T-Shirt in Millport, Lummox County (X: -1437, Y: 6361.5).",
+    "On sale at the 247 gas station store."
+   ],
+   "district": "Millport",
+   "county": "Lummox"
+  },
+  {
+   "id": "clothing-pickups-113",
+   "name": "Millport Beavers T-Shirt",
+   "x": -1130,
+   "y": 6473,
+   "description": "On sale at Trotman's Super Market.",
+   "image": "images/unlocks/clothing-pickups-113-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-113.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Flamingo",
+   "steps": [
+    "Go to Millport Beavers T-Shirt in Millport, Lummox County (X: -1130, Y: 6473).",
+    "On sale at Trotman's Super Market."
+   ],
+   "district": "Millport",
+   "county": "Lummox"
+  },
+  {
+   "id": "clothing-pickups-114",
+   "name": "Scuba Gear",
+   "x": -3340,
+   "y": -6560,
+   "description": "At the end of the dock.",
+   "image": "images/unlocks/clothing-pickups-114-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-114.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Troy Carreon",
+   "steps": [
+    "Go to Scuba Gear in Leonida Keys, Mariana County (X: -3340, Y: -6560).",
+    "At the end of the dock."
+   ],
+   "district": "Leonida Keys",
+   "county": "Mariana"
+  },
+  {
+   "id": "clothing-pickups-116",
+   "name": "Alpha Store Caps",
+   "x": -5278.6,
+   "y": 3595.8,
+   "description": "On the shelf of the Alpha store: one cap for Jason and one for Lucia.",
+   "image": "images/unlocks/clothing-pickups-116-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-116.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Akyla",
+   "steps": [
+    "Go to Alpha Store Caps in Emerald Springs, Kelly County (X: -5278.6, Y: 3595.8).",
+    "On the shelf of the Alpha store: one cap for Jason and one for Lucia."
+   ],
+   "district": "Emerald Springs",
+   "county": "Kelly"
+  },
+  {
+   "id": "clothing-pickups-117",
+   "name": "King Gator Caps",
+   "x": -3875,
+   "y": 714,
+   "description": "Win at mini golf, then pick up the caps from the counter: one for Jason and one for Lucia.",
+   "image": "images/unlocks/clothing-pickups-117-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-117.webp",
+   "category": "clothing-unlock",
+   "shotBy": "NOBEL",
+   "steps": [
+    "Go to King Gator Caps in Balsero, Kelly County (X: -3875, Y: 714).",
+    "Win at mini golf, then pick up the caps from the counter: one for Jason and one for Lucia."
+   ],
+   "district": "Balsero",
+   "county": "Kelly"
+  },
+  {
+   "id": "clothing-pickups-118",
+   "name": "Scuba Gear",
+   "x": -4016,
+   "y": -3513,
+   "description": "On the small blue boat at the dock.",
+   "image": "images/unlocks/clothing-pickups-118-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-118.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Amir",
+   "steps": [
+    "Go to Scuba Gear in Grassrivers, Mariana County (X: -4016, Y: -3513).",
+    "On the small blue boat at the dock."
+   ],
+   "district": "Grassrivers",
+   "county": "Mariana"
+  },
+  {
+   "id": "clothing-pickups-119",
+   "name": "Cool Glasses",
+   "x": -6374,
+   "y": -2248,
+   "description": "In the loot box at the camp where Cool Dog takes you on his jet ski.",
+   "image": "images/unlocks/clothing-pickups-119-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-119.webp",
+   "category": "clothing-unlock",
+   "shotBy": "BOTCH",
+   "steps": [
+    "Go to Cool Glasses in Watson Bay, Mariana County (X: -6374, Y: -2248).",
+    "In the loot box at the camp where Cool Dog takes you on his jet ski."
+   ],
+   "district": "Watson Bay",
+   "county": "Mariana"
+  },
+  {
+   "id": "clothing-pickups-120",
+   "name": "Hawaiian Shirt (Red Tiger Print)",
+   "x": 489,
+   "y": 153,
+   "description": "In the trunk of the red Cereza Manana parked by the dock. The car is not always there.",
+   "image": "images/unlocks/clothing-pickups-120-thumb.webp",
+   "imageFull": "images/unlocks/clothing-pickups-120.webp",
+   "category": "clothing-unlock",
+   "shotBy": "Walt Hackz",
+   "steps": [
+    "Go to Hawaiian Shirt (Red Tiger Print) in Starfish Island, Vice-Dale County (X: 489, Y: 153).",
+    "In the trunk of the red Cereza Manana parked by the dock.",
+    "The car is not always there."
+   ],
+   "district": "Starfish Island",
+   "county": "Vice-Dale"
   }
  ],
  "clothingUnlocks": [

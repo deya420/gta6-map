@@ -92944,5 +92944,271 @@
    "Time of day: Night.",
    "At night, a livestreamer asks you for an interview."
   ]
+ },
+ {
+  "id": "unique-weapon-101",
+  "name": "Bae-Luxe's W-10",
+  "x": -900,
+  "y": 929,
+  "description": "Unique Micro SMG, reward for the main mission Photo/Shoot (Chapter 4). You get it automatically at the end of the mission.",
+  "image": "images/stores/unique-weapon-101-thumb.webp",
+  "imageFull": "images/stores/unique-weapon-101.webp",
+  "category": "unique-weapon",
+  "district": "Rockridge",
+  "county": "Vice-Dale",
+  "weaponUrl": "https://www.gtabase.com/gta-6/weapons/bae-luxs-w-10",
+  "shotBy": "neon",
+  "steps": [
+   "Go to Bae-Luxe's W-10 in Rockridge, Vice-Dale County (X: -900, Y: 929).",
+   "Unique Micro SMG, reward for the main mission Photo/Shoot (Chapter 4).",
+   "You get it automatically at the end of the mission."
+  ]
+ },
+ {
+  "id": "unique-weapon-102",
+  "name": "Roxy's W-10",
+  "x": -897,
+  "y": 926,
+  "description": "Unique Micro SMG, reward for the main mission Photo/Shoot (Chapter 4). You get it automatically at the end of the mission.",
+  "image": "images/stores/unique-weapon-102-thumb.webp",
+  "imageFull": "images/stores/unique-weapon-102.webp",
+  "category": "unique-weapon",
+  "district": "Rockridge",
+  "county": "Vice-Dale",
+  "weaponUrl": "https://www.gtabase.com/gta-6/weapons/roxys-w-10",
+  "shotBy": "neon",
+  "steps": [
+   "Go to Roxy's W-10 in Rockridge, Vice-Dale County (X: -897, Y: 926).",
+   "Unique Micro SMG, reward for the main mission Photo/Shoot (Chapter 4).",
+   "You get it automatically at the end of the mission."
+  ]
+ },
+ {
+  "id": "luxury-watch-049",
+  "name": "Luxury Watch: B&G Ark Royal Ashore Chrono (Platinum & White)",
+  "x": 428,
+  "y": -2089,
+  "description": "On the sand at the edge of the bushes, among some trash. A dog on the beach can lead you here.",
+  "image": "images/stores/luxury-watch-049-thumb.webp",
+  "imageFull": "images/stores/luxury-watch-049.webp",
+  "category": "coll-luxury-watch",
+  "district": "Port Vice City",
+  "county": "Vice-Dale",
+  "collectible": true,
+  "collType": "luxury-watch",
+  "collLabel": "Luxury Watches",
+  "shotBy": "Ethan Delestre",
+  "steps": [
+   "Go to Luxury Watch: B&G Ark Royal Ashore Chrono (Platinum & White) in Port Vice City, Vice-Dale County (X: 428, Y: -2089).",
+   "On the sand at the edge of the bushes, among some trash.",
+   "A dog on the beach can lead you here."
+  ]
+ },
+ {
+  "id": "unique-weapon-100",
+  "name": "Bae-Luxe's Bat",
+  "x": -687,
+  "y": 1024,
+  "description": "Unique baseball bat, reward for the main mission Cooties (Chapter 3). You get it automatically at the end of the mission.",
+  "image": "images/stores/unique-weapon-100-thumb.webp",
+  "imageFull": "images/stores/unique-weapon-100.webp",
+  "category": "unique-weapon",
+  "district": "Crosstown",
+  "county": "Vice-Dale",
+  "weaponUrl": "https://www.gtabase.com/gta-6/weapons/bae-luxes-bat",
+  "shotBy": "Mr. Favour",
+  "steps": [
+   "Go to Bae-Luxe's Bat in Crosstown, Vice-Dale County (X: -687, Y: 1024).",
+   "Unique baseball bat, reward for the main mission Cooties (Chapter 3).",
+   "You get it automatically at the end of the mission."
+  ]
+ },
+ {
+  "id": "magazine-178",
+  "name": "Pêche",
+  "x": 933.5,
+  "y": 2934,
+  "description": "Issue: Number 69. On the magazine rack by the register inside the Xero Gas station.",
+  "image": "images/stores/magazine-178-thumb.webp",
+  "imageFull": "images/stores/magazine-178.webp",
+  "category": "coll-magazine",
+  "district": "Waning Sands",
+  "county": "Vice-Dale",
+  "collectible": true,
+  "collType": "magazine",
+  "collLabel": "Magazines, Books & Comics",
+  "shotBy": "Staccks",
+  "steps": [
+   "Go to Pêche in Waning Sands, Vice-Dale County (X: 933.5, Y: 2934).",
+   "Issue: Number 69.",
+   "On the magazine rack by the register inside the Xero Gas station."
+  ]
+ },
+ {
+  "id": "magazine-179",
+  "name": "Special Friends Force",
+  "x": -694,
+  "y": 1149,
+  "description": "On the magazine rack, to the right as you walk in.",
+  "image": "images/stores/magazine-179-thumb.webp",
+  "imageFull": "images/stores/magazine-179.webp",
+  "category": "coll-magazine",
+  "district": "Crosstown",
+  "county": "Vice-Dale",
+  "collectible": true,
+  "collType": "magazine",
+  "collLabel": "Magazines, Books & Comics",
+  "shotBy": "Sats",
+  "steps": [
+   "Go to Special Friends Force in Crosstown, Vice-Dale County (X: -694, Y: 1149).",
+   "On the magazine rack, to the right as you walk in."
+  ]
+ },
+ {
+  "id": "luxury-watch-050",
+  "name": "Luxury Watch: B&G Ark Royal Quantum (Titanium & Gray)",
+  "x": -6744,
+  "y": 31,
+  "description": "In the safe in the hallway, but only when the VR gamer is home. Other times you find someone else or nobody. Save before you go in: if he isn't there, reload and try again. Players had more luck during the day and playing as Lucia alone. There is only one of these watches, and it goes in Lucia's wardrobe.",
+  "image": "images/stores/luxury-watch-050-thumb.webp",
+  "imageFull": "images/stores/luxury-watch-050.webp",
+  "category": "coll-luxury-watch",
+  "district": "Capri",
+  "county": "Mariana",
+  "collectible": true,
+  "collType": "luxury-watch",
+  "collLabel": "Luxury Watches",
+  "shotBy": "valentin",
+  "steps": [
+   "Go to Luxury Watch: B&G Ark Royal Quantum (Titanium & Gray) in Capri, Mariana County (X: -6744, Y: 31).",
+   "In the safe in the hallway, but only when the VR gamer is home.",
+   "Other times you find someone else or nobody.",
+   "Save before you go in: if he isn't there, reload and try again.",
+   "Players had more luck during the day and playing as Lucia alone.",
+   "There is only one of these watches, and it goes in Lucia's wardrobe."
+  ]
+ },
+ {
+  "id": "magazine-180",
+  "name": "Body Copy",
+  "x": -71,
+  "y": 1908,
+  "description": "Issue \"Pump Action America\", on the magazine rack inside the gas station.",
+  "image": "images/stores/magazine-180-thumb.webp",
+  "imageFull": "images/stores/magazine-180.webp",
+  "category": "coll-magazine",
+  "district": "Stockyard",
+  "county": "Vice-Dale",
+  "collectible": true,
+  "collType": "magazine",
+  "collLabel": "Magazines, Books & Comics",
+  "shotBy": "Michał Nowak",
+  "steps": [
+   "Go to Body Copy in Stockyard, Vice-Dale County (X: -71, Y: 1908).",
+   "Issue \"Pump Action America\", on the magazine rack inside the gas station."
+  ]
+ },
+ {
+  "id": "magazine-181",
+  "name": "Off the Hook",
+  "x": -3559.5,
+  "y": 837,
+  "description": "On the magazine rack at the back of the gas station, near the coolers.",
+  "image": "images/stores/magazine-181-thumb.webp",
+  "imageFull": "images/stores/magazine-181.webp",
+  "category": "coll-magazine",
+  "district": "Balsero",
+  "county": "Kelly",
+  "collectible": true,
+  "collType": "magazine",
+  "collLabel": "Magazines, Books & Comics",
+  "shotBy": "Kitty",
+  "steps": [
+   "Go to Off the Hook in Balsero, Kelly County (X: -3559.5, Y: 837).",
+   "On the magazine rack at the back of the gas station, near the coolers."
+  ]
+ },
+ {
+  "id": "unique-weapon-103",
+  "name": "Duval Signature ES9",
+  "x": -2150,
+  "y": -5546,
+  "description": "Ultimate Edition only. You can claim it from the weapons locker at any Ammu-Nation.",
+  "image": "images/stores/unique-weapon-103-thumb.webp",
+  "imageFull": "images/stores/unique-weapon-103.webp",
+  "category": "unique-weapon",
+  "district": "Key Lento",
+  "county": "Mariana",
+  "weaponUrl": "https://www.gtabase.com/gta-6/weapons/duval-signature-es9",
+  "shotBy": "Simone",
+  "steps": [
+   "Go to Duval Signature ES9 in Key Lento, Mariana County (X: -2150, Y: -5546).",
+   "Ultimate Edition only.",
+   "You can claim it from the weapons locker at any Ammu-Nation."
+  ]
+ },
+ {
+  "id": "unique-weapon-104",
+  "name": "Caminos Signature K17",
+  "x": -6346,
+  "y": 3377,
+  "description": "Ultimate Edition only. You can claim it from the weapons locker at any Ammu-Nation; Unlocked: Chapter 2",
+  "image": "images/stores/unique-weapon-104-thumb.webp",
+  "imageFull": "images/stores/unique-weapon-104.webp",
+  "category": "unique-weapon",
+  "district": "South Port Gellhorn",
+  "county": "Kelly",
+  "weaponUrl": "https://www.gtabase.com/gta-6/weapons/caminos-signature-k17",
+  "shotBy": "Simone",
+  "steps": [
+   "Go to Caminos Signature K17 in South Port Gellhorn, Kelly County (X: -6346, Y: 3377).",
+   "Ultimate Edition only.",
+   "You can claim it from the weapons locker at any Ammu-Nation.",
+   "Unlocked: Chapter 2."
+  ]
+ },
+ {
+  "id": "magazine-182",
+  "name": "DriveShaft",
+  "x": -800.8,
+  "y": 2938.6,
+  "description": "On the magazine rack of the Alpha Convenience Store in Belville.",
+  "image": "images/stores/magazine-182-thumb.webp",
+  "imageFull": "images/stores/magazine-182.webp",
+  "category": "coll-magazine",
+  "district": "Belville",
+  "county": "Leonard",
+  "collectible": true,
+  "collType": "magazine",
+  "collLabel": "Magazines, Books & Comics",
+  "shotBy": "Oscar Stender",
+  "steps": [
+   "Go to DriveShaft in Belville, Leonard County (X: -800.8, Y: 2938.6).",
+   "On the magazine rack of the Alpha Convenience Store in Belville."
+  ]
+ },
+ {
+  "id": "luxury-watch-051",
+  "name": "Luxury Watch: B&G Ark Royal Quantum (Titanium & Gray)",
+  "x": -6538,
+  "y": 0,
+  "description": "In the safe in the hallway, but only when the VR gamer is home. Other times you find someone else or nobody. Save before you go in: if he isn't there, reload and try again. Players had more luck during the day and playing as Lucia alone. There is only one of these watches, and it goes in Lucia's wardrobe.",
+  "image": "images/stores/luxury-watch-051-thumb.webp",
+  "imageFull": "images/stores/luxury-watch-051.webp",
+  "category": "coll-luxury-watch",
+  "district": "Capri",
+  "county": "Mariana",
+  "collectible": true,
+  "collType": "luxury-watch",
+  "collLabel": "Luxury Watches",
+  "shotBy": "Gustavo",
+  "steps": [
+   "Go to Luxury Watch: B&G Ark Royal Quantum (Titanium & Gray) in Capri, Mariana County (X: -6538, Y: 0).",
+   "In the safe in the hallway, but only when the VR gamer is home.",
+   "Other times you find someone else or nobody.",
+   "Save before you go in: if he isn't there, reload and try again.",
+   "Players had more luck during the day and playing as Lucia alone.",
+   "There is only one of these watches, and it goes in Lucia's wardrobe."
+  ]
  }
 ]

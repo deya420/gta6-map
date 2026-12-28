@@ -12,6 +12,7 @@
     { id: 'clothing-thrift', label: 'Thrift Stores', color: '#a855f7', icon: 'shirt_thrift', defaultOn: true },
     { id: 'footwear', label: 'Shoe Stores', color: '#f97316', icon: 'shoe', defaultOn: true },
     { id: 'gun-store', label: 'Gun Stores', color: '#dc2626', icon: 'gun', defaultOn: true },
+    { id: 'unique-weapon', label: 'Unique Weapons', color: '#b91c1c', icon: 'gun', defaultOn: false },
     { id: 'safehouse', label: 'Safehouses', color: '#10b981', icon: 'safehouse_icon', defaultOn: true },
     { id: 'story-location', label: 'Story Locations', color: '#f59e0b', icon: 'story', defaultOn: true },
     { id: 'bar-club', label: 'Bars & Clubs', color: '#d946ef', icon: 'cocktail', defaultOn: false },
@@ -974,7 +975,7 @@
     return steps;
   }
   function buildStepsSection(m) {
-    if (!STEPS_CATS.includes(m.category)) return '';
+    if (!STEPS_CATS.includes(m.category) && !(Array.isArray(m.steps) && m.steps.length)) return '';
     const steps = buildSteps(m);
     if (!steps.length) return '';
     const meta = layerMeta(m.category);
