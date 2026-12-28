@@ -1736,3 +1736,44 @@ html, body {
 .area-name { flex: 1; }
 .area-kind { font-size: 10px; color: #8b97b5; text-transform: uppercase; letter-spacing: 0.06em; }
 .leaflet-placeLabels-pane { z-index: 660 !important; }
+
+
+/* ===== ?v=15 CLICKABLE STORE / SALON LOCATION CHIPS + LOCATIONS PICKER ===== */
+button.loc-chip { font: inherit; cursor: pointer; text-align: left; }
+.fit-stores.loc-chip { display: inline-flex; align-items: center; gap: 4px; max-width: 100%; background: rgba(56, 189, 248, 0.10); border: 1px solid rgba(56, 189, 248, 0.35); color: #bae6fd; border-radius: 999px; padding: 3px 8px; min-height: 26px; line-height: 1.2; }
+.fit-stores.loc-chip:hover, .fit-stores.loc-chip:active { background: rgba(56, 189, 248, 0.22); }
+.loc-chip-caret { font-size: 9px; opacity: 0.8; }
+.loc-where { cursor: pointer; text-decoration: underline dotted rgba(186, 230, 253, 0.6); text-underline-offset: 2px; }
+.cloth-stores.loc-chip { display: flex; align-items: center; gap: 4px; width: 100%; background: rgba(56, 189, 248, 0.08); border: 1px solid rgba(56, 189, 248, 0.28); color: #cbd5e1; border-radius: 7px; padding: 4px 6px; margin-top: 3px; font-size: 10.5px; min-height: 26px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cloth-stores.loc-chip:hover, .cloth-stores.loc-chip:active { background: rgba(56, 189, 248, 0.2); }
+.cloth-stores-count { flex: none; font-size: 9.5px; color: #7dd3fc; background: rgba(56, 189, 248, 0.16); border-radius: 8px; padding: 1px 5px; }
+.loc-picker { position: absolute; inset: 0; z-index: 5000; background: rgba(3, 5, 12, 0.62); display: flex; align-items: center; justify-content: center; padding: 16px; }
+.loc-picker.hidden { display: none; }
+.loc-picker-sheet { width: min(440px, 100%); max-height: min(78vh, 640px); display: flex; flex-direction: column; background: #0e111e; color: #f1f5f9; border: 1px solid rgba(255,255,255,0.12); border-radius: 16px; box-shadow: 0 20px 60px rgba(0,0,0,0.6); overflow: hidden; }
+.loc-picker-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; padding: 14px 14px 10px; border-bottom: 1px solid rgba(255,255,255,0.08); }
+.loc-picker-title { font-weight: 800; font-size: 15px; }
+.loc-picker-sub { font-size: 12px; color: #9aa6c3; margin-top: 2px; }
+.loc-picker-close { flex: none; width: 36px; height: 36px; border-radius: 50%; border: 1px solid rgba(255,255,255,0.12); background: rgba(255,255,255,0.06); color: #fff; font-size: 22px; line-height: 1; cursor: pointer; }
+.loc-picker-list { overflow-y: auto; -webkit-overflow-scrolling: touch; padding: 8px 10px calc(10px + env(safe-area-inset-bottom, 0px)); }
+.loc-row { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.08); color: #fff; border-radius: 10px; padding: 10px 12px; margin-bottom: 6px; min-height: 48px; cursor: pointer; font: inherit; }
+.loc-row:hover, .loc-row:active { background: rgba(56, 189, 248, 0.16); }
+.loc-row-pin { flex: none; }
+.loc-row-text { flex: 1; display: flex; flex-direction: column; min-width: 0; }
+.loc-row-name { font-weight: 700; font-size: 13.5px; }
+.loc-row-area { font-size: 11.5px; color: #9aa6c3; }
+.loc-row-go { color: #7dd3fc; font-size: 20px; }
+@media (max-width: 820px) {
+  .loc-picker { align-items: flex-end; padding: 0; }
+  .loc-picker-sheet { width: 100%; max-height: 80vh; border-radius: 18px 18px 0 0; }
+  .fit-stores.loc-chip, .cloth-stores.loc-chip { min-height: 30px; }
+}
+
+/* v=15 also available sentence inside salon / store drawers */
+.also-available { display: flex; align-items: center; justify-content: space-between; gap: 6px; width: 100%; margin-top: 6px; padding: 6px 8px; min-height: 30px; border-radius: 8px; border: 1px solid rgba(56,189,248,0.4); background: rgba(56,189,248,0.12); color: #bae6fd; font: inherit; font-size: 11px; font-weight: 700; line-height: 1.25; text-align: left; cursor: pointer; text-decoration: underline; text-underline-offset: 2px; }
+.also-available:hover, .also-available:active { background: rgba(56,189,248,0.25); }
+.also-available .also-arrow { font-size: 16px; text-decoration: none; flex: none; }
+.also-available.only-here { border-color: rgba(255,255,255,0.08); background: rgba(255,255,255,0.03); color: #8b97b5; font-weight: 600; text-decoration: none; cursor: default; }
+.loc-picker-back { flex: none; border: 1px solid rgba(255,255,255,0.14); background: rgba(255,255,255,0.06); color: #fff; border-radius: 999px; padding: 7px 11px; font: inherit; font-size: 12px; font-weight: 700; cursor: pointer; }
+.loc-picker-titles { flex: 1; min-width: 0; }
+.loc-picker-head { align-items: center; }
+.loc-here { font-size: 9.5px; font-weight: 700; color: #86efac; background: rgba(34,197,94,0.15); border-radius: 8px; padding: 1px 6px; margin-left: 4px; vertical-align: middle; }

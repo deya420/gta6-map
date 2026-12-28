@@ -1283,9 +1283,10 @@
           '<button class="fit-save heart-btn ' + (saved ? 'active' : '') + '" data-save-hair="' + s.id + '" title="Favorite hairstyle">' + (saved ? '&#9829;' : '&#9825;') + '</button>' +
         '</div>' +
         '<div class="fit-name">' + esc(s.name) + '</div>' +
-        '<div class="fit-meta"><span class="fit-stores">&#9678; ' + esc(salonCount) + '</span><span class="price-tag">$' + s.price + '</span></div>' +
+        '<div class="fit-meta">' + locChipHtml('hair', s.id, salonCount) + '<span class="price-tag">$' + s.price + '</span></div>' +
         '<div class="fit-tags"><span class="tag ' + s.character + '">' + esc(s.character) + '</span><span class="tag">' + esc(s.type) + '</span></div>' +
-        (opts.showWhere ? '<div class="fit-where">' + esc(whereText) + (s.photoVariant ? ' · Photo: ' + esc(s.photoVariant) : '') + '</div>' : '') +
+        alsoAvailableHtml('hair', s.id) +
+        (opts.showWhere ? '<div class="fit-where loc-where" data-loc-kind="hair" data-loc-id="' + esc(s.id) + '" role="button" tabindex="0" title="See salon locations">' + esc(whereText) + (s.photoVariant ? ' · Photo: ' + esc(s.photoVariant) : '') + '</div>' : '') +
         (opts.showMap ? '<div class="fit-actions"><button class="sm-btn primary" data-locate-hair="' + s.id + '">Show on Map</button></div>' : '') +
       '</div>'
     );
@@ -1304,8 +1305,9 @@
           '<button class="fit-save heart-btn ' + (saved ? 'active' : '') + '" data-save-color="' + c.id + '" title="Favorite hair color">' + (saved ? '&#9829;' : '&#9825;') + '</button>' +
         '</div>' +
         '<div class="fit-name">' + esc(c.name) + '</div>' +
-        '<div class="fit-meta"><span class="fit-stores">&#9678; ' + esc(c.salon === 'Every salon' ? 'All 18 salons' : c.salon) + '</span><span class="price-tag">$' + c.price + '</span></div>' +
+        '<div class="fit-meta">' + locChipHtml('color', c.id, c.salon === 'Every salon' ? 'All 18 salons' : c.salon) + '<span class="price-tag">$' + c.price + '</span></div>' +
         '<div class="fit-tags"><span class="tag ' + c.character.toLowerCase() + '">' + esc(c.character) + '</span><span>' + (c.salon === 'Every salon' ? 'Standard' : 'Salon Exclusive') + '</span></div>' +
+        alsoAvailableHtml('color', c.id) +
         (opts.showMap ? '<div class="fit-actions"><button class="sm-btn primary" data-locate-color="' + c.id + '">Show Salon on Map</button></div>' : '') +
       '</div>'
     );
@@ -1361,6 +1363,7 @@
     };
 
     const renderList = () => {
+      LOC_CONTEXT = salon.id;
       const box = $('drawerSalonList');
       box.classList.toggle('fit-grid', dsub !== 'magazines');
       box.classList.toggle('card-list', dsub === 'magazines');
@@ -1501,6 +1504,7 @@
         if (q && !it.name.toLowerCase().includes(q)) return false;
         return true;
       });
+      LOC_CONTEXT = store.id;
       grid.innerHTML = filtered.slice(0, 60).map(it => renderClothCardHtml(it, true)).join('')
         || '<div class="empty-state" style="grid-column:1/-1">No items match.</div>';
       wireClothCardButtons(grid, renderStock);
@@ -1730,6 +1734,7 @@
 
   // ===== HAIR PANEL =====
   function renderHairPanel() {
+    LOC_CONTEXT = null;
     const q = ($('hairSearch').value || '').trim().toLowerCase();
     const box = $('hairList');
     $('hairCharChips').classList.toggle('hidden', activeHairSub === 'colors' || activeHairSub === 'magazines' || activeHairSub === 'makeup' || activeHairSub === 'nails');
@@ -1849,10 +1854,11 @@
               '<button class="fit-save heart-btn ' + (saved ? 'active' : '') + '" data-save-makeup="' + mk.id + '" title="Save makeup look">' + (saved ? '&#9829;' : '&#9825;') + '</button>' +
             '</div>') +
         '<div class="fit-name">' + esc(mk.name) + '</div>' +
-        '<div class="fit-meta"><span class="fit-stores">&#9678; ' + esc(makeupSalonCountText(mk)) + '</span><span class="price-tag">' + (mk.price == null ? 'Price n/a' : '$' + mk.price) + '</span></div>' +
+        '<div class="fit-meta">' + locChipHtml('makeup', mk.id, makeupSalonCountText(mk)) + '<span class="price-tag">' + (mk.price == null ? 'Price n/a' : '$' + mk.price) + '</span></div>' +
         '<div class="fit-tags"><span class="tag ' + String(mk.character || '').toLowerCase() + '">' + esc(mk.character) + '</span><span class="tag makeup-tag">Makeup</span>' +
           (mk.unlock ? '<span class="tag gold">📖 Magazine</span>' : '') + (mk.exclusive ? '<span class="tag">Exclusive</span>' : '') + '</div>' +
-        (opts.showWhere ? '<div class="fit-where">' + esc(mk.salonNames.join(', ')) + '</div>' : '') +
+        alsoAvailableHtml('makeup', mk.id) +
+        (opts.showWhere ? '<div class="fit-where loc-where" data-loc-kind="makeup" data-loc-id="' + esc(mk.id) + '" role="button" tabindex="0" title="See salon locations">' + esc(mk.salonNames.join(', ')) + '</div>' : '') +
         (mk.unlock && opts.showWhere ? '<div class="fit-where makeup-unlock">📖 ' + esc(mk.unlock.text) + (mk.unlock.where ? ' Magazine: ' + esc(mk.unlock.where) + '.' : '') + '</div>' : '') +
         (opts.showMap ? '<div class="fit-actions"><button class="sm-btn primary" data-locate-makeup="' + mk.id + '">Show Salons on Map</button></div>' : '') +
       '</div>'
@@ -1929,10 +1935,11 @@
           '<button class="fit-save heart-btn ' + (saved ? 'active' : '') + '" data-save-nail="' + nl.id + '" title="Save nails">' + (saved ? '&#9829;' : '&#9825;') + '</button>' +
         '</div>' +
         '<div class="fit-name">' + esc(nl.name) + '</div>' +
-        '<div class="fit-meta"><span class="fit-stores">&#9678; ' + esc(nailSalonCountText(nl)) + '</span><span class="price-tag">' + (nl.price == null ? 'Price n/a' : '$' + nl.price) + '</span></div>' +
+        '<div class="fit-meta">' + locChipHtml('nails', nl.id, nailSalonCountText(nl)) + '<span class="price-tag">' + (nl.price == null ? 'Price n/a' : '$' + nl.price) + '</span></div>' +
         '<div class="fit-tags"><span class="tag ' + String(nl.character || '').toLowerCase() + '">' + esc(nl.character) + '</span><span class="tag nail-tag">' + esc(nl.type) + '</span>' +
           (nl.exclusive ? '<span class="tag">Exclusive</span>' : '') + photoNote + '</div>' +
-        (opts.showWhere ? '<div class="fit-where">' + esc(nl.salonNames.join(', ')) + '</div>' : '') +
+        alsoAvailableHtml('nails', nl.id) +
+        (opts.showWhere ? '<div class="fit-where loc-where" data-loc-kind="nails" data-loc-id="' + esc(nl.id) + '" role="button" tabindex="0" title="See salon locations">' + esc(nl.salonNames.join(', ')) + '</div>' : '') +
         (opts.showMap ? '<div class="fit-actions"><button class="sm-btn primary" data-locate-nail="' + nl.id + '">Show Salons on Map</button></div>' : '') +
       '</div>'
     );
@@ -2009,7 +2016,7 @@
         '<div class="cloth-body">' +
           '<div class="cloth-name">' + esc(it.name) + '</div>' +
           '<div class="cloth-meta"><span class="price-tag">' + fmtPrice(it.minPrice, it.maxPrice) + '</span><span>' + (it.colors > 1 ? it.colors + ' colors' : it.character) + '</span></div>' +
-          (!compactStoreMode ? '<div style="font-size:10.5px;color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis">' + esc(storeNames.slice(0, 2).join(', ')) + '</div>' : '') +
+          (!compactStoreMode ? clothLocLineHtml(it, storeNames) : alsoAvailableHtml('cloth', it.id)) +
           (isStock305Exclusive(it) ? '<div class="cloth-unlock-note">🔒 Unlock Required · ⭐ Only at Stock 305 (Ultimate Edition)</div>' : '') +
           '<div class="cloth-actions">' +
             '<button class="sm-btn primary" data-add-fit="' + esc(it.id) + '">+ Outfit</button>' +
@@ -2054,6 +2061,7 @@
   }
 
   function renderClothingCatalog() {
+    LOC_CONTEXT = null;
     if (clothCatFilter === '__unlocks__') { renderUnlockablesCatalog(); return; }
     const q = ($('clothSearch').value || '').trim().toLowerCase();
     const filtered = CLOTHING_ITEMS.filter(it => {
@@ -2481,6 +2489,7 @@
   }
 
   function switchTab(tabName) {
+    LOC_CONTEXT = null;
     closeDetailDrawer();
     document.querySelectorAll('.main-tabs .tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tabName));
     document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('active', p.id === 'panel-' + tabName));
@@ -3226,6 +3235,147 @@
     });
 
   }
+
+  // ===== ?v=15 CLICKABLE STORE / SALON LOCATIONS (Hair, Hair Colors, Makeup, Nails, Clothing) =====
+  let LOC_CONTEXT = null; // marker id of the salon / store drawer currently being viewed
+  function alsoAvailableHtml(kind, id) {
+    if (!LOC_CONTEXT) return '';
+    const info = itemLocations(kind, id);
+    if (!info) return '';
+    const here = info.list.some(m => m.id === LOC_CONTEXT);
+    const others = info.list.filter(m => m.id !== LOC_CONTEXT).length;
+    if (!others) return '<div class="also-available only-here">Only at this ' + info.word + '</div>';
+    const txt = here
+      ? 'Also available at ' + others + ' other ' + info.word + (others === 1 ? '' : 's')
+      : 'Available at ' + others + ' ' + info.word + (others === 1 ? '' : 's');
+    return '<button type="button" class="also-available" data-loc-kind="' + kind + '" data-loc-id="' + esc(id) + '" title="See the other locations"><span>' + txt + '</span><span class="also-arrow">&#8250;</span></button>';
+  }
+  function locAreaText(m) {
+    let district = m.district, county = m.county;
+    if (!district) {
+      // clothing stores often have no district saved: use the district of the nearest mapped pin that has one
+      let best = null, bd = Infinity;
+      MARKERS.forEach(k => {
+        if (!k.district || k.id === m.id) return;
+        const d = (k.x - m.x) * (k.x - m.x) + (k.y - m.y) * (k.y - m.y);
+        if (d < bd) { bd = d; best = k; }
+      });
+      if (best) { district = best.district; if (!county) county = best.county; }
+    }
+    if (district) district = String(district).replace(/\s+\d+$/, '');
+    if (!county && district) {
+      const c = MARKERS.find(k => k.county && k.district && String(k.district).replace(/\s+\d+$/, '') === district);
+      if (c) county = c.county;
+    }
+    return [district, county ? county + ' County' : ''].filter(Boolean).join(' · ') || 'Leonida';
+  }
+  function locChipHtml(kind, id, text) {
+    return '<button type="button" class="fit-stores loc-chip" data-loc-kind="' + kind + '" data-loc-id="' + esc(id) + '" title="See where to get it">&#9678; ' + esc(text) + ' <span class="loc-chip-caret">&#9662;</span></button>';
+  }
+  function clothLocationMarkers(it) {
+    const out = [];
+    (it.stores || []).forEach(slug => {
+      const byId = MARKER_MAP.get(slug);
+      if (byId) { if (!out.includes(byId)) out.push(byId); return; }
+      MARKERS.forEach(m => { if (m.brandSlug === slug && !out.includes(m)) out.push(m); });
+    });
+    return out;
+  }
+  function clothLocLineHtml(it, storeNames) {
+    const n = clothLocationMarkers(it).length;
+    const label = storeNames.slice(0, 2).join(', ') + (storeNames.length > 2 ? ' +' + (storeNames.length - 2) + ' more' : '');
+    return '<button type="button" class="cloth-stores loc-chip" data-loc-kind="cloth" data-loc-id="' + esc(it.id) + '" title="See store locations">&#128205; ' + esc(label) +
+      (n > 1 ? ' <span class="cloth-stores-count">' + n + ' locations</span>' : '') + ' <span class="loc-chip-caret">&#9662;</span></button>';
+  }
+  function salonMarkersByName(names) {
+    const all = MARKERS.filter(m => m.category === 'haircut');
+    if (!names || !names.length) return all;
+    return all.filter(m => names.includes(m.name));
+  }
+  function itemLocations(kind, id) {
+    if (kind === 'hair') {
+      const s = HAIR_STYLES.find(x => x.id === id);
+      return s ? { name: s.name, word: 'salon', list: salonMarkersByName(s.salons) } : null;
+    }
+    if (kind === 'color') {
+      const c = HAIR_COLORS.find(x => x.id === id);
+      return c ? { name: c.name + ' hair color', word: 'salon', list: salonMarkersByName(c.salon === 'Every salon' ? [] : [c.salon]) } : null;
+    }
+    if (kind === 'makeup') {
+      const mk = MAKEUP.find(x => x.id === id);
+      return mk ? { name: mk.name, word: 'salon', list: mk.salons.map(i => MARKER_MAP.get(i)).filter(Boolean) } : null;
+    }
+    if (kind === 'nails') {
+      const nl = NAILS.find(x => x.id === id);
+      return nl ? { name: nl.name + ' (' + nl.length + ')', word: 'salon', list: nl.salons.map(i => MARKER_MAP.get(i)).filter(Boolean) } : null;
+    }
+    if (kind === 'cloth') {
+      const it = CLOTHING_ITEMS.find(x => x.id === id);
+      return it ? { name: it.name, word: 'store', list: clothLocationMarkers(it) } : null;
+    }
+    return null;
+  }
+  function goToStoreLocation(markerId) {
+    const m = MARKER_MAP.get(markerId);
+    if (!m) return;
+    closeLocPicker();
+    closeLightbox();
+    ensureLayerOn(m.category);
+    highlightedMarkerIds = new Set([m.id]);
+    renderAllMarkers();
+    openMarkerDetail(m.id); // opens the store / salon drawer (inside the side panel)
+    flyToMarker(m.x, m.y, 5);
+    showToast('📍 ' + m.name);
+  }
+  function closeLocPicker() {
+    const p = $('locPicker');
+    if (p) p.classList.add('hidden');
+  }
+  function openLocPicker(kind, id) {
+    const info = itemLocations(kind, id);
+    if (!info) return;
+    const list = info.list.slice().sort((a, b) => a.name.localeCompare(b.name) || String(a.district || '').localeCompare(String(b.district || '')));
+    if (list.length <= 1) { if (list.length === 1) goToStoreLocation(list[0].id); return; }
+    let p = $('locPicker');
+    if (!p) {
+      p = document.createElement('div');
+      p.id = 'locPicker';
+      p.className = 'loc-picker hidden';
+      ($('sidebar') || document.body).appendChild(p);
+      p.addEventListener('click', e => {
+        e.stopPropagation();
+        if (e.target === p || e.target.closest('.loc-picker-close')) { closeLocPicker(); return; }
+        const row = e.target.closest('[data-loc-go]');
+        if (row) goToStoreLocation(row.dataset.locGo);
+      });
+    }
+    const word = info.word;
+    p.innerHTML = '<div class="loc-picker-sheet" role="dialog" aria-label="Locations">' +
+      '<div class="loc-picker-head"><button type="button" class="loc-picker-back loc-picker-close">&#8592; Back</button>' +
+      '<div class="loc-picker-titles"><div class="loc-picker-title">📍 ' + (LOC_CONTEXT ? 'Other locations carrying ' : 'Locations carrying ') + esc(info.name) + '</div>' +
+      '<div class="loc-picker-sub">' + list.length + ' ' + word + 's. Tap one to go there on the map.</div></div>' +
+      '<button type="button" class="loc-picker-close loc-picker-x" aria-label="Close">&times;</button></div>' +
+      '<div class="loc-picker-list">' + list.map(m =>
+        '<button type="button" class="loc-row" data-loc-go="' + esc(m.id) + '"><span class="loc-row-pin">📍</span>' +
+        '<span class="loc-row-text"><span class="loc-row-name">' + esc(m.name) + (m.id === LOC_CONTEXT ? ' <span class="loc-here">You are here</span>' : '') + '</span>' +
+        '<span class="loc-row-area">' + esc(locAreaText(m)) + '</span></span>' +
+        '<span class="loc-row-go">›</span></button>').join('') + '</div>' +
+      '</div>';
+    p.classList.remove('hidden');
+  }
+  document.addEventListener('click', e => {
+    const chip = e.target.closest('[data-loc-kind]');
+    if (!chip) return;
+    e.preventDefault();
+    e.stopPropagation();
+    openLocPicker(chip.dataset.locKind, chip.dataset.locId);
+  }, true);
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') closeLocPicker();
+    if ((e.key === 'Enter' || e.key === ' ') && e.target.classList && e.target.classList.contains('loc-where')) {
+      e.preventDefault(); openLocPicker(e.target.dataset.locKind, e.target.dataset.locId);
+    }
+  });
 
   async function boot() {
     initMap();
